@@ -2,6 +2,7 @@
 
 <objects>
 	<script file="gui/maps/MapCache.js"/>
+	<script file="gui/common/tw_general_view_config.js"/>
 	<script directory="gamesettings/"/>
 	<script directory="gamesettings/attributes/"/>
 
@@ -774,8 +775,8 @@
 
 		<!-- GFX -->
 		<object z="10">
-			<!-- Provinces (353 with the sea provinces; keep this above the number of provinces) -->
-			<repeat count="420">
+			<!-- Provinces (396 with the sea provinces; keep this above the number of provinces) -->
+			<repeat count="460">
 				<object name="mapProvince[n]" hidden="true">
 					<object z="10" type="button" name="mapProvinceSprite[n]" sprite="" size="200 200 300 300"/>
 					<object z="20" type="button" name="mapProvinceCity[n]" ghost="true" sprite="color:0 0 0 50:textureAsMask:stretched:session/icons/construction.png" hidden="true" size="0 0 16 16"/>

@@ -550,13 +550,20 @@ class TWBattle
 				"vassalName": mode == "nation" ? previous.getName() : mode == "client" ? TWConquest.clientInfo(capture).name : ""
 			};
 		}
+		// General do jogador em primeira pessoa (gui/session/tw_general_view.js):
+		// o motor só lê a configuração da câmera no começo da partida.
+		const playerGeneral = generalOf(player.hero, playerCiv);
+		if (playerGeneral && !battle.naval)
+			twGeneralViewApplyConfig(twGeneralViewEye(playerGeneral.template));
+		else
+			twGeneralViewRestoreConfig();
 		gameSettings.totalWarfield.setValue({
 			"terrain": battle.naval ? "sea" : battle.terrain,
 			"naval": !!battle.naval,
 			"conquest": conquest,
 			"armies": { "1": playerArmy, "2": enemyArmy },
 			"generals": {
-				"1": generalOf(player.hero, playerCiv),
+				"1": playerGeneral,
 				"2": generalOf(enemy.hero, enemyCiv)
 			},
 			"ai": [2],

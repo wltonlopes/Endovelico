@@ -2,31 +2,31 @@
 const REGION_DEFINITIONS = [
 	{ id: "world", label: "Whole World", provinceCodes: null },
 	{ id: "europe", label: "Europe", provinceCodes: [
-		"aestia", "aquitania", "armenia", "baetica", "basque", "bavaria", "bohemia", "britain", "brittany", "carpathia", "celtica", "central_gaul", "cisalpine_gaul", "corsica_sardinia", "crete", "crimeia", "dacia", "daoi", "denmark", "eire", "epirus", "finland", "friuli", "galicia", "germania", "hellas", "helvecia", "hercynia", "iberia", "ibossim", "illyria", "kardousioi", "kolkhis", "latium", "london", "lowlands", "lusitania", "milano", "moravia", "napolia", "noreia", "numantia", "pannonia", "pella", "peloponnese", "sarmata", "scandinavia", "sicilia", "silesia", "suebia", "tarraco", "thessalia", "thracia", "venedia", "volga"
+		"aestia", "aquitania", "armenia", "baetica", "basque", "bavaria", "bohemia", "britain", "brittany", "carpathia", "celtica", "central_gaul", "cisalpine_gaul", "corsica_sardinia", "crete", "crimeia", "dacia", "daoi", "denmark", "eire", "epirus", "finland", "friuli", "galicia", "germania", "hellas", "helvecia", "hercynia", "iberia", "ibossim", "illyria", "kardousioi", "kola", "kolkhis", "lapland", "latium", "livonia", "london", "lowlands", "lusitania", "milano", "moravia", "napolia", "nordvegr", "noreia", "numantia", "pannonia", "pella", "peloponnese", "sarmata", "scandinavia", "sicilia", "silesia", "suebia", "tarraco", "thessalia", "thracia", "venedia", "volga"
 	] },
 	{ id: "middle_east", label: "Middle East and Anatolia", provinceCodes: [
 		"arabia_felix", "arabia_magna", "assyria", "catar", "cyprus", "ionia", "judea", "kapadocia", "karmania", "lidia", "mazun", "media", "mesopotamia", "nabatean", "parthia", "persia", "siria", "yemen"
 	] },
 	{ id: "africa", label: "Africa", provinceCodes: [
-		"adrar", "aksum", "angola", "azania", "benin", "borgu", "cameroon", "cape", "carthage", "congo_basin", "cyrenaica", "djenne", "fezzan", "futa_jallon", "gaetuli", "ghana", "great_lakes_africa", "hausaland", "igbo", "kalahari", "kenya", "kong", "kru_coast", "kush", "lake_chad", "libya", "lower_egypt", "madagascar", "mali", "mauretania", "mozambique", "namibia", "niger", "nigeria", "nile_delta", "numidia", "punt", "senegambia", "sierra_leone", "somalia", "tanzania", "tripolitania", "uganda", "upper_egypt", "upper_niger", "upper_volta", "wagadu", "yorubaland", "zambia", "zimbabwe"
+		"adrar", "aksum", "angola", "azania", "benin", "borgu", "cameroon", "cape", "carthage", "congo_basin", "cyrenaica", "djenne", "fezzan", "futa_jallon", "gaetuli", "ghana", "great_lakes_africa", "hausaland", "igbo", "kalahari", "kenya", "kong", "kru_coast", "kush", "lake_chad", "libya", "lower_egypt", "madagascar", "mali", "mauretania", "mozambique", "namibia", "niger", "nigeria", "nile_delta", "numidia", "punt", "senegambia", "sierra_leone", "somalia", "tanzania", "tibesti", "tripolitania", "uganda", "upper_egypt", "upper_niger", "upper_volta", "wagadu", "yorubaland", "zambezi", "zambia", "zimbabwe"
 	] },
 	{ id: "central_asia", label: "Central Asia and the Steppe", provinceCodes: [
-		"arachosia", "arctic_russia", "bactria", "karelia", "massagetae", "northwest_russia", "sogdia", "tibet", "transoxiana", "ural", "western_siberia", "wushu"
+		"arachosia", "arctic_russia", "bactria", "changtang", "ferghana", "kangju", "karelia", "kashgar", "massagetae", "northwest_russia", "sogdia", "tibet", "transoxiana", "turpan", "ural", "western_siberia", "wushu"
 	] },
 	{ id: "india", label: "India", provinceCodes: [
 		"avanti", "champa", "gedrosia", "himalaia", "india", "indraprastha", "kalinga", "kuntala", "lanka", "magadha", "maldivas", "satyaputras", "saurashtra", "vanga", "vidarbha"
 	] },
 	{ id: "east_asia", label: "East and Southeast Asia", provinceCodes: [
-		"amur", "arctic_siberia", "assam", "baekje", "bing", "borneo", "burmese", "celebes", "central_siberia", "chenla", "chukchi_coast", "chukotka", "donghu", "eastern_siberia", "emishi_lands", "far_east", "funan", "gansu", "goguryeo", "hawaii", "hokkaido", "iacutia", "java", "ji", "jing", "kamchatka", "kyushu", "liang", "luzon", "malaya", "maluku", "minyue", "mongolia", "nanyue", "philippines", "polinesia", "qing", "ryukyu", "siam", "sili", "silla_gaya", "sumatra", "suvarnabhumi", "wa", "xivi", "xu", "yi", "yilou", "yizhou", "you", "yu"
+		"aldan", "amur", "arctic_siberia", "assam", "baekje", "bing", "borneo", "burmese", "celebes", "central_siberia", "chenla", "chukchi_coast", "chukotka", "dian", "donghu", "eastern_siberia", "emishi_lands", "far_east", "funan", "gansu", "gobi", "goguryeo", "hawaii", "hokkaido", "iacutia", "java", "ji", "jing", "kamchatka", "khangai", "kolyma", "kyushu", "liang", "luzon", "malaya", "maluku", "minyue", "mongolia", "nanyue", "philippines", "polinesia", "qing", "ryukyu", "siam", "sili", "silla_gaya", "sumatra", "suvarnabhumi", "taymyr", "verkhoyansk", "vilyuy", "wa", "xivi", "xu", "yi", "yilou", "yizhou", "you", "yu"
 	] },
 	{ id: "oceania", label: "Oceania", provinceCodes: [
-		"arrernte", "eora", "kanaky", "kulin", "lutruwita", "new_guinea", "noongar", "te_ika_a_maui", "tewaipounamu", "yolngu"
+		"arrernte", "eora", "kanaky", "kaurna", "kulin", "lutruwita", "new_guinea", "noongar", "pilbara", "te_ika_a_maui", "tewaipounamu", "wiradjuri", "yolngu"
 	] },
 	{ id: "north_america", label: "North America", provinceCodes: [
-		"alaska", "antilles", "apalaches", "arisona", "ayiti", "baja_california_peninsula", "boriken", "california", "canada", "caxcanes", "central_mexican_plateau", "cubanacan", "florida", "great_lakes", "great_plains", "greenland_interior", "iceland", "inside_passage", "kalaallit_nunaat", "karankawa", "kebec", "maya_highlands", "maya_lowlands", "michoacan", "mississippi_delta", "mississippi_northern", "mississippi_southern", "mixteca", "nunavut", "oasisamerica", "oaxaca", "olmecatl", "plains_central", "rocky_mountains", "sonora", "taqamkuk", "totonacapan", "tovaangar", "west_coast_na", "xaymaca", "yarumela", "yucatan", "zacatecas"
+		"alaska", "antilles", "apalaches", "arisona", "athabasca", "ayiti", "baja_california_peninsula", "boriken", "california", "canada", "caxcanes", "central_mexican_plateau", "cubanacan", "dene", "eeyou", "florida", "great_lakes", "great_plains", "greenland_interior", "iceland", "inside_passage", "kalaallit_nunaat", "karankawa", "kebec", "kitlineq", "labrador", "maya_highlands", "maya_lowlands", "michoacan", "mississippi_delta", "mississippi_northern", "mississippi_southern", "mixteca", "nunavut", "oasisamerica", "oaxaca", "olmecatl", "plains_central", "qikiqtaaluk", "rocky_mountains", "sonora", "taqamkuk", "totonacapan", "tovaangar", "west_coast_na", "xaymaca", "yarumela", "yucatan", "zacatecas"
 	] },
 	{ id: "south_america", label: "South America", provinceCodes: [
-		"amazon_eastern", "amazon_western", "andean_central_coast", "andean_northern_coast", "andes_northern", "andes_southern", "andes_southern_coast", "caatinga", "central_andean", "central_plateau", "far_northern_andes", "guianas", "marajo", "maranhao", "mojos", "nicaragua", "orinoco", "pampas", "pampas_southern", "panama", "paraguai", "pindorama", "puna", "quitu", "rapa_nui", "ushuaia", "wallmapu"
+		"amazon_eastern", "amazon_western", "andean_central_coast", "andean_northern_coast", "andes_northern", "andes_southern", "andes_southern_coast", "aonikenk", "caatinga", "central_andean", "central_plateau", "far_northern_andes", "guianas", "marajo", "marajoara", "maranhao", "mojos", "nicaragua", "orinoco", "pampas", "pampas_southern", "panama", "paraguai", "pindorama", "puna", "quitu", "rapa_nui", "tupinamba", "ushuaia", "wallmapu"
 	] },
 ];
 

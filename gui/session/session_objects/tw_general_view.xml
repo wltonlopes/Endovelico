@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Batalha de campo da campanha: o general em primeira pessoa.
+     gui/session/tw_general_view.js preenche; tudo fica oculto fora do modo.
+     Texturas em art/textures/ui/session/tw_general/. -->
+<object size="0 0 100% 100%" ghost="true" z="60">
+<object name="twgTicker" size="0 0 0 0" ghost="true">
+	<action on="Tick">twgTick();</action>
+</object>
+
+<!-- Aviso no modo tático: Tab assume o general -->
+<object name="twgPrompt" size="50%-210 100 50%+210 124" type="image" sprite="color: 0 0 0 130" hidden="true" ghost="true">
+	<object name="twgPromptText" size="0 0 100% 100%" type="text" font="sans-bold-stroke-13" text_align="center" text_valign="center" textcolor="255 225 160" ghost="true"/>
+</object>
+
+<object name="twgHud" size="0 0 100% 100%" hidden="true" ghost="true">
+	<object name="twgVignette" size="0 0 100% 100%" type="image" sprite="stretched:session/tw_general/vignette_damage.png" hidden="true" ghost="true"/>
+
+	<!-- Batalhões do jogador (e o general inimigo) projetados na tela -->
+	<repeat count="40">
+		<object name="twgMarker[n]" size="0 0 0 0" hidden="true" ghost="true">
+			<object name="twgMarkerIcon[n]" size="50%-8 0 50%+8 16" type="image" ghost="true"/>
+			<object name="twgMarkerText[n]" size="0 15 100% 31" type="text" font="sans-bold-stroke-12" text_align="center" textcolor="230 230 210" ghost="true"/>
+		</object>
+	</repeat>
+
+	<object name="twgCrosshair" size="50%-20 50%-20 50%+20 50%+20" type="image" sprite="stretched:session/tw_general/crosshair.png" ghost="true"/>
+
+	<!-- General: nome, vida, habilidades -->
+	<object size="10 52 380 146" type="image" sprite="color: 0 0 0 140" ghost="true">
+		<object name="twgName" size="10 6 100%-10 26" type="text" font="sans-bold-stroke-14" textcolor="235 195 110" ghost="true"/>
+		<object size="10 30 100%-10 48" type="image" sprite="color: 40 20 20 200" ghost="true">
+			<object name="twgHealthBar" size="0 0 100% 100%" type="image" sprite="color: 190 45 35 230" ghost="true"/>
+			<object name="twgHealthText" size="0 0 100% 100%" type="text" font="sans-bold-stroke-12" text_align="center" text_valign="center" textcolor="255 255 255" ghost="true"/>
+		</object>
+		<object name="twgState" size="10 52 100%-10 70" type="text" font="sans-stroke-12" textcolor="220 220 200" ghost="true"/>
+		<object name="twgAbilities" size="10 70 100%-10 90" type="text" font="sans-stroke-12" textcolor="200 220 255" ghost="true"/>
+	</object>
+
+	<!-- Exército -->
+	<object size="100%-330 52 100%-10 146" type="image" sprite="color: 0 0 0 140" ghost="true">
+		<object name="twgArmy" size="10 6 100%-10 100%-6" type="text" font="sans-stroke-12" textcolor="210 230 200" ghost="true"/>
+	</object>
+
+	<object name="twgIntro" size="50%-420 110 50%+420 170" type="text" font="sans-bold-stroke-20" text_align="center" text_valign="center" textcolor="255 225 150" ghost="true"/>
+	<object name="twgFeed" size="50%-320 100%-170 50%+320 100%-60" type="text" font="sans-stroke-14" text_align="center" text_valign="bottom" textcolor="230 225 205" ghost="true"/>
+
+	<!-- Teclas -->
+	<object size="50%-470 100%-46 50%+470 100%-10" type="image" sprite="color: 0 0 0 120" ghost="true">
+		<object name="twgKeys" size="8 0 100%-8 100%" type="text" font="sans-stroke-12" text_align="center" text_valign="center" textcolor="220 215 190" ghost="true"/>
+	</object>
+
+	<object name="twgHelp" size="50%-330 50%-210 50%+330 50%+210" type="image" sprite="color: 0 0 0 190" hidden="true" ghost="true">
+		<object name="twgHelpText" size="24 18 100%-20 100%-14" type="text" font="sans-stroke-14" textcolor="230 230 215" ghost="true"/>
+	</object>
+</object>
+</object>

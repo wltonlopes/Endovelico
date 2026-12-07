@@ -71,6 +71,15 @@
 			cmpTrigger.TWGetBattleStatus(player) : undefined;
 	};
 	GuiInterface.prototype.exposedFunctions.TWGetBattleStatus = 1;
+
+	// General em primeira pessoa: posição, vida e marcadores (gui/session/tw_general_view.js).
+	GuiInterface.prototype.TWGetGeneralStatus = function(player)
+	{
+		const cmpTrigger = Engine.QueryInterface(SYSTEM_ENTITY, IID_Trigger);
+		return cmpTrigger && typeof cmpTrigger.TWGetGeneralStatus == "function" ?
+			cmpTrigger.TWGetGeneralStatus(player) : null;
+	};
+	GuiInterface.prototype.exposedFunctions.TWGetGeneralStatus = 1;
 }
 
 /**

@@ -380,6 +380,21 @@ function TWDraggedLine(entities, targets, line)
 			cmpTrigger.TWBattleChoice(player, cmd.choice, cmd.conquest);
 	};
 
+	// General em primeira pessoa (maps/scripts/TWGeneralView.js, gui/session/tw_general_view.js).
+	const twGeneral = function()
+	{
+		const cmpTrigger = Engine.QueryInterface(SYSTEM_ENTITY, IID_Trigger);
+		return cmpTrigger && typeof cmpTrigger.TWGeneralSetActive == "function" ? cmpTrigger : undefined;
+	};
+	const twNum = v => typeof v == "number" && isFinite(v) ? v : NaN;
+	g_Commands["tw-general-view"] = (player, cmd) => twGeneral()?.TWGeneralSetActive(player, !!cmd.on,
+		Array.isArray(cmd.battalions) ? cmd.battalions.filter(e => typeof e == "number") : []);
+	g_Commands["tw-general-move"] = (player, cmd) => twGeneral()?.TWGeneralMove(player, twNum(cmd.dx) || 0, twNum(cmd.dz) || 0, !!cmd.run, twNum(cmd.yaw));
+	g_Commands["tw-general-look"] = (player, cmd) => twGeneral()?.TWGeneralLook(player, twNum(cmd.yaw));
+	g_Commands["tw-general-attack"] = (player, cmd) => twGeneral()?.TWGeneralAttack(player,
+		typeof cmd.target == "number" ? cmd.target : INVALID_ENTITY, twNum(cmd.yaw));
+	g_Commands["tw-general-order"] = (player, cmd) => twGeneral()?.TWGeneralOrder(player, String(cmd.mode), twNum(cmd.x), twNum(cmd.z));
+
 	g_Commands["battalion-posture"] = function(player, cmd, data)
 	{
 		for (const ent of TWSplitBattalions(data.entities).leaders)

@@ -152,7 +152,8 @@ export function* generateMap(mapSettings)
 				createMountain(
 					scaleByMapSize(28, 40), Math.floor(scaleByMapSize(10, 16)), Math.floor(scaleByMapSize(16, 26)),
 					Math.floor(scaleByMapSize(4, 8)),
-					avoidClasses(clDeploy, 6), x + randFloat(-8, 8), z, tCliff, clHill, 14);
+					// createMountain indexa uma grade com x e z: precisam ser inteiros.
+					avoidClasses(clDeploy, 6), Math.round(x + randFloat(-8, 8)), Math.round(z), tCliff, clHill, 14);
 	}
 	yield 40;
 

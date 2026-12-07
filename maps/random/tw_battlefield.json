@@ -10,7 +10,8 @@
 		"PlayerPlacements": ["circle"],
 		"TriggerScripts": [
 			"scripts/TriggerHelper.js",
-			"scripts/TWFieldBattle.js"
+			"scripts/TWFieldBattle.js",
+			"scripts/TWGeneralView.js"
 		]
 	}
 }

@@ -59,6 +59,12 @@ function TWToggleSlowMotion()
 
 function TWUpdateUnitCards()
 {
+	// General em primeira pessoa (tw_general_view.js): os cartões ficam ocultos.
+	if (typeof g_TWG != "undefined" && g_TWG.active)
+	{
+		Engine.GetGUIObjectByName("twUnitCards").hidden = true;
+		return;
+	}
 	const panel = Engine.GetGUIObjectByName("twUnitCards");
 	if (!panel)
 		return;
