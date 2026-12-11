@@ -414,9 +414,44 @@ B["java"] = dict(B["indochina_forest"],
 B["malaya"] = dict(B["indochina_forest"],
 	fauna=[F("deer", 3, 3), F("boar", 3, 3), F("tapir_malayan", 2, 1), F("macaque_barbary", 2, 3), F("chicken", 2, 3),
 		F("peacock", 1, 2), F("elephant_asian", 2, 2), F("bear_black", 1, 1), F("panther_black", 1, 1), F("tiger", 1, 1)])
+# Philippines: no tigers, leopards, bears or elephants on the islands; the large predators are crocodiles and
+# pythons. Stand-ins: deer = Philippine sambar / Visayan spotted deer, boar = warty pigs, chicken = red junglefowl,
+# macaque = long-tailed macaque, buffalo = tamaraw and carabao, mallard = Philippine duck, snake = reticulated python,
+# monitor = water monitor, crocodile = Philippine and saltwater crocodiles.
+# Flora: dipterocarp forest (tropic_rainforest), balete figs (strangler, banyan), kalantas (toona), Philippine teak,
+# coconut and betel palms, bamboo; Benguet pine in the Cordillera; mangroves and coconut groves on the coasts.
 B["philippines"] = dict(_ASIA_TROPIC,
-	fauna=[F("deer", 4, 3), F("boar", 4, 3), F("macaque_barbary", 2, 3), F("chicken", 2, 3), F("buffalo_cape", 1, 3),
-		F("monitor_nile", 1, 1), F("crocodile_nile", 1, 1)], colour=(54, 112, 52))
+	base=mix(("tropic_grass_plants", 3), ("tropic_plants", 2), ("tropic_grass_b", 2), ("tropic_grass_d", 1),
+		("tropic_dirt_a_plants", 1)),
+	trees=[T("tropic_rainforest", 5), T("strangler", 2), T("banyan", 1), T("toona", 2), T("palm_tropical", 2),
+		T("palm_areca", 1), T("bamboo", 2), T("teak", 1), T("bush_tropic", 1)],
+	forest_density=0.7, scatter=0.03,
+	decor=[A("props/flora/shrub_tropic_plant_a", 3), A("props/flora/shrub_tropic_plant_b", 2), A("props/flora/ferns", 2),
+		A("props/flora/grass_tropic_field_tall", 3), A("props/flora/bush_tropic_a", 1)],
+	fauna=[F("deer", 5, 3), F("boar", 4, 3), F("macaque_barbary", 3, 3), F("chicken", 3, 3), F("buffalo_cape", 1, 2),
+		F("mallard", 1, 3), F("egret_little", 1, 2), F("monitor_nile", 1, 1), F("snake", 1, 1), F("crocodile_nile", 1, 1)],
+	colour=(54, 112, 52))
+B["philippine_montane"] = dict(B["philippines"],
+	base=mix(("tropic_grass_c", 3), ("tropic_grass_d", 2), ("tropic_dirt_b_plants", 2), ("alpine_grass_rocky", 1)),
+	forest="tropic_forestfloor_a", cliff="tropic_cliff_a_plants",
+	trees=[T("pine", 5), T("toona", 2), T("tropic_rainforest", 2), T("bamboo", 1), T("bush_tropic", 1)],
+	forest_density=0.55, scatter=0.02,
+	decor=[A("props/flora/ferns", 3), A("props/flora/grass_tropic_field_tall", 2), A("props/flora/bush_tropic_a", 2),
+		A("geology/highland1_moss", 1)],
+	fauna=[F("deer", 5, 3), F("boar", 4, 3), F("macaque_barbary", 2, 3), F("chicken", 1, 3), F("buffalo_cape", 1, 2)],
+	colour=(70, 112, 66))
+B["philippine_mangrove"] = dict(B["asian_mangrove"],
+	trees=[T("mangrove", 6), T("palm_tropical", 2), T("palm_tropic", 1)], forest_density=0.55,
+	fauna=[F("deer", 2, 3), F("macaque_barbary", 3, 3), F("egret_little", 2, 2), F("heron_gray", 1, 1), F("mallard", 2, 3),
+		F("monitor_nile", 1, 1), F("crocodile_nile", 1, 1)])
+B["palawan"] = dict(B["philippines"],
+	fauna=[F("boar", 5, 3), F("deer", 2, 3), F("macaque_barbary", 3, 3), F("chicken", 2, 3), F("otter", 1, 1),
+		F("monitor_nile", 2, 1), F("snake", 1, 1), F("crocodile_nile", 1, 1)])
+B["borneo"] = dict(B["philippines"],
+	trees=[T("tropic_rainforest", 6), T("strangler", 2), T("banyan", 1), T("palm_areca", 1), T("bamboo", 1), T("bush_tropic", 1)],
+	forest_density=0.8,
+	fauna=[F("boar", 4, 3), F("deer", 3, 3), F("macaque_barbary", 2, 3), F("chicken", 2, 3), F("elephant_asian", 1, 2),
+		F("monitor_nile", 1, 1), F("bear_black", 1, 1), F("leopard", 1, 1), F("crocodile_nile", 1, 1)])
 B["lanka_wet"] = dict(_ASIA_TROPIC,
 	fauna=[F("deer", 4, 3), F("deer_red", 2, 3), F("boar", 3, 3), F("macaque_barbary", 2, 3), F("peacock", 2, 2),
 		F("chicken", 2, 3), F("elephant_asian", 2, 2), F("bear_black", 1, 1), F("leopard", 1, 1)], colour=(52, 110, 50))
@@ -733,13 +768,15 @@ NO_SNOW = (999, 999)
 
 
 def M(file, name, climate, sea, regions, description, snow=NO_SNOW, crest=(0, 2), animal="gaia/fauna_rabbit_european",
-		highland=None, bases=None):
+		highland=None, bases=None, land_fauna=1.0):
 	config = dict(pmp=file + ".pmp", xml=file + ".xml", name=name, description=description, regions=regions,
 		crest=crest, snow=snow, sea=SEAS[sea], starting_animal=animal, unique_bases=True, **CLIMATE[climate])
 	if highland:
 		config["highland_fauna"] = highland
 	if bases:
 		config["auto_bases"] = bases
+	# Archipelagos: more tries for the land herds, most random points fall in the sea.
+	config["land_fauna"] = land_fauna
 	return config
 
 
@@ -750,6 +787,7 @@ HL_ATLAS = [F("macaque_barbary", 3, 3), F("goat", 3, 3), F("leopard", 1, 1)]
 HL_CENTRAL_ASIA = [F("goat", 3, 3), F("marmot_alpine", 2, 2), F("deer_red", 2, 3), F("leopard_snow", 1, 1)]
 HL_EAST_ASIA = [F("goat", 3, 3), F("deer", 2, 3), F("bear_black", 1, 1)]
 HL_TROPIC_ASIA = [F("deer", 3, 3), F("boar", 2, 3), F("bear_black", 1, 1), F("leopard", 1, 1)]
+HL_PHILIPPINES = [F("deer", 3, 3), F("boar", 3, 3), F("macaque_barbary", 1, 3)]
 HL_NORTH_AMERICA = [F("deer_red", 3, 3), F("sheep", 3, 3), F("bear_brown", 1, 1), F("puma", 1, 1)]
 HL_ANDES = [F("guanaco", 4, 3), F("llama", 2, 3), F("puma", 1, 1)]
 HL_MESOAMERICA = [F("deer_white_tailed", 3, 3), F("turkey", 2, 3), F("puma", 1, 1)]
@@ -998,10 +1036,16 @@ MAPS = {
 		"and black panthers, banteng, deer and peafowl in the forests.",
 		snow=(95, 95), animal=S + "chicken", highland=HL_TROPIC_ASIA),
 	"filipinas": M("Filipinas", "Filipinas", "tropical", "tropical",
-		zones("philippines", ("asian_mangrove", sea_coast(12))),
-		"The Philippine archipelago, from Luzon to Mindanao: forested volcanic islands, the barangays of the "
-		"sea peoples, Philippine deer, warty pigs, tamaraw and crocodiles.",
-		snow=(95, 95), animal=S + "chicken", highland=HL_TROPIC_ASIA),
+		zones("philippines",
+			("palawan", where(lambda x, z, e: (x < 215) & (z < 275))),
+			("borneo", where(lambda x, z, e: (x < 215) & (z < 115))),
+			("philippine_montane", lambda x, z, e, ctx: ndimage.maximum_filter(e, size=11) > 20),
+			("philippine_mangrove", sea_coast(12))),
+		"The Philippine archipelago, from Luzon to Mindanao, with Palawan and the northern tip of Borneo: "
+		"volcanic islands of dipterocarp forest, balete figs and bamboo, Benguet pines in the Cordillera, "
+		"mangroves and coconut groves on the coasts. Philippine deer, warty pigs, junglefowl, macaques, tamaraw, "
+		"pythons and crocodiles; pygmy elephants, sun bears and clouded leopards only in Borneo.",
+		snow=(95, 95), animal=S + "chicken", highland=HL_PHILIPPINES, land_fauna=3.0),
 
 	# ---- North America
 	"apalaches": M("Apalaches", "Apalaches", "temperate", "north_atlantic",

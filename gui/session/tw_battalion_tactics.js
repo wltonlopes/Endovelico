@@ -239,6 +239,16 @@ function TWBattalionSummary(battalion)
 			"vigor": tactics.vigor,
 			"state": coloredText(translate(g_TWVigorStates[tactics.vigorState]), g_TWVigorColors[tactics.vigorState])
 		});
+	// Fuga pelo fôlego (BattalionTactics.UpdateSprint): não obedece ordens.
+	if (tactics.routing)
+		text += "\n" + coloredText(tactics.sprinting ?
+			translate("Fleeing in panic: running for as long as its breath lasts. It will not obey orders.") :
+			tactics.catchingBreath ?
+				translate("Out of breath, catching its breath: it may rally once its morale recovers.") :
+				tactics.shattered ?
+					translate("Shattered and out of breath: trudging off the field, it runs again once it recovers its breath.") :
+					translate("Out of breath and pursued: falling back at a walk, it runs again once it recovers its breath."),
+			"230 110 90");
 	if (tactics.ammoMax !== undefined)
 		text += "\n" + (tactics.ammo > 0 ?
 			sprintf(translate("Ammunition: %(ammo)s / %(max)s"), { "ammo": tactics.ammo, "max": tactics.ammoMax }) :

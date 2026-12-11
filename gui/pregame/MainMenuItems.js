@@ -185,7 +185,7 @@ export const mainMenuItems = [
 			{
 				// Endovelico: modo batalha (gui/battle_mode/), portado do Mars Wars.
 				"caption": translate("Battle Mode"),
-				"tooltip": translate("Choose a battlefield and spend points on your starting army and the enemy's. No bases, no economy, only the battle: hold the control points and call reinforcements, which march in from the nearest map edge."),
+				"tooltip": translate("Custom battle, as in the campaign: each side gets a budget in gold and buys its battalions. Deploy your army and command your battalions until one side is destroyed or routed."),
 				"onPress": closePageCallback =>
 				{
 					closePageCallback({ [Engine.openRequest]: {

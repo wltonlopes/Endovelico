@@ -1,30 +1,50 @@
 /**
- * Battle Mode: tela de escolha do mapa e dos exércitos iniciais.
+ * Battle Mode: batalha personalizada no estilo Total War.
  *
- * - Mapas: mapas aleatórios padrão do 0 A.D. listados em
- *   simulation/data/battle_mode/battle_maps.json.
- * - Unidades e custos: simulation/data/battle_mode/army_catalog.json.
- * - A partida é sempre você (jogador 1) contra a IA (jogador 2). Vence quem
- *   eliminar todas as unidades do outro ou segurar mais da metade dos pontos
- *   de controle pelo tempo escolhido. O trigger maps/scripts/BattleMode.js
- *   troca as bases iniciais pelos exércitos e comanda a IA; os reforços
- *   entram pela borda do mapa mais próxima de cada jogador.
+ * - Cada lado escolhe a civilização, recebe um orçamento em ouro e compra
+ *   batalhões do roster da civ (simulation/data/total_warfield/rosters/),
+ *   pelos mesmos preços da campanha, até TW_CUSTOM_MAX_BATTALIONS. O general
+ *   é escolhido à parte e não custa nada.
+ * - A partida é a mesma batalha de campo da campanha: mapa
+ *   maps/random/tw_battlefield (terreno e bioma escolhidos aqui) e trigger
+ *   maps/scripts/TWFieldBattle.js, com fase de posicionamento, formações,
+ *   moral e o "diretor" que comanda o exército inimigo. Perde quem tiver
+ *   o exército destruído ou em debandada.
+ * - Você é sempre o jogador 1 (sul) e o inimigo o 2 (norte).
  */
 
-const g_BattleMapsList = "simulation/data/battle_mode/battle_maps.json";
-const g_BattleCatalogPath = "simulation/data/battle_mode/army_catalog.json";
-const g_BattleTriggerScript = "scripts/BattleMode.js";
-const g_BattleHoldTimes = [60, 120, 180, 300];
-const g_BattleDefaultHoldTime = 120;
+const g_BattleRosterPath = "simulation/data/total_warfield/rosters/";
+const g_BattleMap = "maps/random/tw_battlefield";
+const g_BattleBudgets = [1000, 2000, 3000, 4000, 6000, 8000, 12000, 16000];
+const g_BattleDefaultBudget = 4000;
+/** Limite de batalhões por exército, como no Total War. */
+const g_BattleMaxBattalions = 20;
 const g_BattleRowHeight = 40;
 const g_BattleRowGap = 4;
-const g_AIDifficulties = [
-	translateWithContext("aiDiff", "Sandbox"),
-	translateWithContext("aiDiff", "Very Easy"),
-	translateWithContext("aiDiff", "Easy"),
-	translateWithContext("aiDiff", "Medium"),
-	translateWithContext("aiDiff", "Hard"),
-	translateWithContext("aiDiff", "Very Hard")
+
+/** Categorias dos rosters, na ordem da lista; o peso é para o exército aleatório. */
+const g_BattleCategories = [
+	{ "id": "infantry_melee", "name": markForTranslation("Melee Infantry"), "weight": 5 },
+	{ "id": "infantry_ranged", "name": markForTranslation("Missile Infantry"), "weight": 3 },
+	{ "id": "champion_infantry", "name": markForTranslation("Elite Infantry"), "weight": 1 },
+	{ "id": "cavalry_melee", "name": markForTranslation("Melee Cavalry"), "weight": 2 },
+	{ "id": "cavalry_ranged", "name": markForTranslation("Missile Cavalry"), "weight": 1.5 },
+	{ "id": "champion_cavalry", "name": markForTranslation("Elite Cavalry"), "weight": 0.7 },
+	{ "id": "chariot", "name": markForTranslation("Chariots"), "weight": 0.5 },
+	{ "id": "elephant", "name": markForTranslation("War Elephants"), "weight": 0.5 },
+	{ "id": "siege", "name": markForTranslation("Siege Engines"), "weight": 0.3 }
+];
+
+/** Terrenos de maps/random/tw_battlefield.js. */
+const g_BattleTerrains = [
+	{ "id": "random", "name": markForTranslation("Random"), "description": markForTranslation("Any of the battlefields below.") },
+	{ "id": "plains", "name": markForTranslation("Plains"), "description": markForTranslation("Open ground with a few woods and gentle hills: room for cavalry to manoeuvre.") },
+	{ "id": "forest", "name": markForTranslation("Forest"), "description": markForTranslation("Dense woods between the armies: ambushes, broken lines, little room for cavalry.") },
+	{ "id": "hills", "name": markForTranslation("Hills"), "description": markForTranslation("High hills across the field: whoever holds the high ground has the advantage.") },
+	{ "id": "river", "name": markForTranslation("River"), "description": markForTranslation("A river splits the field and can only be crossed at the fords.") },
+	{ "id": "coast", "name": markForTranslation("Coast"), "description": markForTranslation("The sea covers one flank.") },
+	{ "id": "pass", "name": markForTranslation("Mountain Pass"), "description": markForTranslation("Mountains on both flanks: a narrow front where numbers count for less.") },
+	{ "id": "desert", "name": markForTranslation("Desert"), "description": markForTranslation("Sand and dunes, almost no trees.") }
 ];
 
 var g_BattleModePage;
@@ -41,10 +61,16 @@ class BattleModePage
 	constructor(closePageCallback)
 	{
 		this.closePageCallback = closePageCallback;
-		this.catalog = Engine.ReadJSONFile(g_BattleCatalogPath);
 		this.civData = loadCivData(true, false);
-		this.civs = Object.keys(this.catalog.Civs).filter(civ => this.civData[civ]);
-		this.unitData = {};
+		this.rosters = {};
+		this.categoryOrder = g_BattleCategories.map(category => category.id);
+		this.categoryNames = {};
+		for (const category of g_BattleCategories)
+			this.categoryNames[category.id] = translate(category.name);
+		this.civs = Engine.ListDirectoryFiles(g_BattleRosterPath, "*.json", false)
+			.map(path => path.slice(g_BattleRosterPath.length, -".json".length))
+			.filter(civ => this.civData[civ] && this.landUnits(civ).length)
+			.sort((a, b) => this.civData[a].Name.localeCompare(this.civData[b].Name));
 
 		// Lado 0 = você, lado 1 = inimigo.
 		this.sides = [
@@ -54,7 +80,7 @@ class BattleModePage
 		this.activeSide = 0;
 		this.autoFill(1);
 
-		this.setupMaps();
+		this.setupBattlefield();
 		this.setupControls();
 		this.render();
 	}
@@ -63,61 +89,70 @@ class BattleModePage
 	{
 		return {
 			"civ": civ,
-			"budget": this.catalog.DefaultBudget,
+			"budget": g_BattleDefaultBudget,
+			"general": this.heroes(civ).length ? 0 : -1,
 			"counts": {}
 		};
 	}
 
-	// ------------------------------------------------ mapas
+	// ------------------------------------------------ rosters
 
-	setupMaps()
+	roster(civ)
 	{
-		const mapData = Engine.ReadJSONFile(g_BattleMapsList) || {};
-		const entries = (mapData.Maps || []).map(path => ({ "Map": path })).concat(mapData.Variants || []);
-		this.maps = entries.filter(entry => Engine.FileExists(entry.Map + ".json")).map(entry => {
-			const data = Engine.ReadJSONFile(entry.Map + ".json");
-			return {
-				"path": entry.Map,
-				"name": translate(entry.Name || data?.settings?.Name || entry.Map.split("/").pop()),
-				"description": translate(entry.Description || data?.settings?.Description || ""),
-				"preview": data?.settings?.Preview,
-				// Variante sem pontos de controle: só o embate dos dois exércitos.
-				"controlPoints": entry.ControlPoints !== false
-			};
-		}).sort((a, b) => a.name.localeCompare(b.name));
-
-		// Previews são quadrados: ajusta a área para não esticar a imagem.
-		const preview = Engine.GetGUIObjectByName("mapPreview");
-		const box = preview.getComputedSize();
-		const side = Math.min(box.right - box.left, box.bottom - box.top);
-		const parent = preview.parent.getComputedSize();
-		const left = Math.round((parent.right - parent.left - side) / 2);
-		const top = Math.round(box.top - parent.top);
-		preview.size = left + " " + top + " " + (left + side) + " " + (top + side);
-
-		const mapList = Engine.GetGUIObjectByName("mapList");
-		mapList.list = this.maps.map(map => map.name);
-		mapList.list_data = this.maps.map(map => map.path);
-		mapList.onSelectionChange = () => this.renderMap();
-		if (this.maps.length)
-			mapList.selected = 0;
-
-		const sizes = g_Settings.MapSizes;
-		const mapSize = Engine.GetGUIObjectByName("mapSize");
-		mapSize.list = sizes.map(size => size.Name);
-		mapSize.list_data = sizes.map(size => size.Tiles);
-		mapSize.selected = Math.max(0, sizes.findIndex(size => size.Tiles == 256));
+		if (this.rosters[civ] === undefined)
+		{
+			const path = g_BattleRosterPath + civ + ".json";
+			this.rosters[civ] = Engine.FileExists(path) ? Engine.ReadJSONFile(path) : null;
+		}
+		return this.rosters[civ];
 	}
 
-	renderMap()
+	/** Batalhões de terra do roster (sem navios), na ordem das categorias. */
+	landUnits(civ)
 	{
-		const map = this.maps[Engine.GetGUIObjectByName("mapList").selected];
-		Engine.GetGUIObjectByName("mapDescription").caption = map ? map.description : "";
-		// Sem pontos de controle não há tempo de posse a escolher.
-		Engine.GetGUIObjectByName("holdTime").enabled = !map || map.controlPoints;
-		Engine.GetGUIObjectByName("mapPreview").sprite = map && map.preview ?
-			"stretched:session/icons/mappreview/" + map.preview : "";
-		this.renderStatus();
+		const roster = this.roster(civ);
+		if (!roster)
+			return [];
+		const order = this.categoryOrder;
+		return roster.units
+			.filter(unit => order.indexOf(unit.category) != -1 && Engine.TemplateExists(unit.template))
+			.sort((a, b) => order.indexOf(a.category) - order.indexOf(b.category) || a.cost - b.cost);
+	}
+
+	heroes(civ)
+	{
+		return (this.roster(civ)?.heroes || []).filter(hero => Engine.TemplateExists(hero.template));
+	}
+
+	// ------------------------------------------------ campo de batalha
+
+	setupBattlefield()
+	{
+		const terrainList = Engine.GetGUIObjectByName("terrainList");
+		terrainList.list = g_BattleTerrains.map(terrain => translate(terrain.name));
+		terrainList.list_data = g_BattleTerrains.map(terrain => terrain.id);
+		terrainList.onSelectionChange = () => {
+			const terrain = g_BattleTerrains[terrainList.selected];
+			Engine.GetGUIObjectByName("terrainDescription").caption = terrain ? translate(terrain.description) : "";
+		};
+		terrainList.selected = 0;
+
+		// Os biomas aceitos pelo mapa (SupportedBiomes de tw_battlefield.json).
+		const settings = new GameSettings().init();
+		settings.map.setType("random");
+		settings.map.selectMap(g_BattleMap);
+		const biomes = settings.biome.getAvailableBiomeData()
+			.filter(Boolean)
+			.sort((a, b) => translate(a.Title).localeCompare(translate(b.Title)));
+		const biomeSelect = Engine.GetGUIObjectByName("biomeSelect");
+		biomeSelect.list = [translateWithContext("biome", "Random")].concat(biomes.map(biome => translate(biome.Title)));
+		biomeSelect.list_data = ["random"].concat(biomes.map(biome => biome.Id));
+		biomeSelect.selected = 0;
+
+		const enemyStance = Engine.GetGUIObjectByName("enemyStance");
+		enemyStance.list = [translate("Attacks"), translate("Defends its position")];
+		enemyStance.list_data = ["attack", "defend"];
+		enemyStance.selected = 0;
 	}
 
 	// ------------------------------------------------ controles
@@ -137,24 +172,35 @@ class BattleModePage
 				return;
 			side.civ = civ;
 			side.counts = {};
+			side.general = this.heroes(civ).length ? 0 : -1;
 			if (this.activeSide == 1)
 				this.autoFill(1);
 			this.render();
 		};
 
 		const budgetSelect = Engine.GetGUIObjectByName("budgetSelect");
-		budgetSelect.list = this.catalog.Budgets.map(budget => sprintf(translate("%(points)s points"), { "points": budget }));
-		budgetSelect.list_data = this.catalog.Budgets;
+		budgetSelect.list = g_BattleBudgets.map(budget => sprintf(translate("%(gold)s gold"), { "gold": budget }));
+		budgetSelect.list_data = g_BattleBudgets;
 		budgetSelect.onSelectionChange = () => {
 			const side = this.sides[this.activeSide];
-			const budget = this.catalog.Budgets[budgetSelect.selected];
+			const budget = g_BattleBudgets[budgetSelect.selected];
 			if (budget === undefined || budget == side.budget)
 				return;
 			side.budget = budget;
-			// Ao reduzir o saldo, tira unidades até caber.
+			// Ao reduzir o orçamento, dispensa batalhões até caber.
 			this.trimToBudget(side);
 			if (this.activeSide == 1)
 				this.autoFill(1);
+			this.render();
+		};
+
+		const generalSelect = Engine.GetGUIObjectByName("generalSelect");
+		generalSelect.onSelectionChange = () => {
+			const side = this.sides[this.activeSide];
+			const index = generalSelect.list_data[generalSelect.selected];
+			if (index === undefined || index == side.general)
+				return;
+			side.general = index;
 			this.render();
 		};
 
@@ -178,16 +224,6 @@ class BattleModePage
 			Engine.GetGUIObjectByName("unitPlus[" + i + "]").onPress = () => this.changeCount(i, +1);
 		}
 
-		const holdTime = Engine.GetGUIObjectByName("holdTime");
-		holdTime.list = g_BattleHoldTimes.map(seconds => sprintf(translatePlural("%(min)s minute", "%(min)s minutes", seconds / 60), { "min": seconds / 60 }));
-		holdTime.list_data = g_BattleHoldTimes;
-		holdTime.selected = g_BattleHoldTimes.indexOf(g_BattleDefaultHoldTime);
-
-		const aiDifficulty = Engine.GetGUIObjectByName("aiDifficulty");
-		aiDifficulty.list = g_AIDifficulties;
-		aiDifficulty.list_data = g_AIDifficulties.map((name, i) => i);
-		aiDifficulty.selected = 3;
-
 		Engine.GetGUIObjectByName("backButton").onPress = () => this.closePageCallback({
 			[Engine.openRequest]: { "page": "page_pregame.xml" }
 		});
@@ -210,87 +246,111 @@ class BattleModePage
 
 	// ------------------------------------------------ exército
 
-	catalogFor(civ)
-	{
-		const order = this.catalog.Categories.map(category => category.Id);
-		return (this.catalog.Civs[civ] || [])
-			.filter(entry => Engine.TemplateExists(entry.Template))
-			.sort((a, b) => order.indexOf(a.Category) - order.indexOf(b.Category));
-	}
-
-	getUnitData(entry)
-	{
-		const template = entry.Template;
-		if (!this.unitData[template])
-		{
-			const identity = Engine.GetTemplate(template)?.Identity || {};
-			this.unitData[template] = {
-				"name": translate(entry.Name || identity.SpecificName || identity.GenericName || template.split("/").pop()),
-				"icon": identity.Icon
-			};
-		}
-		return this.unitData[template];
-	}
-
 	spent(side)
 	{
-		return this.catalogFor(side.civ).reduce((sum, entry) => sum + entry.Cost * (side.counts[entry.Template] || 0), 0);
+		return this.landUnits(side.civ).reduce((sum, unit) => sum + unit.cost * (side.counts[unit.key] || 0), 0);
 	}
 
-	canBuy(side, entry)
+	battalions(side)
 	{
-		return (side.counts[entry.Template] || 0) < entry.Max && this.spent(side) + entry.Cost <= side.budget;
+		return Object.keys(side.counts).reduce((sum, key) => sum + side.counts[key], 0);
+	}
+
+	soldiers(side)
+	{
+		return this.landUnits(side.civ).reduce((sum, unit) => sum + unit.size * (side.counts[unit.key] || 0), 0);
+	}
+
+	canBuy(side, unit)
+	{
+		return this.battalions(side) < g_BattleMaxBattalions && this.spent(side) + unit.cost <= side.budget;
 	}
 
 	changeCount(row, delta)
 	{
 		const side = this.sides[this.activeSide];
-		const entry = this.catalogFor(side.civ)[row];
-		if (!entry)
+		const unit = this.landUnits(side.civ)[row];
+		if (!unit || delta > 0 && !this.canBuy(side, unit))
 			return;
-		const count = side.counts[entry.Template] || 0;
-		if (delta > 0 && !this.canBuy(side, entry))
-			return;
-		side.counts[entry.Template] = Math.max(0, count + delta);
+		side.counts[unit.key] = Math.max(0, (side.counts[unit.key] || 0) + delta);
+		if (!side.counts[unit.key])
+			delete side.counts[unit.key];
 		this.render();
 	}
 
 	trimToBudget(side)
 	{
-		const entries = this.catalogFor(side.civ).slice().sort((a, b) => b.Cost - a.Cost);
+		const units = this.landUnits(side.civ).slice().sort((a, b) => b.cost - a.cost);
 		while (this.spent(side) > side.budget)
 		{
-			const entry = entries.find(e => side.counts[e.Template] > 0);
-			if (!entry)
+			const unit = units.find(u => side.counts[u.key] > 0);
+			if (!unit)
 				break;
-			--side.counts[entry.Template];
+			if (!--side.counts[unit.key])
+				delete side.counts[unit.key];
 		}
 	}
 
 	/**
-	 * Exército aleatório equilibrado (pesos em AutoFillWeights do catálogo):
-	 * mais infantaria, alguma cavalaria, poucos campeões, cerco e heróis.
+	 * Exército aleatório equilibrado: mais infantaria, alguma cavalaria,
+	 * poucos campeões, elefantes e cerco; e um general ao acaso.
 	 */
 	autoFill(sideIndex)
 	{
 		const side = this.sides[sideIndex];
 		side.counts = {};
-		const weights = this.catalog.AutoFillWeights || {};
-		const weightOf = category => weights[category] !== undefined ? weights[category] : 1;
-		const entries = this.catalogFor(side.civ);
+		const heroes = this.heroes(side.civ);
+		side.general = heroes.length ? Math.floor(Math.random() * heroes.length) : -1;
+		const weightOf = unit => g_BattleCategories.find(category => category.id == unit.category)?.weight || 1;
+		const units = this.landUnits(side.civ);
 		for (let guard = 0; guard < 200; ++guard)
 		{
-			const options = entries.filter(entry => this.canBuy(side, entry));
+			const options = units.filter(unit => this.canBuy(side, unit));
 			if (!options.length)
 				break;
-			const total = options.reduce((sum, entry) => sum + weightOf(entry.Category), 0);
+			const total = options.reduce((sum, unit) => sum + weightOf(unit), 0);
 			let roll = Math.random() * total;
-			const pick = options.find(entry => (roll -= weightOf(entry.Category)) < 0) || options[0];
-			side.counts[pick.Template] = (side.counts[pick.Template] || 0) + 1;
+			const pick = options.find(unit => (roll -= weightOf(unit)) < 0) || options[0];
+			side.counts[pick.key] = (side.counts[pick.key] || 0) + 1;
 		}
 	}
 
 	// ------------------------------------------------ desenho
+
+	unitTooltip(unit)
+	{
+		const stats = unit.stats || {};
+		const lines = [
+			setStringTags(translate(unit.name), { "font": "sans-bold-16" }) +
+				(unit.specificName ? " (" + translate(unit.specificName) + ")" : ""),
+			sprintf(translate("%(category)s · %(size)s soldiers · %(cost)s gold"), {
+				"category": this.categoryNames[unit.category] || unit.category,
+				"size": unit.size,
+				"cost": unit.cost
+			}),
+			sprintf(translate("Health %(hp)s · Armor %(armor)s · Speed %(speed)s"), {
+				"hp": Math.round(stats.hp || 0),
+				"armor": stats.armor || 0,
+				"speed": stats.speed || 0
+			})
+		];
+		if (stats.melee)
+			lines.push(sprintf(translate("Melee attack %(damage)s"), { "damage": stats.melee }));
+		if (stats.ranged)
+			lines.push(sprintf(translate("Ranged attack %(damage)s, range %(range)s m"), { "damage": stats.ranged, "range": stats.range }));
+		const abilities = [];
+		if (unit.charge)
+			abilities.push(translate("charge"));
+		if (unit.brace)
+			abilities.push(translate("brace against cavalry"));
+		if (unit.stealth)
+			abilities.push(translate("hide"));
+		for (const formation of unit.formations || [])
+			abilities.push(translate(formation));
+		if (abilities.length)
+			lines.push(sprintf(translate("Abilities: %(list)s"), { "list": abilities.join(", ") }));
+		return lines.join("\n");
+	}
 
 	render()
 	{
@@ -303,37 +363,48 @@ class BattleModePage
 		if (civSelect.selected != this.civs.indexOf(side.civ))
 			civSelect.selected = this.civs.indexOf(side.civ);
 		const budgetSelect = Engine.GetGUIObjectByName("budgetSelect");
-		if (budgetSelect.selected != this.catalog.Budgets.indexOf(side.budget))
-			budgetSelect.selected = this.catalog.Budgets.indexOf(side.budget);
+		if (budgetSelect.selected != g_BattleBudgets.indexOf(side.budget))
+			budgetSelect.selected = g_BattleBudgets.indexOf(side.budget);
+
+		// Generais da civ; o índice no roster vai em list_data.
+		const heroes = this.heroes(side.civ);
+		const generalSelect = Engine.GetGUIObjectByName("generalSelect");
+		generalSelect.list = [translate("No general")].concat(heroes.map(hero => translate(hero.name)));
+		generalSelect.list_data = [-1].concat(heroes.map((hero, i) => i));
+		generalSelect.selected = side.general + 1;
 
 		const spent = this.spent(side);
-		Engine.GetGUIObjectByName("budgetText").caption = sprintf(translate("Points spent: %(spent)s / %(budget)s"), {
-			"spent": spent,
-			"budget": side.budget
-		});
+		Engine.GetGUIObjectByName("budgetText").caption = sprintf(
+			translate("Gold spent: %(spent)s / %(budget)s    Battalions: %(battalions)s / %(max)s    Soldiers: %(soldiers)s"), {
+				"spent": spent,
+				"budget": side.budget,
+				"battalions": this.battalions(side),
+				"max": g_BattleMaxBattalions,
+				"soldiers": this.soldiers(side)
+			});
 		Engine.GetGUIObjectByName("budgetBar").size = "0 0 " + Math.min(100, Math.round(spent / side.budget * 100)) + "% 100%";
 
-		const categories = {};
-		for (const category of this.catalog.Categories)
-			categories[category.Id] = translate(category.Name);
-
-		const entries = this.catalogFor(side.civ);
+		const units = this.landUnits(side.civ);
 		for (let i = 0; i < this.rowCount(); ++i)
 		{
-			const entry = entries[i];
-			Engine.GetGUIObjectByName("unitRow[" + i + "]").hidden = !entry;
-			if (!entry)
+			const unit = units[i];
+			const row = Engine.GetGUIObjectByName("unitRow[" + i + "]");
+			row.hidden = !unit;
+			if (!unit)
 				continue;
-			const data = this.getUnitData(entry);
-			const count = side.counts[entry.Template] || 0;
-			Engine.GetGUIObjectByName("unitIcon[" + i + "]").sprite = data.icon ?
-				"stretched:session/portraits/" + data.icon : "";
-			Engine.GetGUIObjectByName("unitName[" + i + "]").caption = data.name;
-			Engine.GetGUIObjectByName("unitInfo[" + i + "]").caption = categories[entry.Category] || entry.Category;
-			Engine.GetGUIObjectByName("unitCost[" + i + "]").caption = sprintf(translate("%(cost)s pts"), { "cost": entry.Cost });
+			const count = side.counts[unit.key] || 0;
+			row.tooltip = this.unitTooltip(unit);
+			row.sprite = count ? "color: 215 170 80 40" : "color: 255 255 255 10";
+			Engine.GetGUIObjectByName("unitIcon[" + i + "]").sprite = unit.icon ? "stretched:session/portraits/" + unit.icon : "";
+			Engine.GetGUIObjectByName("unitName[" + i + "]").caption = translate(unit.name);
+			Engine.GetGUIObjectByName("unitInfo[" + i + "]").caption = sprintf(translate("%(category)s · %(size)s soldiers"), {
+				"category": this.categoryNames[unit.category] || unit.category,
+				"size": unit.size
+			});
+			Engine.GetGUIObjectByName("unitCost[" + i + "]").caption = sprintf(translate("%(cost)s gold"), { "cost": unit.cost });
 			Engine.GetGUIObjectByName("unitCount[" + i + "]").caption = String(count);
 			Engine.GetGUIObjectByName("unitMinus[" + i + "]").enabled = count > 0;
-			Engine.GetGUIObjectByName("unitPlus[" + i + "]").enabled = this.canBuy(side, entry);
+			Engine.GetGUIObjectByName("unitPlus[" + i + "]").enabled = this.canBuy(side, unit);
 		}
 
 		this.renderStatus();
@@ -348,28 +419,55 @@ class BattleModePage
 
 	getProblem()
 	{
-		if (!this.maps || !this.maps.length)
-			return translate("No maps listed in simulation/data/battle_mode/battle_maps.json.");
-		if (Engine.GetGUIObjectByName("mapList").selected < 0)
-			return translate("Choose a map.");
-		if (!this.spent(this.sides[0]))
-			return translate("Your army is empty.");
-		if (!this.spent(this.sides[1]))
-			return translate("The enemy army is empty.");
+		if (!this.civs.length)
+			return translate("No civilisation has a battalion roster.");
+		if (!this.battalions(this.sides[0]))
+			return translate("Your army has no battalions.");
+		if (!this.battalions(this.sides[1]))
+			return translate("The enemy army has no battalions.");
 		return undefined;
 	}
 
 	// ------------------------------------------------ início da partida
 
-	armyFor(side)
+	/**
+	 * Exército no formato de settings.TotalWarfield.armies: um item por
+	 * batalhão, completo e sem experiência; as máquinas de cerco do mesmo
+	 * tipo vão juntas ("strength" = número de máquinas).
+	 */
+	armyFor(side, playerID)
 	{
-		return this.catalogFor(side.civ)
-			.filter(entry => side.counts[entry.Template] > 0)
-			.map(entry => ({
-				"template": entry.Template,
-				"category": entry.Category,
-				"count": side.counts[entry.Template]
-			}));
+		const army = [];
+		for (const unit of this.landUnits(side.civ))
+		{
+			const count = side.counts[unit.key] || 0;
+			if (!count)
+				continue;
+			if (unit.category == "siege")
+			{
+				army.push({
+					"id": "custom_" + playerID + "_" + unit.key,
+					"template": unit.template,
+					"strength": unit.size * count,
+					"siege": true
+				});
+				continue;
+			}
+			for (let i = 0; i < count; ++i)
+				army.push({
+					"id": "custom_" + playerID + "_" + unit.key + "_" + i,
+					"template": unit.template,
+					"strength": unit.size,
+					"xp": 0
+				});
+		}
+		return army;
+	}
+
+	generalFor(side, playerID)
+	{
+		const hero = this.heroes(side.civ)[side.general];
+		return hero ? { "id": "custom_general_" + playerID, "template": hero.template, "name": translate(hero.name) } : undefined;
 	}
 
 	startBattle()
@@ -377,48 +475,48 @@ class BattleModePage
 		if (this.getProblem())
 			return;
 
-		const map = this.maps[Engine.GetGUIObjectByName("mapList").selected];
-		const mapSize = Engine.GetGUIObjectByName("mapSize");
-		const difficulty = Engine.GetGUIObjectByName("aiDifficulty").selected;
+		const terrainList = Engine.GetGUIObjectByName("terrainList");
+		const biomeSelect = Engine.GetGUIObjectByName("biomeSelect");
+		const enemyStance = Engine.GetGUIObjectByName("enemyStance");
 
 		const gameSettings = new GameSettings().init();
 		gameSettings.map.setType("random");
-		gameSettings.map.selectMap(map.path);
-		gameSettings.mapSize.setSize(+mapSize.list_data[mapSize.selected]);
+		gameSettings.map.selectMap(g_BattleMap);
+		// Como na campanha: exércitos grandes precisam de mais campo.
+		const soldiers = this.soldiers(this.sides[0]) + this.soldiers(this.sides[1]);
+		gameSettings.mapSize.setSize(soldiers > 400 ? 256 : 192);
+		gameSettings.biome.setBiome(biomeSelect.list_data[biomeSelect.selected] || "random");
 		gameSettings.playerCount.setNb(2);
 		gameSettings.playerCiv.setValue(0, this.sides[0].civ);
 		gameSettings.playerCiv.setValue(1, this.sides[1].civ);
-		gameSettings.playerAI.set(1, {
-			"bot": "petra",
-			"difficulty": difficulty,
-			"behavior": "aggressive"
-		});
-		// Sem nômade: o mapa põe cada jogador na posição planejada; o trigger
-		// remove a base e cria o exército ali.
 		gameSettings.nomad.setEnabled(false);
-		// Duas formas de vencer: eliminar o inimigo ou segurar a maioria dos
-		// pontos de controle. Nas variantes sem pontos de controle, só a
-		// primeira: é o embate dos dois exércitos.
-		gameSettings.victoryConditions.fromList(map.controlPoints ?
-			["conquest_units", "control_points"] : ["conquest_units"]);
-		gameSettings.triggerScripts.customScripts.add(g_BattleTriggerScript);
-		const battleMode = {
+		// Sem condições de vitória do jogo: o trigger decide (exército
+		// destruído ou em debandada), como nas batalhas da campanha.
+		gameSettings.victoryConditions.fromList([]);
+
+		const playerGeneral = this.generalFor(this.sides[0], 1);
+		gameSettings.totalWarfield.setValue({
+			"terrain": terrainList.list_data[terrainList.selected] || "random",
 			"armies": {
-				"1": this.armyFor(this.sides[0]),
-				"2": this.armyFor(this.sides[1])
+				"1": this.armyFor(this.sides[0], 1),
+				"2": this.armyFor(this.sides[1], 2)
 			},
-			// Pontos não gastos viram pontos de reforço na partida.
-			"reinforcements": {
-				"1": this.sides[0].budget - this.spent(this.sides[0]),
-				"2": this.sides[1].budget - this.spent(this.sides[1])
+			"generals": {
+				"1": playerGeneral,
+				"2": this.generalFor(this.sides[1], 2)
 			},
-			"aiAttack": true
-		};
-		if (map.controlPoints)
-			battleMode.controlPoints = {
-				"holdTime": g_BattleHoldTimes[Engine.GetGUIObjectByName("holdTime").selected] || g_BattleDefaultHoldTime
-			};
-		gameSettings.battleMode.setValue(battleMode);
+			// O exército inimigo é comandado pelo diretor do trigger.
+			"ai": [2],
+			// Na defensiva, o inimigo espera em posição até você se aproximar.
+			"defender": enemyStance.list_data[enemyStance.selected] == "defend" ? 2 : undefined
+		});
+
+		// Visão em primeira pessoa do general (gui/session/tw_general_view.js):
+		// o motor só lê a configuração da câmera no começo da partida.
+		if (playerGeneral)
+			twGeneralViewApplyConfig(twGeneralViewEye(playerGeneral.template));
+		else
+			twGeneralViewRestoreConfig();
 
 		const playerAssignments = {
 			"local": {

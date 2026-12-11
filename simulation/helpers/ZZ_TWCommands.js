@@ -12,6 +12,7 @@
  * - Parar e apagar valem para o batalhão inteiro; postura (stance) vale
  *   para o líder, que decide quando o batalhão luta.
  * - "battalion-posture": formação do batalhão (BattalionTactics).
+ * - Batalhões em fuga não recebem ordens (TWSplitBattalions).
  */
 
 /** Espaço entre batalhões vizinhos numa linha (m). */
@@ -21,13 +22,22 @@ const TW_LINE_GAP = 4;
 // compartilhado. Por isso cada comando abaixo separa os batalhões antes de
 // chamar o original, que nunca os recebe (nem os põe em formações).
 
-/** Separa líderes de batalhão das demais entidades (já sem soldados). */
+/**
+ * Separa líderes de batalhão das demais entidades (já sem soldados).
+ * Batalhões em fuga ficam de fora: em pânico, não obedecem ordens (como no
+ * Total War); só o general os reagrupa (habilidade rally).
+ */
 function TWSplitBattalions(ents)
 {
 	const leaders = [];
 	const others = [];
 	for (const ent of CollapseBattalionEntities(ents || []))
-		(Engine.QueryInterface(ent, IID_BattalionLeader) ? leaders : others).push(ent);
+	{
+		if (!Engine.QueryInterface(ent, IID_BattalionLeader))
+			others.push(ent);
+		else if (!Engine.QueryInterface(ent, IID_BattalionTactics)?.IsRouting())
+			leaders.push(ent);
+	}
 	return { "leaders": leaders, "others": others };
 }
 

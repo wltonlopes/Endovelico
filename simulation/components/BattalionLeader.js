@@ -438,8 +438,11 @@ BattalionLeader.prototype.UpdateBattalion = function()
 	const angle = this.UpdateFacing(cmpPosition);
 	const cmpTactics = Engine.QueryInterface(this.entity, IID_BattalionTactics);
 	const charging = !!cmpTactics?.IsRunningIn();
+	// Em fuga, enquanto há fôlego, todos correm (BattalionTactics.UpdateSprint).
+	const sprinting = !!cmpTactics?.IsSprinting();
+	const running = charging || sprinting;
 	const leash = this.GetLeash(cmpTactics);
-	Engine.QueryInterface(this.entity, IID_UnitMotion)?.SetSpeedMultiplier(charging ?
+	Engine.QueryInterface(this.entity, IID_UnitMotion)?.SetSpeedMultiplier(running ?
 		Engine.QueryInterface(this.entity, IID_UnitMotion).GetRunMultiplier() : 1);
 	const count = this.members.length;
 	let index = 0;
@@ -459,7 +462,7 @@ BattalionLeader.prototype.UpdateBattalion = function()
 		// (perseguindo alguém) larga o alvo e volta para a formação.
 		if (this.IsInCombat(cmpUnitAI))
 		{
-			cmpUnitMotion?.SetSpeedMultiplier(charging ? cmpUnitMotion.GetRunMultiplier() : 1);
+			cmpUnitMotion?.SetSpeedMultiplier(running ? cmpUnitMotion.GetRunMultiplier() : 1);
 			const away = cmpMemberPosition.GetPosition2D().distanceTo(new Vector2D(target.x, target.y));
 			if (!charging && cmpUnitAI.order.type == "Attack" && away > leash && !this.IsRangedAttack(cmpUnitAI))
 				cmpUnitAI.Stop(false);
@@ -468,7 +471,7 @@ BattalionLeader.prototype.UpdateBattalion = function()
 
 		const distance = cmpMemberPosition.GetPosition2D().distanceTo(new Vector2D(target.x, target.y));
 		if (cmpUnitMotion)
-			cmpUnitMotion.SetSpeedMultiplier(distance > this.CATCH_UP_DISTANCE ? cmpUnitMotion.GetRunMultiplier() : 1);
+			cmpUnitMotion.SetSpeedMultiplier(running || distance > this.CATCH_UP_DISTANCE ? cmpUnitMotion.GetRunMultiplier() : 1);
 
 		if (distance < 0.5)
 		{

@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-	Battle Mode: escolha do mapa (lista em simulation/data/battle_mode/battle_maps.json)
-	e dos exércitos iniciais dos dois lados, comprados com um saldo de pontos.
+	Battle Mode: batalha personalizada no estilo Total War. Escolha do campo
+	(terreno e bioma do mapa tw_battlefield) e dos dois exércitos de batalhões,
+	comprados com um orçamento em ouro (gui/battle_mode/BattleModePage.js).
 -->
 <objects>
 	<script directory="gui/common/"/>
@@ -19,29 +20,29 @@
 			<translatableAttribute id="caption">BATTLE MODE</translatableAttribute>
 		</object>
 		<object type="text" style="BattleSubtitle" size="32 56 100%-32 92">
-			<translatableAttribute id="caption">Choose the battlefield and spend points on the starting armies; unspent points become reinforcements, which march in from the nearest map edge. Win by destroying every enemy unit or by holding more than half of the control points.</translatableAttribute>
+			<translatableAttribute id="caption">Custom battle: each side gets a budget in gold and buys its battalions from its civilisation's roster, up to 20. Deploy your army, then command your battalions until one army is destroyed or routed.</translatableAttribute>
 		</object>
 		<object type="image" sprite="BattleAccentLine" ghost="true" size="32 93 92 95"/>
 
-		<!-- Mapa -->
+		<!-- Campo de batalha -->
 		<object type="image" style="SubmenuPanel" size="24 100 32% 100%-76">
 			<object type="text" style="BattleSubtitle" size="14 10 100%-14 30" font="sans-bold-16">
 				<translatableAttribute id="caption">Battlefield</translatableAttribute>
 			</object>
-			<object name="mapList" type="list" style="ModernList" size="14 36 100%-14 38%"/>
-			<object name="mapPreview" type="image" size="14 38%+10 100%-14 100%-184"/>
-			<object name="mapDescription" type="text" style="BattleSmallText" size="14 100%-176 100%-14 100%-82" text_valign="top"
-				scrollbar="true" scrollbar_style="ModernScrollBar"/>
+			<object name="terrainList" type="list" style="ModernList" size="14 36 100%-14 50%"/>
+			<object name="terrainDescription" type="text" style="BattleSmallText" size="14 50%+8 100%-14 100%-82" text_valign="top"/>
 			<object type="text" style="BattleSmallText" size="14 100%-76 110 100%-48">
-				<translatableAttribute id="caption">Hold points:</translatableAttribute>
+				<translatableAttribute id="caption">Biome:</translatableAttribute>
 			</object>
-			<object name="holdTime" type="dropdown" style="ModernDropDown" size="112 100%-76 100%-14 100%-48">
-				<translatableAttribute id="tooltip">How long a side must hold more than half of the control points to win.</translatableAttribute>
+			<object name="biomeSelect" type="dropdown" style="ModernDropDown" size="112 100%-76 100%-14 100%-48">
+				<translatableAttribute id="tooltip">Climate and vegetation of the battlefield.</translatableAttribute>
 			</object>
 			<object type="text" style="BattleSmallText" size="14 100%-42 110 100%-14">
-				<translatableAttribute id="caption">Map size:</translatableAttribute>
+				<translatableAttribute id="caption">Enemy:</translatableAttribute>
 			</object>
-			<object name="mapSize" type="dropdown" style="ModernDropDown" size="112 100%-42 100%-14 100%-14"/>
+			<object name="enemyStance" type="dropdown" style="ModernDropDown" size="112 100%-42 100%-14 100%-14">
+				<translatableAttribute id="tooltip">Whether the enemy army marches against you or waits in position for you to come.</translatableAttribute>
+			</object>
 		</object>
 
 		<!-- Exércitos -->
@@ -56,32 +57,39 @@
 			<object type="text" style="BattleSmallText" size="14 56 100 84">
 				<translatableAttribute id="caption">Civilization:</translatableAttribute>
 			</object>
-			<object name="civSelect" type="dropdown" style="ModernDropDown" size="100 56 40% 84"/>
-			<object type="text" style="BattleSmallText" size="40%+16 56 40%+100 84">
-				<translatableAttribute id="caption">Budget:</translatableAttribute>
+			<object name="civSelect" type="dropdown" style="ModernDropDown" size="100 56 50%-8 84"/>
+			<object type="text" style="BattleSmallText" size="50%+8 56 50%+80 84">
+				<translatableAttribute id="caption">General:</translatableAttribute>
 			</object>
-			<object name="budgetSelect" type="dropdown" style="ModernDropDown" size="40%+100 56 70% 84"/>
-			<object name="autoFillButton" type="button" style="StoneButton" size="70%+12 56 85%+2 84">
+			<object name="generalSelect" type="dropdown" style="ModernDropDown" size="50%+80 56 100%-14 84">
+				<translatableAttribute id="tooltip">The general commands the army from the field and does not cost gold.</translatableAttribute>
+			</object>
+
+			<object type="text" style="BattleSmallText" size="14 92 100 120">
+				<translatableAttribute id="caption">Funds:</translatableAttribute>
+			</object>
+			<object name="budgetSelect" type="dropdown" style="ModernDropDown" size="100 92 50%-8 120"/>
+			<object name="autoFillButton" type="button" style="StoneButton" size="50%+8 92 75%-4 120">
 				<translatableAttribute id="caption">Random</translatableAttribute>
 			</object>
-			<object name="clearButton" type="button" style="StoneButton" size="85%+8 56 100%-14 84">
+			<object name="clearButton" type="button" style="StoneButton" size="75%+4 92 100%-14 120">
 				<translatableAttribute id="caption">Clear</translatableAttribute>
 			</object>
 
-			<!-- Pontos gastos -->
-			<object name="budgetText" type="text" style="BattleSmallText" size="14 94 100%-14 114"/>
-			<object type="image" sprite="color: 255 255 255 20" size="14 118 100%-14 124">
+			<!-- Ouro gasto -->
+			<object name="budgetText" type="text" style="BattleSmallText" size="14 128 100%-14 148"/>
+			<object type="image" sprite="color: 255 255 255 20" size="14 152 100%-14 158">
 				<object name="budgetBar" type="image" sprite="color: 215 170 80 230" size="0 0 0% 100%"/>
 			</object>
 
 			<!-- Linhas de unidades (duas colunas) -->
-			<object name="unitRows" size="14 136 100%-14 100%-14">
+			<object name="unitRows" size="14 168 100%-14 100%-14">
 				<repeat count="20" var="n">
-					<object name="unitRow[n]" type="image" sprite="color: 255 255 255 10" hidden="true">
-						<object name="unitIcon[n]" type="image" size="3 3 37 37"/>
-						<object name="unitName[n]" type="text" style="BattleSmallText" size="44 1 100%-146 20" font="sans-bold-13"/>
-						<object name="unitInfo[n]" type="text" style="BattleSmallText" size="44 19 100%-146 39"/>
-						<object name="unitCost[n]" type="text" style="BattleSmallText" size="100%-144 2 100%-104 38" text_align="right"/>
+					<object name="unitRow[n]" type="image" sprite="color: 255 255 255 10" hidden="true" tooltip_style="sessionToolTip">
+						<object name="unitIcon[n]" type="image" size="3 3 37 37" ghost="true"/>
+						<object name="unitName[n]" type="text" style="BattleSmallText" size="44 1 100%-146 20" font="sans-bold-13" ghost="true"/>
+						<object name="unitInfo[n]" type="text" style="BattleSmallText" size="44 19 100%-146 39" ghost="true"/>
+						<object name="unitCost[n]" type="text" style="BattleSmallText" size="100%-144 2 100%-104 38" text_align="right" ghost="true"/>
 						<object name="unitMinus[n]" type="button" style="StoneButton" size="100%-100 6 100%-72 34">-</object>
 						<object name="unitCount[n]" type="text" style="BattleTitle" size="100%-70 2 100%-34 38" text_align="center" font="sans-bold-18"/>
 						<object name="unitPlus[n]" type="button" style="StoneButton" size="100%-32 6 100%-4 34">+</object>
@@ -94,11 +102,7 @@
 		<object name="backButton" type="button" style="StoneButton" size="24 100%-58 224 100%-22">
 			<translatableAttribute id="caption">Back</translatableAttribute>
 		</object>
-		<object type="text" style="BattleSmallText" size="50%-230 100%-58 50%-60 100%-22" text_align="right">
-			<translatableAttribute id="caption">Enemy AI difficulty:</translatableAttribute>
-		</object>
-		<object name="aiDifficulty" type="dropdown" style="ModernDropDown" size="50%-50 100%-54 50%+150 100%-26"/>
-		<object name="statusText" type="text" style="BattleSmallText" size="50%+170 100%-58 100%-250 100%-22" text_align="right"/>
+		<object name="statusText" type="text" style="BattleSmallText" size="240 100%-58 100%-250 100%-22" text_align="right"/>
 		<object name="startButton" type="button" style="StoneButtonFancy" size="100%-234 100%-58 100%-24 100%-22">
 			<translatableAttribute id="caption">Start Battle</translatableAttribute>
 		</object>

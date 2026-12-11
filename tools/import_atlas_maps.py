@@ -872,7 +872,7 @@ def build(key, config, src, data, rng_seed=7):
 		lambda i, j: snow_line[i, j] - 26 < e[i, j] < snow_line[i, j] - 6, 90)
 
 	# Land fauna: herds per region; predators away from the bases.
-	for _ in range(int(55 * area)):
+	for _ in range(int(55 * area * config.get("land_fauna", 1.0))):
 		i, j = rng.integers(0, n, 2)
 		if wet[i, j]:
 			continue

@@ -9,6 +9,12 @@
  *   foge para longe do inimigo; ao se recuperar, reagrupa (pode voltar
  *   para a luta). Quebrar várias vezes deixa o moral máximo menor.
  *   Atiradores atingidos em corpo a corpo perdem moral bem mais rápido.
+ *   Fuga pelo fôlego: quem quebra dispara correndo (ROUT_SPRINT_*) e
+ *   corre enquanto tem fôlego (vigor); batalhão descansado foge longe,
+ *   cansado para logo e é alcançado. Sem fôlego, anda: longe do inimigo
+ *   para e recupera o fôlego (só então pode se reagrupar); perseguido,
+ *   continua andando e volta a correr quando recupera o fôlego. Em fuga o
+ *   batalhão não obedece ordens (helpers/ZZ_TWCommands.js).
  *   Na primeira fuga o batalhão recua para o acampamento e pode se
  *   reagrupar; destroçado (segunda fuga ou exército derrotado) corre para a
  *   borda do seu lado e sai do campo (BattalionLeader.Escape), e parte dele
@@ -121,6 +127,20 @@ BattalionTactics.prototype.ROUT_MAX_MORALE_PENALTY = 15;
 /** Distância da fuga a cada ordem (m) e intervalo entre ordens (s). */
 BattalionTactics.prototype.ROUT_DISTANCE = 60;
 BattalionTactics.prototype.ROUT_REORDER = 4;
+/**
+ * Fuga pelo fôlego: a arrancada em pânico gasta ROUT_SPRINT_RATE de vigor
+ * por segundo (cavalaria e tropa pesada como na corrida) e acaba quando o
+ * vigor cai a ROUT_SPRINT_STOP, com duração entre ROUT_SPRINT_MIN e
+ * ROUT_SPRINT_MAX s. Sem fôlego, inimigo a ROUT_CHASE_RADIUS m faz o
+ * batalhão continuar fugindo andando; com o vigor de volta a
+ * ROUT_SPRINT_RESUME, corre de novo.
+ */
+BattalionTactics.prototype.ROUT_SPRINT_RATE = -2.5;
+BattalionTactics.prototype.ROUT_SPRINT_STOP = 15;
+BattalionTactics.prototype.ROUT_SPRINT_MIN = 4;
+BattalionTactics.prototype.ROUT_SPRINT_MAX = 40;
+BattalionTactics.prototype.ROUT_SPRINT_RESUME = 40;
+BattalionTactics.prototype.ROUT_CHASE_RADIUS = 45;
 /** Batalhões amigos fugindo a esta distância abalam (m). */
 BattalionTactics.prototype.PANIC_RADIUS = 40;
 /** Atiradores (a pé ou montados) atingidos em corpo a corpo: perda de moral multiplicada. */
@@ -333,6 +353,9 @@ BattalionTactics.prototype.Init = function()
 	this.routing = false;
 	this.routCount = 0;
 	this.routTimer = 0;
+	this.sprinting = false;
+	this.sprintStart = 0;
+	this.catchingBreath = false;
 	this.lastMemberCount = -1;
 	this.appliedKey = "";
 	this.appliedEntities = [];
@@ -527,10 +550,10 @@ BattalionTactics.prototype.UpdateVigor = function(cmpLeader, dt)
 {
 	const activity = this.GetActivity(cmpLeader);
 	const moving = !!Engine.QueryInterface(this.entity, IID_UnitMotion)?.IsMoveRequested();
-	const running = this.IsRunningIn() || this.routing;
+	const running = this.IsRunningIn() || this.sprinting;
 	let rate;
 	if (running)
-		rate = this.VIGOR_RATES.run * (this.HasClass("Cavalry") ? this.CAVALRY_RUN_FATIGUE : 1);
+		rate = (this.sprinting ? this.ROUT_SPRINT_RATE : this.VIGOR_RATES.run) * (this.HasClass("Cavalry") ? this.CAVALRY_RUN_FATIGUE : 1);
 	else if (!moving && !activity.melee && !activity.shoot)
 		rate = this.VIGOR_RATES.rest;
 	else
@@ -1363,7 +1386,9 @@ BattalionTactics.prototype.Update = function(dt)
 
 	if (!this.routing && this.morale < this.Get("BrokenThreshold", 20))
 		this.StartRout(cmpLeader);
-	else if (this.routing && !this.noRally && this.morale >= this.GetRallyThreshold())
+	// Reagrupa só sem fôlego para correr (a arrancada vai até o fim) e se
+	// ainda não está destroçado: este vai embora pela borda.
+	else if (this.routing && !this.IsShattered() && !this.sprinting && this.morale >= this.GetRallyThreshold())
 		this.Rally(cmpLeader);
 	else if (this.routing)
 	{
@@ -1375,9 +1400,21 @@ BattalionTactics.prototype.Update = function(dt)
 			cmpLeader.Escape();
 			return;
 		}
+		this.UpdateSprint(pos, owner);
 		this.routTimer -= dt;
 		if (this.routTimer <= 0)
-			this.Flee(cmpLeader, pos, owner);
+		{
+			// Correndo, destroçado ou perseguido: segue fugindo. Sem fôlego
+			// e ninguém atrás: para e recupera o fôlego.
+			if (this.sprinting || this.IsShattered() || this.EnemyNear(pos, owner, this.ROUT_CHASE_RADIUS))
+				this.Flee(cmpLeader, pos, owner);
+			else if (!this.catchingBreath)
+			{
+				this.catchingBreath = true;
+				this.routTimer = this.ROUT_REORDER;
+				cmpLeader.StopAll();
+			}
+		}
 	}
 
 	this.UpdateCharge();
@@ -1653,9 +1690,54 @@ BattalionTactics.prototype.StartRout = function(cmpLeader)
 	this.routing = true;
 	++this.routCount;
 	this.maxMorale = Math.max(60, 100 - this.ROUT_MAX_MORALE_PENALTY * this.routCount);
-	this.routTimer = 0;
+	this.StartSprint();
 	this.ApplyModifiers();
 	this.Notify(markForTranslation("A battalion is routing!"));
+};
+
+/** Arrancada em pânico: corre até o fôlego acabar (UpdateSprint). */
+BattalionTactics.prototype.StartSprint = function()
+{
+	this.sprinting = true;
+	this.sprintStart = this.GetTime();
+	this.catchingBreath = false;
+	this.routTimer = 0;
+};
+
+BattalionTactics.prototype.IsSprinting = function()
+{
+	return this.routing && this.sprinting;
+};
+
+/**
+ * Fim da arrancada quando o fôlego acaba (nunca antes de ROUT_SPRINT_MIN
+ * s, nunca depois de ROUT_SPRINT_MAX s); sem fôlego, volta a correr ao
+ * recuperar se ainda há inimigo perto (ou se vai deixar o campo).
+ */
+BattalionTactics.prototype.UpdateSprint = function(pos, owner)
+{
+	if (this.sprinting)
+	{
+		const elapsed = (this.GetTime() - this.sprintStart) / 1000;
+		if (elapsed >= this.ROUT_SPRINT_MAX || elapsed >= this.ROUT_SPRINT_MIN && this.vigor <= this.ROUT_SPRINT_STOP)
+		{
+			this.sprinting = false;
+			// Decide já: seguir andando ou parar para recuperar o fôlego.
+			this.routTimer = 0;
+		}
+		return;
+	}
+	if (this.vigor >= this.ROUT_SPRINT_RESUME && (this.IsShattered() || this.EnemyNear(pos, owner, this.ROUT_CHASE_RADIUS)))
+		this.StartSprint();
+};
+
+/** Há soldados inimigos (não gaia) a até `radius` m? */
+BattalionTactics.prototype.EnemyNear = function(pos, owner, radius)
+{
+	const cmpDiplomacy = QueryPlayerIDInterface(owner, IID_Diplomacy);
+	const enemies = cmpDiplomacy ? cmpDiplomacy.GetEnemies().filter(p => p > 0) : [];
+	return !!enemies.length && Engine.QueryInterface(SYSTEM_ENTITY, IID_RangeManager)
+		.ExecuteQueryAroundPos(pos, 0, radius, enemies, IID_UnitAI, false).length > 0;
 };
 
 /**
@@ -1675,6 +1757,7 @@ BattalionTactics.prototype.ForceRout = function()
 	{
 		this.routing = true;
 		++this.routCount;
+		this.StartSprint();
 	}
 	this.routTimer = 0;
 	this.ApplyModifiers();
@@ -1683,6 +1766,8 @@ BattalionTactics.prototype.ForceRout = function()
 BattalionTactics.prototype.Rally = function(cmpLeader)
 {
 	this.routing = false;
+	this.sprinting = false;
+	this.catchingBreath = false;
 	cmpLeader.StopAll();
 	this.ApplyModifiers();
 	this.Notify(markForTranslation("A battalion has rallied."));
@@ -1695,6 +1780,7 @@ BattalionTactics.prototype.Rally = function(cmpLeader)
 BattalionTactics.prototype.Flee = function(cmpLeader, pos, owner)
 {
 	this.routTimer = this.ROUT_REORDER;
+	this.catchingBreath = false;
 	const cmpRangeManager = Engine.QueryInterface(SYSTEM_ENTITY, IID_RangeManager);
 	const cmpDiplomacy = QueryPlayerIDInterface(owner, IID_Diplomacy);
 	const enemies = cmpDiplomacy ? cmpDiplomacy.GetEnemies() : [];
@@ -1835,6 +1921,9 @@ BattalionTactics.prototype.InheritFrom = function(cmpOld, formerLeader)
 	this.routing = cmpOld.routing;
 	this.noRally = cmpOld.noRally;
 	this.routCount = cmpOld.routCount;
+	this.sprinting = cmpOld.sprinting;
+	this.sprintStart = cmpOld.sprintStart;
+	this.catchingBreath = cmpOld.catchingBreath;
 	this.lastHitTime = this.GetTime();
 	this.appliedEntities = cmpOld.appliedEntities.filter(ent => ent != formerLeader);
 	this.appliedKey = "";
@@ -1875,6 +1964,9 @@ BattalionTactics.prototype.GetStatus = function()
 		"maxMorale": this.maxMorale,
 		"moraleState": this.GetMoraleState(),
 		"routing": this.routing,
+		"sprinting": this.IsSprinting(),
+		"catchingBreath": this.routing && !this.sprinting && this.catchingBreath,
+		"shattered": this.routing && this.IsShattered(),
 		"charging": this.IsCharging(),
 		"engaged": this.IsEngaged(),
 		"contactSides": Object.keys(this.contactSides),
