@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Lake Balkhash and the Seven Rivers, summer pastures of the Saka and the Wusun at the foot of the Tian Shan. Steppe and desert, the reed beds of the Ili with tigers and boars, and snow leopards in the mountains.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Lago Balkhash (4)",
   "PlayerData": [

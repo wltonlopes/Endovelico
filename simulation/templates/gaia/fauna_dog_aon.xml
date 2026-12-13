@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_fox_red">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>3</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="0.8" depth="2.2"/>
+    <Height>1.9</Height>
+  </Footprint>
+  <Health>
+    <Max>20</Max>
+  </Health>
+  <Identity>
+    <GenericName>Aon</GenericName>
+    <SpecificName>Canis familiaris</SpecificName>
+    <Icon>gaia/fauna_dog_aon.png</Icon>
+  </Identity>
+  <StatusBars>
+    <HeightOffset>2.9</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/dog_aon.xml</Actor>
+  </VisualActor>
+</Entity>

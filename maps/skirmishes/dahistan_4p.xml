@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Dahistan, on the south-east shore of the Caspian, land of the Dahae nomads and later of the Parthians. Deserts and salt flats, the reed thickets of the rivers where the Caspian tiger hunts, saigas, gazelles and onagers on the plains, and seals on the Caspian shore.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Dahistão (4)",
   "PlayerData": [

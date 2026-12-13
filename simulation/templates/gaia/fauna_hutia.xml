@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="0.9" depth="2.8"/>
+    <Height>1.1</Height>
+  </Footprint>
+  <Health>
+    <Max>6</Max>
+  </Health>
+  <Identity>
+    <GenericName>Desmarest's Hutia</GenericName>
+    <SpecificName>Capromys pilorides</SpecificName>
+    <Icon>gaia/fauna_hutia.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>50</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>2.1</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/hutia.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="0.8" depth="1.1"/>
+    <Height>1.2</Height>
+  </Footprint>
+  <Health>
+    <Max>2</Max>
+  </Health>
+  <Identity>
+    <GenericName>Gambel's Quail</GenericName>
+    <SpecificName>Callipepla gambelii</SpecificName>
+    <Icon>gaia/fauna_quail_gambel.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>15</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>2.2</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/quail_gambel.xml</Actor>
+  </VisualActor>
+</Entity>

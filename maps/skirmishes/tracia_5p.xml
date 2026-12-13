@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Thrace, between the Haemus and the Hellespont, land of the Odrysian kings, of horse breeders and of gold. Wide grasslands with wild horses and aurochs, oak forests on the hills, Greek colonies on the coasts.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Trácia (5)",
   "PlayerData": [

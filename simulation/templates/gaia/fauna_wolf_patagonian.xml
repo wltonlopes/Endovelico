@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_wolf">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>7</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="1.1" depth="2.9"/>
+    <Height>2.3</Height>
+  </Footprint>
+  <Health>
+    <Max>30</Max>
+  </Health>
+  <Identity>
+    <GenericName>Patagonian Fox-Wolf</GenericName>
+    <SpecificName>Dusicyon avus</SpecificName>
+    <Icon>gaia/fauna_wolf_patagonian.png</Icon>
+  </Identity>
+  <StatusBars>
+    <HeightOffset>3.3</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/wolf_patagonian.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Lanka, the island of the Sinhalese kings of Anuradhapura. The dry plains of the north with their great reservoirs, the rainforests of the south-west and the central mountains. Elephants, leopards, sloth bears, peafowl and crocodiles.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Sri Lanka (4)",
   "PlayerData": [

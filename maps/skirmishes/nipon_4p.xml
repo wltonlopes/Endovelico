@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Western Japan of the Yayoi and Kofun periods: Kyushu, Shikoku and Honshu around the Inland Sea. Forested mountains of pine, maple and bamboo, sika deer, boars, macaques, black bears and the Japanese wolf.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Nippon (4)",
   "PlayerData": [

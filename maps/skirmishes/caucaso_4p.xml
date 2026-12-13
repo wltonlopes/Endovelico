@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Caucasus between the Black Sea and the Caspian: Colchis and its golden fleece, Iberia and Albania, and the Sarmatian steppe to the north. Wisent, leopards and bears in the forests, saigas and wild horses on the plains.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Cáucaso (4)",
   "PlayerData": [

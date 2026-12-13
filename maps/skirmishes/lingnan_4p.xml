@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Lingnan, south of the mountains: the Pearl River, the kingdom of Nanyue and the island of Hainan. Subtropical forests with elephants, tigers, peafowl and macaques, and crocodiles in the estuary.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Lingnan (4)",
   "PlayerData": [

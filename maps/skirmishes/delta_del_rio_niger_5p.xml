@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The delta of the Niger, a maze of creeks and mangroves, the rainforest behind it and the savanna further north. Chimpanzees, forest buffaloes, elephants and leopards, and crocodiles in every channel.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Delta do Rio Níger (5)",
   "PlayerData": [

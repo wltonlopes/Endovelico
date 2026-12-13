@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_walrus">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>6</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="4.7" depth="5.1"/>
+    <Height>2.9</Height>
+  </Footprint>
+  <Health>
+    <Max>60</Max>
+  </Health>
+  <Identity>
+    <GenericName>South American Sea Lion Cow</GenericName>
+    <SpecificName>Otaria flavescens</SpecificName>
+    <Icon>gaia/fauna_sea_lion_female.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>200</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>3.9</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/sea_lion_female.xml</Actor>
+  </VisualActor>
+</Entity>

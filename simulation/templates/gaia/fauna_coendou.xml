@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="1.0" depth="2.9"/>
+    <Height>1.0</Height>
+  </Footprint>
+  <Health>
+    <Max>8</Max>
+  </Health>
+  <Identity>
+    <GenericName>Brazilian Porcupine</GenericName>
+    <SpecificName>Coendou prehensilis</SpecificName>
+    <Icon>gaia/fauna_coendou.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>40</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>2.0</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/coendou.xml</Actor>
+  </VisualActor>
+</Entity>

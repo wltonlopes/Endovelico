@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_bear_black">
+  <Footprint>
+    <Square width="1.7" depth="3.1"/>
+    <Height>2.6</Height>
+  </Footprint>
+  <Identity>
+    <GenericName>Spectacled Bear</GenericName>
+    <SpecificName>Tremarctos ornatus</SpecificName>
+    <Icon>gaia/fauna_bear_spectacled.png</Icon>
+  </Identity>
+  <StatusBars>
+    <HeightOffset>3.6</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/bear_spectacled.xml</Actor>
+  </VisualActor>
+</Entity>

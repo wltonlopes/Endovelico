@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="0.8" depth="2.3"/>
+    <Height>0.6</Height>
+  </Footprint>
+  <Health>
+    <Max>3</Max>
+  </Health>
+  <Identity>
+    <GenericName>Hispaniolan Solenodon</GenericName>
+    <SpecificName>Solenodon paradoxus</SpecificName>
+    <Icon>gaia/fauna_solenodon.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>15</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>1.6</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/solenodon.xml</Actor>
+  </VisualActor>
+</Entity>

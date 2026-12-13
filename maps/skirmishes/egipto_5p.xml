@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Egypt: the delta and the valley of the Nile, a green ribbon between the Libyan and Arabian deserts, with Sinai and the Red Sea to the east. Hippos and crocodiles in the river, gazelles, oryx and ostriches in the desert.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Egito (5)",
   "PlayerData": [

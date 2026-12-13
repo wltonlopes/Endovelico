@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Southern Italy and Sicily, where Greek colonies, Carthaginians, Samnites, Lucanians and Rome fight over the richest land of the West. Olive groves and maquis on the coasts, beech forests on the Apennines, and Etna smoking over Sicily.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Magna Graecia (4)",
   "PlayerData": [

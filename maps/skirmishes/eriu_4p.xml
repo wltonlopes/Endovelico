@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Ériu, the island at the edge of the world. Oak woods and bogs, green pastures and stony mountains; red deer, boars and wolves in the forests and seals on the coasts. The kings of the five provinces raid each other's cattle.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Ériu (4)",
   "PlayerData": [
@@ -32911,7 +32913,7 @@
 			<Orientation y="0.7111"/>
 		</Entity>
 		<Entity uid="5574">
-			<Template>actor|props/flora/cattails.xml</Template>
+			<Template>actor|props/flora/bush_tempe_me_lush.xml</Template>
 			<Player>0</Player>
 			<Position x="1498.342" z="1910.121"/>
 			<Orientation y="0.7401"/>
@@ -45579,1574 +45581,1574 @@
 		<Entity uid="7685">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
-			<Position x="458.000" z="1502.000"/>
-			<Orientation y="1.7251"/>
-		</Entity>
-		<Entity uid="7686">
-			<Template>gaia/fish/generic</Template>
-			<Player>0</Player>
 			<Position x="1554.000" z="1878.000"/>
 			<Orientation y="5.5069"/>
 		</Entity>
-		<Entity uid="7687">
+		<Entity uid="7686">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="506.000" z="638.000"/>
 			<Orientation y="4.5524"/>
 		</Entity>
-		<Entity uid="7688">
+		<Entity uid="7687">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="470.000" z="1386.000"/>
 			<Orientation y="5.3074"/>
 		</Entity>
-		<Entity uid="7689">
+		<Entity uid="7688">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="610.000" z="1158.000"/>
 			<Orientation y="4.9877"/>
 		</Entity>
-		<Entity uid="7690">
+		<Entity uid="7689">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1538.000" z="818.000"/>
 			<Orientation y="0.5405"/>
 		</Entity>
-		<Entity uid="7691">
+		<Entity uid="7690">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="546.000" z="778.000"/>
 			<Orientation y="1.8084"/>
 		</Entity>
-		<Entity uid="7692">
+		<Entity uid="7691">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1102.000" z="2026.000"/>
 			<Orientation y="4.1854"/>
 		</Entity>
-		<Entity uid="7693">
+		<Entity uid="7692">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1682.000" z="1698.000"/>
 			<Orientation y="4.3080"/>
 		</Entity>
-		<Entity uid="7694">
+		<Entity uid="7693">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1554.000" z="962.000"/>
 			<Orientation y="5.8605"/>
 		</Entity>
-		<Entity uid="7695">
+		<Entity uid="7694">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1550.000" z="790.000"/>
 			<Orientation y="0.8375"/>
 		</Entity>
-		<Entity uid="7696">
+		<Entity uid="7695">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="586.000" z="942.000"/>
 			<Orientation y="5.2513"/>
 		</Entity>
-		<Entity uid="7697">
+		<Entity uid="7696">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="466.000" z="914.000"/>
 			<Orientation y="3.7238"/>
 		</Entity>
-		<Entity uid="7698">
+		<Entity uid="7697">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="326.000" z="298.000"/>
 			<Orientation y="4.0510"/>
 		</Entity>
-		<Entity uid="7699">
+		<Entity uid="7698">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="430.000" z="1390.000"/>
 			<Orientation y="2.0384"/>
 		</Entity>
-		<Entity uid="7700">
+		<Entity uid="7699">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1562.000" z="854.000"/>
 			<Orientation y="1.7369"/>
 		</Entity>
-		<Entity uid="7701">
+		<Entity uid="7700">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1634.000" z="1718.000"/>
 			<Orientation y="2.1152"/>
 		</Entity>
-		<Entity uid="7702">
+		<Entity uid="7701">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="438.000" z="530.000"/>
 			<Orientation y="3.3099"/>
 		</Entity>
-		<Entity uid="7703">
+		<Entity uid="7702">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1442.000" z="542.000"/>
 			<Orientation y="0.3921"/>
 		</Entity>
-		<Entity uid="7704">
+		<Entity uid="7703">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="390.000" z="1498.000"/>
 			<Orientation y="3.8384"/>
 		</Entity>
-		<Entity uid="7705">
+		<Entity uid="7704">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="922.000" z="346.000"/>
 			<Orientation y="1.6759"/>
 		</Entity>
-		<Entity uid="7706">
+		<Entity uid="7705">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="370.000" z="1222.000"/>
 			<Orientation y="2.7149"/>
 		</Entity>
-		<Entity uid="7707">
+		<Entity uid="7706">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="414.000" z="618.000"/>
 			<Orientation y="2.7814"/>
 		</Entity>
-		<Entity uid="7708">
+		<Entity uid="7707">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1094.000" z="382.000"/>
 			<Orientation y="2.7477"/>
 		</Entity>
-		<Entity uid="7709">
+		<Entity uid="7708">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1534.000" z="734.000"/>
 			<Orientation y="5.8472"/>
 		</Entity>
-		<Entity uid="7710">
+		<Entity uid="7709">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="830.000" z="1554.000"/>
 			<Orientation y="0.4887"/>
 		</Entity>
-		<Entity uid="7711">
+		<Entity uid="7710">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="542.000" z="1278.000"/>
 			<Orientation y="0.4286"/>
 		</Entity>
-		<Entity uid="7712">
+		<Entity uid="7711">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1002.000" z="310.000"/>
 			<Orientation y="6.1261"/>
 		</Entity>
-		<Entity uid="7713">
+		<Entity uid="7712">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="390.000" z="1282.000"/>
 			<Orientation y="0.1874"/>
 		</Entity>
-		<Entity uid="7714">
+		<Entity uid="7713">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="502.000" z="730.000"/>
 			<Orientation y="2.3708"/>
 		</Entity>
-		<Entity uid="7715">
+		<Entity uid="7714">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="662.000"/>
 			<Orientation y="5.6479"/>
 		</Entity>
-		<Entity uid="7716">
+		<Entity uid="7715">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="770.000" z="1706.000"/>
 			<Orientation y="3.8693"/>
 		</Entity>
-		<Entity uid="7717">
+		<Entity uid="7716">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="634.000" z="1526.000"/>
 			<Orientation y="6.2449"/>
 		</Entity>
-		<Entity uid="7718">
+		<Entity uid="7717">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="502.000" z="658.000"/>
 			<Orientation y="0.8810"/>
 		</Entity>
-		<Entity uid="7719">
+		<Entity uid="7718">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="362.000" z="1194.000"/>
 			<Orientation y="3.3471"/>
 		</Entity>
-		<Entity uid="7720">
+		<Entity uid="7719">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="466.000" z="1554.000"/>
 			<Orientation y="0.8853"/>
 		</Entity>
-		<Entity uid="7721">
+		<Entity uid="7720">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1074.000" z="358.000"/>
 			<Orientation y="2.0091"/>
 		</Entity>
-		<Entity uid="7722">
+		<Entity uid="7721">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1418.000" z="470.000"/>
 			<Orientation y="1.4365"/>
 		</Entity>
-		<Entity uid="7723">
+		<Entity uid="7722">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="810.000" z="1830.000"/>
 			<Orientation y="1.6629"/>
 		</Entity>
-		<Entity uid="7724">
+		<Entity uid="7723">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="698.000" z="1494.000"/>
 			<Orientation y="5.9911"/>
 		</Entity>
-		<Entity uid="7725">
+		<Entity uid="7724">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="458.000" z="1258.000"/>
 			<Orientation y="5.8085"/>
 		</Entity>
-		<Entity uid="7726">
+		<Entity uid="7725">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1242.000" z="1982.000"/>
 			<Orientation y="0.0843"/>
 		</Entity>
-		<Entity uid="7727">
+		<Entity uid="7726">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1546.000" z="1142.000"/>
 			<Orientation y="2.9436"/>
 		</Entity>
-		<Entity uid="7728">
+		<Entity uid="7727">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="518.000" z="750.000"/>
 			<Orientation y="4.8617"/>
 		</Entity>
-		<Entity uid="7729">
+		<Entity uid="7728">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="678.000" z="958.000"/>
 			<Orientation y="5.9568"/>
 		</Entity>
-		<Entity uid="7730">
+		<Entity uid="7729">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1138.000" z="378.000"/>
 			<Orientation y="3.6534"/>
 		</Entity>
-		<Entity uid="7731">
+		<Entity uid="7730">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="594.000" z="1510.000"/>
 			<Orientation y="6.0781"/>
 		</Entity>
-		<Entity uid="7732">
+		<Entity uid="7731">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="602.000" z="1538.000"/>
 			<Orientation y="3.9811"/>
 		</Entity>
-		<Entity uid="7733">
+		<Entity uid="7732">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="362.000" z="286.000"/>
 			<Orientation y="6.1671"/>
 		</Entity>
-		<Entity uid="7734">
+		<Entity uid="7733">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="454.000" z="970.000"/>
 			<Orientation y="4.6915"/>
 		</Entity>
-		<Entity uid="7735">
+		<Entity uid="7734">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1418.000" z="562.000"/>
 			<Orientation y="2.8745"/>
 		</Entity>
-		<Entity uid="7736">
+		<Entity uid="7735">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="842.000" z="1754.000"/>
 			<Orientation y="6.1541"/>
 		</Entity>
-		<Entity uid="7737">
+		<Entity uid="7736">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1562.000" z="930.000"/>
 			<Orientation y="0.5194"/>
 		</Entity>
-		<Entity uid="7738">
+		<Entity uid="7737">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="558.000" z="1546.000"/>
 			<Orientation y="5.2797"/>
 		</Entity>
-		<Entity uid="7739">
+		<Entity uid="7738">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="442.000" z="558.000"/>
 			<Orientation y="1.0578"/>
 		</Entity>
-		<Entity uid="7740">
+		<Entity uid="7739">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="746.000" z="202.000"/>
 			<Orientation y="5.4590"/>
 		</Entity>
-		<Entity uid="7741">
+		<Entity uid="7740">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1614.000" z="1686.000"/>
 			<Orientation y="1.4997"/>
 		</Entity>
-		<Entity uid="7742">
+		<Entity uid="7741">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1506.000" z="778.000"/>
 			<Orientation y="2.7776"/>
 		</Entity>
-		<Entity uid="7743">
+		<Entity uid="7742">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="334.000" z="1126.000"/>
 			<Orientation y="5.1062"/>
 		</Entity>
-		<Entity uid="7744">
+		<Entity uid="7743">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="378.000" z="1206.000"/>
 			<Orientation y="1.4148"/>
 		</Entity>
-		<Entity uid="7745">
+		<Entity uid="7744">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="882.000" z="218.000"/>
 			<Orientation y="1.4183"/>
 		</Entity>
-		<Entity uid="7746">
+		<Entity uid="7745">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="434.000" z="1186.000"/>
 			<Orientation y="2.5289"/>
 		</Entity>
-		<Entity uid="7747">
+		<Entity uid="7746">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="358.000" z="1126.000"/>
 			<Orientation y="5.1949"/>
 		</Entity>
-		<Entity uid="7748">
+		<Entity uid="7747">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="722.000" z="194.000"/>
 			<Orientation y="3.1608"/>
 		</Entity>
-		<Entity uid="7749">
+		<Entity uid="7748">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1586.000" z="1830.000"/>
 			<Orientation y="5.8702"/>
 		</Entity>
-		<Entity uid="7750">
+		<Entity uid="7749">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1718.000" z="1610.000"/>
 			<Orientation y="4.0771"/>
 		</Entity>
-		<Entity uid="7751">
+		<Entity uid="7750">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="706.000" z="966.000"/>
 			<Orientation y="4.9304"/>
 		</Entity>
-		<Entity uid="7752">
+		<Entity uid="7751">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="394.000" z="1462.000"/>
 			<Orientation y="0.4807"/>
 		</Entity>
-		<Entity uid="7753">
+		<Entity uid="7752">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1498.000" z="682.000"/>
 			<Orientation y="4.4044"/>
 		</Entity>
-		<Entity uid="7754">
+		<Entity uid="7753">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="498.000" z="898.000"/>
 			<Orientation y="5.1227"/>
 		</Entity>
-		<Entity uid="7755">
+		<Entity uid="7754">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="834.000" z="1854.000"/>
 			<Orientation y="1.3240"/>
 		</Entity>
-		<Entity uid="7756">
+		<Entity uid="7755">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="442.000" z="722.000"/>
 			<Orientation y="3.0612"/>
 		</Entity>
-		<Entity uid="7757">
+		<Entity uid="7756">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1130.000" z="458.000"/>
 			<Orientation y="2.9314"/>
 		</Entity>
-		<Entity uid="7758">
+		<Entity uid="7757">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="642.000" z="982.000"/>
 			<Orientation y="2.7569"/>
 		</Entity>
-		<Entity uid="7759">
+		<Entity uid="7758">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="574.000" z="962.000"/>
 			<Orientation y="4.1104"/>
 		</Entity>
-		<Entity uid="7760">
+		<Entity uid="7759">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1670.000" z="1454.000"/>
 			<Orientation y="5.4867"/>
 		</Entity>
-		<Entity uid="7761">
+		<Entity uid="7760">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1690.000" z="1510.000"/>
 			<Orientation y="3.3405"/>
 		</Entity>
-		<Entity uid="7762">
+		<Entity uid="7761">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="462.000" z="890.000"/>
 			<Orientation y="5.9110"/>
 		</Entity>
-		<Entity uid="7763">
+		<Entity uid="7762">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="474.000" z="1258.000"/>
 			<Orientation y="1.1283"/>
 		</Entity>
-		<Entity uid="7764">
+		<Entity uid="7763">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1622.000" z="1790.000"/>
 			<Orientation y="4.1070"/>
 		</Entity>
-		<Entity uid="7765">
+		<Entity uid="7764">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="750.000" z="1686.000"/>
 			<Orientation y="0.1425"/>
 		</Entity>
-		<Entity uid="7766">
+		<Entity uid="7765">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="458.000" z="554.000"/>
 			<Orientation y="5.5774"/>
 		</Entity>
-		<Entity uid="7767">
+		<Entity uid="7766">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1462.000" z="474.000"/>
 			<Orientation y="2.9916"/>
 		</Entity>
-		<Entity uid="7768">
+		<Entity uid="7767">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="402.000" z="1002.000"/>
 			<Orientation y="2.6878"/>
 		</Entity>
-		<Entity uid="7769">
+		<Entity uid="7768">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1570.000" z="1830.000"/>
 			<Orientation y="1.9665"/>
 		</Entity>
-		<Entity uid="7770">
+		<Entity uid="7769">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="458.000" z="1042.000"/>
 			<Orientation y="5.0653"/>
 		</Entity>
-		<Entity uid="7771">
+		<Entity uid="7770">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1582.000" z="1866.000"/>
 			<Orientation y="4.0367"/>
 		</Entity>
-		<Entity uid="7772">
+		<Entity uid="7771">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="270.000" z="422.000"/>
 			<Orientation y="2.0493"/>
 		</Entity>
-		<Entity uid="7773">
+		<Entity uid="7772">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1486.000" z="1310.000"/>
 			<Orientation y="4.0578"/>
 		</Entity>
-		<Entity uid="7774">
+		<Entity uid="7773">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1638.000" z="1538.000"/>
 			<Orientation y="4.2373"/>
 		</Entity>
-		<Entity uid="7775">
+		<Entity uid="7774">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1126.000" z="402.000"/>
 			<Orientation y="4.4228"/>
 		</Entity>
-		<Entity uid="7776">
+		<Entity uid="7775">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1422.000" z="1670.000"/>
 			<Orientation y="4.3085"/>
 		</Entity>
-		<Entity uid="7777">
+		<Entity uid="7776">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="322.000" z="334.000"/>
 			<Orientation y="5.4839"/>
 		</Entity>
-		<Entity uid="7778">
+		<Entity uid="7777">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="778.000" z="1798.000"/>
 			<Orientation y="1.7166"/>
 		</Entity>
-		<Entity uid="7779">
+		<Entity uid="7778">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="498.000" z="234.000"/>
 			<Orientation y="4.8802"/>
 		</Entity>
-		<Entity uid="7780">
+		<Entity uid="7779">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="482.000" z="1538.000"/>
 			<Orientation y="0.5125"/>
 		</Entity>
-		<Entity uid="7781">
+		<Entity uid="7780">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="398.000" z="1030.000"/>
 			<Orientation y="4.0616"/>
 		</Entity>
-		<Entity uid="7782">
+		<Entity uid="7781">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1578.000" z="1054.000"/>
 			<Orientation y="6.1134"/>
 		</Entity>
-		<Entity uid="7783">
+		<Entity uid="7782">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="334.000" z="406.000"/>
 			<Orientation y="3.4681"/>
 		</Entity>
-		<Entity uid="7784">
+		<Entity uid="7783">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="438.000" z="1206.000"/>
 			<Orientation y="3.3753"/>
 		</Entity>
-		<Entity uid="7785">
+		<Entity uid="7784">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1594.000" z="1454.000"/>
 			<Orientation y="4.0397"/>
 		</Entity>
-		<Entity uid="7786">
+		<Entity uid="7785">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="534.000" z="798.000"/>
 			<Orientation y="2.7493"/>
 		</Entity>
-		<Entity uid="7787">
+		<Entity uid="7786">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="478.000" z="630.000"/>
 			<Orientation y="2.0318"/>
 		</Entity>
-		<Entity uid="7788">
+		<Entity uid="7787">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="434.000" z="462.000"/>
 			<Orientation y="6.1651"/>
 		</Entity>
-		<Entity uid="7789">
+		<Entity uid="7788">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1454.000" z="570.000"/>
 			<Orientation y="4.5744"/>
 		</Entity>
-		<Entity uid="7790">
+		<Entity uid="7789">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1562.000" z="1122.000"/>
 			<Orientation y="0.4369"/>
 		</Entity>
-		<Entity uid="7791">
+		<Entity uid="7790">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1630.000" z="1418.000"/>
 			<Orientation y="4.5115"/>
 		</Entity>
-		<Entity uid="7792">
+		<Entity uid="7791">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="286.000" z="510.000"/>
 			<Orientation y="5.7279"/>
 		</Entity>
-		<Entity uid="7793">
+		<Entity uid="7792">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1490.000" z="518.000"/>
 			<Orientation y="3.0611"/>
 		</Entity>
-		<Entity uid="7794">
+		<Entity uid="7793">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1702.000" z="1694.000"/>
 			<Orientation y="5.5996"/>
 		</Entity>
-		<Entity uid="7795">
+		<Entity uid="7794">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="894.000" z="1618.000"/>
 			<Orientation y="4.8075"/>
 		</Entity>
-		<Entity uid="7796">
+		<Entity uid="7795">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="910.000" z="278.000"/>
 			<Orientation y="1.6563"/>
 		</Entity>
-		<Entity uid="7797">
+		<Entity uid="7796">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="1506.000"/>
 			<Orientation y="1.9731"/>
 		</Entity>
-		<Entity uid="7798">
+		<Entity uid="7797">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="446.000" z="594.000"/>
 			<Orientation y="0.7556"/>
 		</Entity>
-		<Entity uid="7799">
+		<Entity uid="7798">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="446.000" z="610.000"/>
 			<Orientation y="2.7227"/>
 		</Entity>
-		<Entity uid="7800">
+		<Entity uid="7799">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="814.000" z="1618.000"/>
 			<Orientation y="1.4056"/>
 		</Entity>
-		<Entity uid="7801">
+		<Entity uid="7800">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="254.000" z="498.000"/>
 			<Orientation y="3.3902"/>
 		</Entity>
-		<Entity uid="7802">
+		<Entity uid="7801">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="854.000" z="206.000"/>
 			<Orientation y="4.9850"/>
 		</Entity>
-		<Entity uid="7803">
+		<Entity uid="7802">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1334.000" z="450.000"/>
 			<Orientation y="5.0144"/>
 		</Entity>
-		<Entity uid="7804">
+		<Entity uid="7803">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="562.000" z="918.000"/>
 			<Orientation y="0.7453"/>
 		</Entity>
-		<Entity uid="7805">
+		<Entity uid="7804">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1582.000" z="1786.000"/>
 			<Orientation y="2.0068"/>
 		</Entity>
-		<Entity uid="7806">
+		<Entity uid="7805">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1514.000" z="754.000"/>
 			<Orientation y="2.5413"/>
 		</Entity>
-		<Entity uid="7807">
+		<Entity uid="7806">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="802.000" z="1494.000"/>
 			<Orientation y="1.9784"/>
 		</Entity>
-		<Entity uid="7808">
+		<Entity uid="7807">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="778.000" z="1762.000"/>
 			<Orientation y="1.2821"/>
 		</Entity>
-		<Entity uid="7809">
+		<Entity uid="7808">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="722.000" z="1662.000"/>
 			<Orientation y="3.9377"/>
 		</Entity>
-		<Entity uid="7810">
+		<Entity uid="7809">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="398.000" z="262.000"/>
 			<Orientation y="2.4362"/>
 		</Entity>
-		<Entity uid="7811">
+		<Entity uid="7810">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1522.000" z="1014.000"/>
 			<Orientation y="3.2531"/>
 		</Entity>
-		<Entity uid="7812">
+		<Entity uid="7811">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="826.000" z="242.000"/>
 			<Orientation y="2.9574"/>
 		</Entity>
-		<Entity uid="7813">
+		<Entity uid="7812">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="350.000" z="382.000"/>
 			<Orientation y="4.8335"/>
 		</Entity>
-		<Entity uid="7814">
+		<Entity uid="7813">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1066.000" z="2006.000"/>
 			<Orientation y="5.2149"/>
 		</Entity>
-		<Entity uid="7815">
+		<Entity uid="7814">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1578.000" z="1114.000"/>
 			<Orientation y="0.2513"/>
 		</Entity>
-		<Entity uid="7816">
+		<Entity uid="7815">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="430.000" z="1234.000"/>
 			<Orientation y="3.3893"/>
 		</Entity>
-		<Entity uid="7817">
+		<Entity uid="7816">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1594.000" z="1370.000"/>
 			<Orientation y="0.3475"/>
 		</Entity>
-		<Entity uid="7818">
+		<Entity uid="7817">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="430.000" z="1170.000"/>
 			<Orientation y="5.6175"/>
 		</Entity>
-		<Entity uid="7819">
+		<Entity uid="7818">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1682.000" z="1642.000"/>
 			<Orientation y="0.2394"/>
 		</Entity>
-		<Entity uid="7820">
+		<Entity uid="7819">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="358.000" z="1354.000"/>
 			<Orientation y="2.5099"/>
 		</Entity>
-		<Entity uid="7821">
+		<Entity uid="7820">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="630.000" z="146.000"/>
 			<Orientation y="1.7626"/>
 		</Entity>
-		<Entity uid="7822">
+		<Entity uid="7821">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="486.000" z="714.000"/>
 			<Orientation y="1.8317"/>
 		</Entity>
-		<Entity uid="7823">
+		<Entity uid="7822">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="454.000" z="702.000"/>
 			<Orientation y="4.1686"/>
 		</Entity>
-		<Entity uid="7824">
+		<Entity uid="7823">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="406.000" z="574.000"/>
 			<Orientation y="1.1697"/>
 		</Entity>
-		<Entity uid="7825">
+		<Entity uid="7824">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="370.000" z="1498.000"/>
 			<Orientation y="5.3092"/>
 		</Entity>
-		<Entity uid="7826">
+		<Entity uid="7825">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="686.000"/>
 			<Orientation y="3.9221"/>
 		</Entity>
-		<Entity uid="7827">
+		<Entity uid="7826">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="574.000" z="122.000"/>
 			<Orientation y="1.7725"/>
 		</Entity>
-		<Entity uid="7828">
+		<Entity uid="7827">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="446.000" z="1546.000"/>
 			<Orientation y="4.5661"/>
 		</Entity>
-		<Entity uid="7829">
+		<Entity uid="7828">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1434.000" z="482.000"/>
 			<Orientation y="2.1016"/>
 		</Entity>
-		<Entity uid="7830">
+		<Entity uid="7829">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1498.000" z="1034.000"/>
 			<Orientation y="2.5751"/>
 		</Entity>
-		<Entity uid="7831">
+		<Entity uid="7830">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="422.000" z="598.000"/>
 			<Orientation y="4.2381"/>
 		</Entity>
-		<Entity uid="7832">
+		<Entity uid="7831">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1498.000" z="554.000"/>
 			<Orientation y="4.4251"/>
 		</Entity>
-		<Entity uid="7833">
+		<Entity uid="7832">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="374.000" z="438.000"/>
 			<Orientation y="4.8716"/>
 		</Entity>
-		<Entity uid="7834">
+		<Entity uid="7833">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1398.000" z="466.000"/>
 			<Orientation y="1.1552"/>
 		</Entity>
-		<Entity uid="7835">
+		<Entity uid="7834">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="538.000" z="850.000"/>
 			<Orientation y="1.1177"/>
 		</Entity>
-		<Entity uid="7836">
+		<Entity uid="7835">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="494.000" z="1286.000"/>
 			<Orientation y="1.9571"/>
 		</Entity>
-		<Entity uid="7837">
+		<Entity uid="7836">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1346.000" z="1974.000"/>
 			<Orientation y="1.4327"/>
 		</Entity>
-		<Entity uid="7838">
+		<Entity uid="7837">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1546.000" z="758.000"/>
 			<Orientation y="1.8682"/>
 		</Entity>
-		<Entity uid="7839">
+		<Entity uid="7838">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="286.000" z="482.000"/>
 			<Orientation y="4.3049"/>
 		</Entity>
-		<Entity uid="7840">
+		<Entity uid="7839">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="970.000" z="1978.000"/>
 			<Orientation y="2.5029"/>
 		</Entity>
-		<Entity uid="7841">
+		<Entity uid="7840">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="494.000" z="770.000"/>
 			<Orientation y="1.4766"/>
 		</Entity>
-		<Entity uid="7842">
+		<Entity uid="7841">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1534.000" z="898.000"/>
 			<Orientation y="4.2476"/>
 		</Entity>
-		<Entity uid="7843">
+		<Entity uid="7842">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="714.000" z="154.000"/>
 			<Orientation y="3.0894"/>
 		</Entity>
-		<Entity uid="7844">
+		<Entity uid="7843">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="986.000" z="1138.000"/>
 			<Orientation y="0.1865"/>
 		</Entity>
-		<Entity uid="7845">
+		<Entity uid="7844">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1518.000" z="1326.000"/>
 			<Orientation y="2.6809"/>
 		</Entity>
-		<Entity uid="7846">
+		<Entity uid="7845">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="478.000" z="658.000"/>
 			<Orientation y="3.8333"/>
 		</Entity>
-		<Entity uid="7847">
+		<Entity uid="7846">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="682.000" z="1034.000"/>
 			<Orientation y="6.1280"/>
 		</Entity>
-		<Entity uid="7848">
+		<Entity uid="7847">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1118.000" z="2026.000"/>
 			<Orientation y="5.4703"/>
 		</Entity>
-		<Entity uid="7849">
+		<Entity uid="7848">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="1362.000"/>
 			<Orientation y="0.4111"/>
 		</Entity>
-		<Entity uid="7850">
+		<Entity uid="7849">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="854.000" z="1842.000"/>
 			<Orientation y="0.3743"/>
 		</Entity>
-		<Entity uid="7851">
+		<Entity uid="7850">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="410.000" z="1222.000"/>
 			<Orientation y="2.7638"/>
 		</Entity>
-		<Entity uid="7852">
+		<Entity uid="7851">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1006.000" z="1118.000"/>
 			<Orientation y="4.3869"/>
 		</Entity>
-		<Entity uid="7853">
+		<Entity uid="7852">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="1010.000"/>
 			<Orientation y="3.1999"/>
 		</Entity>
-		<Entity uid="7854">
+		<Entity uid="7853">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1426.000" z="1622.000"/>
 			<Orientation y="4.9472"/>
 		</Entity>
-		<Entity uid="7855">
+		<Entity uid="7854">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1378.000" z="426.000"/>
 			<Orientation y="5.3771"/>
 		</Entity>
-		<Entity uid="7856">
+		<Entity uid="7855">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1466.000" z="1290.000"/>
 			<Orientation y="4.8812"/>
 		</Entity>
-		<Entity uid="7857">
+		<Entity uid="7856">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1138.000" z="2002.000"/>
 			<Orientation y="1.6580"/>
 		</Entity>
-		<Entity uid="7858">
+		<Entity uid="7857">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="398.000" z="1250.000"/>
 			<Orientation y="3.5047"/>
 		</Entity>
-		<Entity uid="7859">
+		<Entity uid="7858">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="938.000" z="1922.000"/>
 			<Orientation y="3.6105"/>
 		</Entity>
-		<Entity uid="7860">
+		<Entity uid="7859">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="350.000" z="1098.000"/>
 			<Orientation y="4.5615"/>
 		</Entity>
-		<Entity uid="7861">
+		<Entity uid="7860">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="594.000" z="150.000"/>
 			<Orientation y="3.5020"/>
 		</Entity>
-		<Entity uid="7862">
+		<Entity uid="7861">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1590.000" z="1410.000"/>
 			<Orientation y="1.7608"/>
 		</Entity>
-		<Entity uid="7863">
+		<Entity uid="7862">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="470.000" z="1482.000"/>
 			<Orientation y="4.4716"/>
 		</Entity>
-		<Entity uid="7864">
+		<Entity uid="7863">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="278.000" z="398.000"/>
 			<Orientation y="0.0601"/>
 		</Entity>
-		<Entity uid="7865">
+		<Entity uid="7864">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1226.000" z="1894.000"/>
 			<Orientation y="5.3363"/>
 		</Entity>
-		<Entity uid="7866">
+		<Entity uid="7865">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="458.000" z="1350.000"/>
 			<Orientation y="3.4756"/>
 		</Entity>
-		<Entity uid="7867">
+		<Entity uid="7866">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1178.000" z="462.000"/>
 			<Orientation y="5.1746"/>
 		</Entity>
-		<Entity uid="7868">
+		<Entity uid="7867">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1034.000" z="318.000"/>
 			<Orientation y="4.6216"/>
 		</Entity>
-		<Entity uid="7869">
+		<Entity uid="7868">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1578.000" z="878.000"/>
 			<Orientation y="4.4915"/>
 		</Entity>
-		<Entity uid="7870">
+		<Entity uid="7869">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="334.000" z="1354.000"/>
 			<Orientation y="4.7073"/>
 		</Entity>
-		<Entity uid="7871">
+		<Entity uid="7870">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="770.000" z="190.000"/>
 			<Orientation y="1.7373"/>
 		</Entity>
-		<Entity uid="7872">
+		<Entity uid="7871">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="390.000" z="1226.000"/>
 			<Orientation y="4.1032"/>
 		</Entity>
-		<Entity uid="7873">
+		<Entity uid="7872">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="794.000" z="1794.000"/>
 			<Orientation y="4.1809"/>
 		</Entity>
-		<Entity uid="7874">
+		<Entity uid="7873">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="458.000" z="954.000"/>
 			<Orientation y="1.2630"/>
 		</Entity>
-		<Entity uid="7875">
+		<Entity uid="7874">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1410.000" z="1650.000"/>
 			<Orientation y="3.7057"/>
 		</Entity>
-		<Entity uid="7876">
+		<Entity uid="7875">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="374.000" z="1374.000"/>
 			<Orientation y="1.1222"/>
 		</Entity>
-		<Entity uid="7877">
+		<Entity uid="7876">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="570.000" z="842.000"/>
 			<Orientation y="2.6959"/>
 		</Entity>
-		<Entity uid="7878">
+		<Entity uid="7877">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="434.000" z="650.000"/>
 			<Orientation y="5.3490"/>
 		</Entity>
-		<Entity uid="7879">
+		<Entity uid="7878">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="826.000" z="1726.000"/>
 			<Orientation y="1.1124"/>
 		</Entity>
-		<Entity uid="7880">
+		<Entity uid="7879">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1274.000" z="502.000"/>
 			<Orientation y="1.0814"/>
 		</Entity>
-		<Entity uid="7881">
+		<Entity uid="7880">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1202.000" z="442.000"/>
 			<Orientation y="4.4951"/>
 		</Entity>
-		<Entity uid="7882">
+		<Entity uid="7881">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="930.000" z="1946.000"/>
 			<Orientation y="4.8545"/>
 		</Entity>
-		<Entity uid="7883">
+		<Entity uid="7882">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="510.000" z="1242.000"/>
 			<Orientation y="4.9874"/>
 		</Entity>
-		<Entity uid="7884">
+		<Entity uid="7883">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="362.000" z="1074.000"/>
 			<Orientation y="6.1019"/>
 		</Entity>
-		<Entity uid="7885">
+		<Entity uid="7884">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1370.000" z="450.000"/>
 			<Orientation y="1.6519"/>
 		</Entity>
-		<Entity uid="7886">
+		<Entity uid="7885">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1706.000" z="1474.000"/>
 			<Orientation y="0.1879"/>
 		</Entity>
-		<Entity uid="7887">
+		<Entity uid="7886">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="802.000" z="1590.000"/>
 			<Orientation y="0.1512"/>
 		</Entity>
-		<Entity uid="7888">
+		<Entity uid="7887">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1518.000" z="982.000"/>
 			<Orientation y="1.3921"/>
 		</Entity>
-		<Entity uid="7889">
+		<Entity uid="7888">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1546.000" z="942.000"/>
 			<Orientation y="4.6767"/>
 		</Entity>
-		<Entity uid="7890">
+		<Entity uid="7889">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1458.000" z="442.000"/>
 			<Orientation y="1.3496"/>
 		</Entity>
-		<Entity uid="7891">
+		<Entity uid="7890">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="634.000"/>
 			<Orientation y="4.9101"/>
 		</Entity>
-		<Entity uid="7892">
+		<Entity uid="7891">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1098.000" z="358.000"/>
 			<Orientation y="1.5638"/>
 		</Entity>
-		<Entity uid="7893">
+		<Entity uid="7892">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="510.000" z="970.000"/>
 			<Orientation y="1.4779"/>
 		</Entity>
-		<Entity uid="7894">
+		<Entity uid="7893">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1502.000" z="1014.000"/>
 			<Orientation y="4.1746"/>
 		</Entity>
-		<Entity uid="7895">
+		<Entity uid="7894">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="238.000" z="426.000"/>
 			<Orientation y="0.5255"/>
 		</Entity>
-		<Entity uid="7896">
+		<Entity uid="7895">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="246.000" z="478.000"/>
 			<Orientation y="6.0688"/>
 		</Entity>
-		<Entity uid="7897">
+		<Entity uid="7896">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1502.000" z="734.000"/>
 			<Orientation y="3.1687"/>
 		</Entity>
-		<Entity uid="7898">
+		<Entity uid="7897">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1502.000" z="1206.000"/>
 			<Orientation y="0.7538"/>
 		</Entity>
-		<Entity uid="7899">
+		<Entity uid="7898">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1274.000" z="470.000"/>
 			<Orientation y="1.9323"/>
 		</Entity>
-		<Entity uid="7900">
+		<Entity uid="7899">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1606.000" z="1822.000"/>
 			<Orientation y="3.4284"/>
 		</Entity>
-		<Entity uid="7901">
+		<Entity uid="7900">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1038.000" z="334.000"/>
 			<Orientation y="1.6047"/>
 		</Entity>
-		<Entity uid="7902">
+		<Entity uid="7901">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1146.000" z="462.000"/>
 			<Orientation y="2.4452"/>
 		</Entity>
-		<Entity uid="7903">
+		<Entity uid="7902">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="702.000" z="1522.000"/>
 			<Orientation y="3.7380"/>
 		</Entity>
-		<Entity uid="7904">
+		<Entity uid="7903">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="386.000" z="1426.000"/>
 			<Orientation y="0.1220"/>
 		</Entity>
-		<Entity uid="7905">
+		<Entity uid="7904">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="382.000" z="1178.000"/>
 			<Orientation y="3.2600"/>
 		</Entity>
-		<Entity uid="7906">
+		<Entity uid="7905">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1234.000" z="474.000"/>
 			<Orientation y="3.3630"/>
 		</Entity>
-		<Entity uid="7907">
+		<Entity uid="7906">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="658.000" z="138.000"/>
 			<Orientation y="4.2729"/>
 		</Entity>
-		<Entity uid="7908">
+		<Entity uid="7907">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="798.000" z="1862.000"/>
 			<Orientation y="0.7767"/>
 		</Entity>
-		<Entity uid="7909">
+		<Entity uid="7908">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="442.000" z="1518.000"/>
 			<Orientation y="0.0986"/>
 		</Entity>
-		<Entity uid="7910">
+		<Entity uid="7909">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1534.000" z="718.000"/>
 			<Orientation y="2.3188"/>
 		</Entity>
-		<Entity uid="7911">
+		<Entity uid="7910">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1262.000" z="1962.000"/>
 			<Orientation y="5.5465"/>
 		</Entity>
-		<Entity uid="7912">
+		<Entity uid="7911">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="258.000" z="518.000"/>
 			<Orientation y="3.1937"/>
 		</Entity>
-		<Entity uid="7913">
+		<Entity uid="7912">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1346.000" z="1946.000"/>
 			<Orientation y="2.2743"/>
 		</Entity>
-		<Entity uid="7914">
+		<Entity uid="7913">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1478.000" z="1206.000"/>
 			<Orientation y="2.5920"/>
 		</Entity>
-		<Entity uid="7915">
+		<Entity uid="7914">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="374.000" z="1446.000"/>
 			<Orientation y="0.0836"/>
 		</Entity>
-		<Entity uid="7916">
+		<Entity uid="7915">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="814.000" z="1746.000"/>
 			<Orientation y="3.6928"/>
 		</Entity>
-		<Entity uid="7917">
+		<Entity uid="7916">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="834.000" z="1890.000"/>
 			<Orientation y="1.8148"/>
 		</Entity>
-		<Entity uid="7918">
+		<Entity uid="7917">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="502.000" z="1530.000"/>
 			<Orientation y="3.0642"/>
 		</Entity>
-		<Entity uid="7919">
+		<Entity uid="7918">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="350.000" z="422.000"/>
 			<Orientation y="3.5838"/>
 		</Entity>
-		<Entity uid="7920">
+		<Entity uid="7919">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1482.000" z="1174.000"/>
 			<Orientation y="2.6509"/>
 		</Entity>
-		<Entity uid="7921">
+		<Entity uid="7920">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="350.000" z="310.000"/>
 			<Orientation y="5.5739"/>
 		</Entity>
-		<Entity uid="7922">
+		<Entity uid="7921">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="898.000" z="854.000"/>
 			<Orientation y="4.2872"/>
 		</Entity>
-		<Entity uid="7923">
+		<Entity uid="7922">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="370.000" z="1466.000"/>
 			<Orientation y="6.1784"/>
 		</Entity>
-		<Entity uid="7924">
+		<Entity uid="7923">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="526.000" z="1022.000"/>
 			<Orientation y="3.4303"/>
 		</Entity>
-		<Entity uid="7925">
+		<Entity uid="7924">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1706.000" z="1522.000"/>
 			<Orientation y="2.6622"/>
 		</Entity>
-		<Entity uid="7926">
+		<Entity uid="7925">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1218.000" z="1854.000"/>
 			<Orientation y="5.1366"/>
 		</Entity>
-		<Entity uid="7927">
+		<Entity uid="7926">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1166.000" z="426.000"/>
 			<Orientation y="1.7156"/>
 		</Entity>
-		<Entity uid="7928">
+		<Entity uid="7927">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="458.000" z="726.000"/>
 			<Orientation y="3.8886"/>
 		</Entity>
-		<Entity uid="7929">
+		<Entity uid="7928">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1506.000" z="998.000"/>
 			<Orientation y="4.5645"/>
 		</Entity>
-		<Entity uid="7930">
+		<Entity uid="7929">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="766.000" z="1510.000"/>
 			<Orientation y="5.1575"/>
 		</Entity>
-		<Entity uid="7931">
+		<Entity uid="7930">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="442.000" z="918.000"/>
 			<Orientation y="5.5250"/>
 		</Entity>
-		<Entity uid="7932">
+		<Entity uid="7931">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="686.000" z="170.000"/>
 			<Orientation y="0.6550"/>
 		</Entity>
-		<Entity uid="7933">
+		<Entity uid="7932">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="858.000" z="1586.000"/>
 			<Orientation y="0.2345"/>
 		</Entity>
-		<Entity uid="7934">
+		<Entity uid="7933">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1074.000" z="1986.000"/>
 			<Orientation y="5.0316"/>
 		</Entity>
-		<Entity uid="7935">
+		<Entity uid="7934">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="346.000" z="1430.000"/>
 			<Orientation y="2.7170"/>
 		</Entity>
-		<Entity uid="7936">
+		<Entity uid="7935">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1006.000" z="1978.000"/>
 			<Orientation y="3.1315"/>
 		</Entity>
-		<Entity uid="7937">
+		<Entity uid="7936">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="658.000" z="158.000"/>
 			<Orientation y="2.4663"/>
 		</Entity>
-		<Entity uid="7938">
+		<Entity uid="7937">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="450.000" z="934.000"/>
 			<Orientation y="5.3638"/>
 		</Entity>
-		<Entity uid="7939">
+		<Entity uid="7938">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="962.000" z="1926.000"/>
 			<Orientation y="3.2979"/>
 		</Entity>
-		<Entity uid="7940">
+		<Entity uid="7939">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="754.000" z="1542.000"/>
 			<Orientation y="5.7777"/>
 		</Entity>
-		<Entity uid="7941">
+		<Entity uid="7940">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="322.000" z="530.000"/>
 			<Orientation y="1.6044"/>
 		</Entity>
-		<Entity uid="7942">
+		<Entity uid="7941">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="570.000" z="810.000"/>
 			<Orientation y="3.3779"/>
 		</Entity>
-		<Entity uid="7943">
+		<Entity uid="7942">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1658.000" z="1698.000"/>
 			<Orientation y="3.7720"/>
 		</Entity>
-		<Entity uid="7944">
+		<Entity uid="7943">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="382.000" z="1114.000"/>
 			<Orientation y="0.0369"/>
 		</Entity>
-		<Entity uid="7945">
+		<Entity uid="7944">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="870.000" z="834.000"/>
 			<Orientation y="5.7599"/>
 		</Entity>
-		<Entity uid="7946">
+		<Entity uid="7945">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1290.000" z="450.000"/>
 			<Orientation y="4.0166"/>
+		</Entity>
+		<Entity uid="7946">
+			<Template>gaia/fish/generic</Template>
+			<Player>0</Player>
+			<Position x="930.000" z="302.000"/>
+			<Orientation y="3.6361"/>
 		</Entity>
 		<Entity uid="7947">
 			<Template>gaia/fauna_whale_fin</Template>
@@ -48167,6 +48169,12 @@
 			<Player>0</Player>
 			<Position x="1843.564" z="777.041"/>
 			<Orientation y="0.0270"/>
+		</Entity>
+		<Entity uid="8117">
+			<Template>gaia/fauna_whale_humpback</Template>
+			<Player>0</Player>
+			<Position x="1594.948" z="769.259"/>
+			<Orientation y="0.2431"/>
 		</Entity>
 	</Entities>
 	<Paths/>

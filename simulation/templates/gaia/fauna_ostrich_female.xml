@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="gaia/fauna_gazelle">
   <Footprint>
-    <Square width="2.1" depth="4.3"/>
+    <Square width="2.2" depth="4.6"/>
     <Height>4.5</Height>
   </Footprint>
   <Health>
     <Max>35</Max>
   </Health>
   <Identity>
-    <GenericName>Common Ostrich Hen</GenericName>
-    <SpecificName>Struthio camelus</SpecificName>
+    <GenericName>North African Ostrich Hen</GenericName>
+    <SpecificName>Struthio camelus camelus</SpecificName>
+    <Icon>gaia/fauna_ostrich_female.png</Icon>
   </Identity>
   <ResourceSupply>
     <Max>180</Max>

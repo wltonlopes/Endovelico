@@ -176,7 +176,9 @@ REGIONS = {
 		forest_density=0.12, scatter=0.010, fruit="gaia/fruit/berry_04",
 		decor=[("actor|props/flora/bush_medit_sm_dry.xml", 3), ("actor|props/flora/grass_soft_dry_small_tall.xml", 3),
 			("actor|geology/stone_desert_med.xml", 1)],
-		fauna=[("gaia/fauna_guanaco", 5, 3), ("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_tinamou", 3, 3), ("gaia/fauna_puma", 1, 1)],
+		fauna=[("gaia/fauna_guanaco", 5, 3), ("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_tinamou", 3, 3),
+			("gaia/fauna_viscacha", 2, 2), ("gaia/fauna_chinchilla", 1, 2), ("gaia/fauna_fox_culpeo", 1, 1),
+			("gaia/fauna_puma", 1, 1)],
 		stone="gaia/rock/badlands_large", metal="gaia/ore/badlands_large"),
 	"chile_central": dict(
 		base=mix(("medit_grass_shrubs", 3), ("medit_grass_field", 2), ("medit_grass_field_dry", 2), ("medit_rocks_grass_shrubs", 1)),
@@ -186,7 +188,8 @@ REGIONS = {
 		decor=[("actor|props/flora/bush_medit_me.xml", 3), ("actor|props/flora/grass_medit_field.xml", 3),
 			("actor|props/flora/grass_medit_flowering_tall.xml", 2), ("actor|geology/stone_granite_small.xml", 1)],
 		fauna=[("gaia/fauna_guanaco", 3, 3), ("gaia/fauna_fox_gray", 3, 1), ("gaia/fauna_skunk", 2, 1),
-			("gaia/fauna_tinamou", 3, 3), ("gaia/fauna_grison", 1, 1), ("gaia/fauna_puma", 1, 1)],
+			("gaia/fauna_tinamou", 3, 3), ("gaia/fauna_chinchilla", 1, 2), ("gaia/fauna_fox_culpeo", 1, 1),
+			("gaia/fauna_grison", 1, 1), ("gaia/fauna_puma", 1, 1)],
 		stone="gaia/rock/mediterranean_large", metal="gaia/ore/mediterranean_large"),
 	"chile_south": dict(
 		base=mix(("new_alpine_grass_mossy", 3), ("temperate_grass_04", 2), ("alpine_grass_b_wild", 2), ("temp_grass_mossy", 1)),
@@ -195,8 +198,8 @@ REGIONS = {
 		forest_density=0.75, scatter=0.02, fruit="gaia/fruit/berry_03",
 		decor=[("actor|props/flora/ferns.xml", 3), ("actor|props/flora/bush_tempe_me_lush.xml", 3),
 			("actor|props/flora/grass_soft_large_tall.xml", 2), ("actor|geology/highland1_moss.xml", 1)],
-		fauna=[("gaia/fauna_deer_roe", 4, 3), ("gaia/fauna_deer_red", 2, 3), ("gaia/fauna_fox_gray", 2, 1),
-			("gaia/fauna_grison", 1, 1), ("gaia/fauna_puma", 2, 1)],
+		fauna=[("gaia/fauna_pudu", 5, 3), ("gaia/fauna_guanaco", 1, 3), ("gaia/fauna_fox_gray", 2, 1),
+			("gaia/fauna_fox_culpeo", 1, 1), ("gaia/fauna_grison", 1, 1), ("gaia/fauna_puma", 2, 1)],
 		stone="gaia/rock/temperate_large", metal="gaia/ore/temperate_large"),
 	"cuyo": dict(
 		base=mix(("desert_grass_a", 3), ("desert_sand_scrub", 2), ("steppe_dirt_b", 2), ("desert_grass_a_sand", 1)),
@@ -205,8 +208,9 @@ REGIONS = {
 		forest_density=0.10, scatter=0.012, fruit="gaia/fruit/berry_04",
 		decor=[("actor|props/flora/bush_desert_dry_a.xml", 3), ("actor|props/flora/grass_soft_dry_large.xml", 3),
 			("actor|geology/stone_desert_med.xml", 1)],
-		fauna=[("gaia/fauna_guanaco", 5, 3), ("gaia/fauna_rhea", 3, 3), ("gaia/fauna_skunk", 2, 1),
-			("gaia/fauna_tinamou", 2, 3), ("gaia/fauna_puma", 1, 1)],
+		fauna=[("gaia/fauna_guanaco", 5, 3), ("gaia/fauna_rhea_puna", 3, 3), ("gaia/fauna_mara", 3, 3),
+			("gaia/fauna_viscacha", 2, 2), ("gaia/fauna_skunk", 2, 1), ("gaia/fauna_tinamou", 2, 3),
+			("gaia/fauna_fox_culpeo", 1, 1), ("gaia/fauna_puma", 1, 1)],
 		stone="gaia/rock/desert_large", metal="gaia/ore/desert_large"),
 	"patagonian_steppe": dict(
 		base=mix(("steppe_dirt_a", 2), ("steppe_grass_dirt_66", 3), ("sand_scrub_75", 2), ("steppe_grass_d", 2)),
@@ -215,8 +219,10 @@ REGIONS = {
 		forest_density=0.08, scatter=0.012, fruit="gaia/fruit/berry_02",
 		decor=[("actor|props/flora/grass_steppe_field_tall.xml", 3), ("actor|props/flora/grass_soft_dry_tuft_a.xml", 3),
 			("actor|props/flora/bush_tempe_sm_dry.xml", 2), ("actor|geology/stone_granite_small.xml", 1)],
-		fauna=[("gaia/fauna_guanaco", 7, 3), ("gaia/fauna_rhea", 4, 3), ("gaia/fauna_fox_gray", 2, 1),
-			("gaia/fauna_skunk", 2, 1), ("gaia/fauna_tinamou", 2, 3), ("gaia/fauna_puma", 1, 1)],
+		fauna=[("gaia/fauna_guanaco", 7, 3), ("gaia/fauna_rhea_puna", 4, 3), ("gaia/fauna_mara", 3, 3),
+			("gaia/fauna_goose_upland", 2, 3), ("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_skunk", 2, 1),
+			("gaia/fauna_tinamou", 2, 3), ("gaia/fauna_fox_culpeo", 1, 1), ("gaia/fauna_wolf_patagonian", 1, 2),
+			("gaia/fauna_puma", 1, 1)],
 		stone="gaia/rock/temperate_large_02", metal="gaia/ore/temperate_02"),
 	"pampas": dict(
 		base=mix(("steppe_grass_green_a", 3), ("temperate_grass_04", 2), ("steppe_grass_c", 2), ("steppe_grass_a", 1)),
@@ -226,8 +232,9 @@ REGIONS = {
 		decor=[("actor|props/flora/grass_steppe_field_tall.xml", 4), ("actor|props/flora/grass_field_flowering_tall.xml", 2),
 			("actor|props/flora/grass_soft_large.xml", 3)],
 		fauna=[("gaia/fauna_rhea", 5, 3), ("gaia/fauna_deer_white_tailed_02", 4, 3), ("gaia/fauna_guanaco", 2, 3),
-			("gaia/fauna_tinamou", 3, 3), ("gaia/fauna_skunk", 2, 1), ("gaia/fauna_grison", 1, 1),
-			("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_puma", 1, 1)],
+			("gaia/fauna_mara", 2, 3), ("gaia/fauna_tinamou", 3, 3), ("gaia/fauna_armadillo", 1, 1),
+			("gaia/fauna_skunk", 2, 1), ("gaia/fauna_grison", 1, 1), ("gaia/fauna_fox_gray", 2, 1),
+			("gaia/fauna_puma", 1, 1)],
 		stone="gaia/rock/temperate_large", metal="gaia/ore/temperate_large"),
 	"litoral": dict(
 		base=mix(("temperate_grass_01", 3), ("steppe_grass_green_a", 2), ("temperate_grass_03", 2), ("temp_grass_long", 1)),
@@ -236,8 +243,9 @@ REGIONS = {
 		forest_density=0.30, scatter=0.008, fruit="gaia/fruit/berry_03",
 		decor=[("actor|props/flora/grass_field_lush_tall.xml", 3), ("actor|props/flora/bush_tempe_me_lush.xml", 2),
 			("actor|props/flora/grass_soft_large_tall.xml", 3)],
-		fauna=[("gaia/fauna_deer_white_tailed_02", 4, 3), ("gaia/fauna_rhea", 3, 3), ("gaia/fauna_coati", 2, 1),
-			("gaia/fauna_otter", 2, 1), ("gaia/fauna_tinamou", 2, 3), ("gaia/fauna_jaguar", 1, 1)],
+		fauna=[("gaia/fauna_deer_white_tailed_02", 4, 3), ("gaia/fauna_capybara", 3, 3), ("gaia/fauna_rhea", 3, 3),
+			("gaia/fauna_coati", 2, 1), ("gaia/fauna_otter", 2, 1), ("gaia/fauna_tinamou", 2, 3),
+			("gaia/fauna_jabiru", 1, 2), ("gaia/fauna_armadillo", 1, 1), ("gaia/fauna_jaguar", 1, 1)],
 		stone="gaia/rock/temperate_large", metal="gaia/ore/temperate_large"),
 	"magellanic_forest": dict(
 		base=mix(("alpine_grass_b_wild", 3), ("new_alpine_grass_mossy", 3), ("alpine_dirt_grass_50", 1), ("temp_grass_mossy", 1)),
@@ -246,7 +254,8 @@ REGIONS = {
 		forest_density=0.7, scatter=0.02, fruit="gaia/fruit/berry_02",
 		decor=[("actor|props/flora/ferns.xml", 2), ("actor|props/flora/bush_tempe_me_lush.xml", 3),
 			("actor|geology/highland2_moss.xml", 1), ("actor|props/flora/grass_soft_large_tall.xml", 2)],
-		fauna=[("gaia/fauna_deer_roe", 4, 3), ("gaia/fauna_guanaco", 2, 3), ("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_puma", 2, 1)],
+		fauna=[("gaia/fauna_pudu", 4, 3), ("gaia/fauna_guanaco", 2, 3), ("gaia/fauna_fox_gray", 2, 1),
+			("gaia/fauna_fox_culpeo", 1, 1), ("gaia/fauna_goose_upland", 1, 3), ("gaia/fauna_puma", 2, 1)],
 		stone="gaia/rock/alpine_large", metal="gaia/ore/alpine_large"),
 	"fuegian_steppe": dict(
 		base=mix(("steppe_grass_b", 3), ("steppe_grass_c", 2), ("alpine_grass_d", 2), ("steppe_grass_dirt_33", 1)),
@@ -255,14 +264,16 @@ REGIONS = {
 		forest_density=0.25, scatter=0.01, fruit="gaia/fruit/berry_02",
 		decor=[("actor|props/flora/grass_steppe_field_tall.xml", 3), ("actor|props/flora/grass_soft_tuft_a.xml", 3),
 			("actor|geology/stone_granite_small.xml", 1)],
-		fauna=[("gaia/fauna_guanaco", 6, 3), ("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_tinamou", 2, 3), ("gaia/fauna_puma", 1, 1)],
+		fauna=[("gaia/fauna_guanaco", 6, 3), ("gaia/fauna_goose_upland", 2, 3), ("gaia/fauna_rhea_puna", 1, 3),
+			("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_fox_culpeo", 2, 1), ("gaia/fauna_tinamou", 2, 3), ("gaia/fauna_puma", 1, 1)],
 		stone="gaia/rock/alpine_large", metal="gaia/ore/alpine_large"),
 	"falklands": dict(
 		base=mix(("polar_tundra", 3), ("steppe_grass_b", 2), ("alpine_grass_rocky", 2), ("baltic_grass_rocks_01", 1)),
 		forest="polar_tundra", shore="alpine_shore_rocks", beach="alpine_shore_rocks_icy", cliff="polar_cliff_a",
 		trees=[("gaia/tree/bush_temperate_winter", 1)], forest_density=0.0, scatter=0.003, fruit="gaia/fruit/berry_02",
 		decor=[("actor|props/flora/grass_soft_dry_tuft_a.xml", 3), ("actor|geology/highland1.xml", 1)],
-		fauna=[("gaia/fauna_fox_gray", 2, 1), ("gaia/fauna_tinamou", 2, 3)],
+		fauna=[("gaia/fauna_goose_upland", 4, 3), ("gaia/fauna_penguin_magellanic", 3, 3),
+			("gaia/fauna_wolf_patagonian", 1, 2), ("gaia/fauna_tinamou", 1, 3)],
 		stone="gaia/rock/polar_01", metal="gaia/ore/polar_01"),
 }
 
@@ -280,7 +291,10 @@ HIGHLAND = dict(
 SEA = dict(deep="steppe_river_rocks_wet",
 	fauna=[("gaia/fauna_orca", 1, 2), ("gaia/fauna_whale_humpback", 1, 1), ("gaia/fauna_dolphin", 2, 3),
 		("gaia/fauna_whale_fin", 1, 1)],
-	fish=["gaia/fish/generic", "gaia/fish/tuna"], seal="gaia/fauna_seal_harbor")
+	fish=["gaia/fish/generic", "gaia/fish/tuna"],
+	# Chile and Patagonia: no harbour seals in the southern hemisphere.
+	seal=["gaia/fauna_sea_lion", "gaia/fauna_sea_lion_female", "gaia/fauna_sea_lion_female", "gaia/fauna_elephant_seal",
+		"gaia/fauna_elephant_seal_female", "gaia/fauna_penguin_magellanic", "gaia/fauna_penguin_magellanic"])
 
 
 REEDS = "actor|props/flora/reeds_pond_lush_a.xml"
@@ -290,7 +304,9 @@ for _name in ("pampas", "litoral", "chile_central", "chile_south"):
 AMAZON_FOREST_FAUNA = [("gaia/fauna_peccary", 5, 3), ("gaia/fauna_tapir_lowland", 2, 2), ("gaia/fauna_brocket_red", 3, 2),
 	("gaia/fauna_monkey_howler", 2, 3), ("gaia/fauna_coati", 2, 3), ("gaia/fauna_paca", 2, 1), ("gaia/fauna_curassow", 2, 2),
 	("gaia/fauna_curassow_female", 1, 2), ("gaia/fauna_tamandua", 1, 1), ("gaia/fauna_opossum", 1, 1),
-	("gaia/fauna_iguana_green", 1, 1), ("gaia/fauna_boa_constrictor", 1, 1), ("gaia/fauna_jaguar_02", 1, 1)]
+	("gaia/fauna_iguana_green", 1, 1), ("gaia/fauna_boa_constrictor", 1, 1), ("gaia/fauna_capybara", 2, 3),
+	("gaia/fauna_uakari_bald", 1, 3), ("gaia/fauna_sloth", 1, 1), ("gaia/fauna_coendou", 1, 1), ("gaia/fauna_armadillo", 1, 1),
+	("gaia/fauna_jaguar_02", 1, 1)]
 
 REGIONS.update({
 	# Marajó: the western half of the island and the mainland are flooded forest (várzea), the
@@ -313,7 +329,8 @@ REGIONS.update({
 			("actor|props/flora/grass_savanna_field_tall.xml", 2)],
 		fauna=[("gaia/fauna_deer_white_tailed", 4, 3), ("gaia/fauna_anteater_02", 2, 1), ("gaia/fauna_tinamou", 3, 3),
 			("gaia/fauna_caiman", 3, 2), ("gaia/fauna_peccary", 2, 3), ("gaia/fauna_toad_cane", 1, 1),
-			("gaia/fauna_curassow", 1, 2), ("gaia/fauna_jaguar_02", 1, 1)],
+			("gaia/fauna_curassow", 1, 2), ("gaia/fauna_capybara", 3, 3), ("gaia/fauna_jabiru", 2, 2),
+			("gaia/fauna_armadillo", 1, 1), ("gaia/fauna_jaguar_02", 1, 1)],
 		stone="gaia/rock/tropical_large", metal="gaia/ore/tropical_large", colour=(120, 150, 70)),
 	"mangrove": dict(
 		base=mix(("tropic_beach_dry_plants", 3), ("tropic_dirt_a_plants", 2), ("tropic_grass_plants", 1)),
@@ -443,7 +460,8 @@ MAPS = {
 		retemplate={r"^structures/maur/": "structures/tupi/", r"^units/maur/support_female_citizen": "units/tupi/support_civilian",
 			r"^units/maur/": "units/tupi/"},
 		settlement=mix(("tropic_dirt_a_plants", 2), ("tropic_beach_dry", 1)),
-		sea=dict(deep="tropic_beach_wet", fauna=[("gaia/fauna_dolphin", 1, 2)], fish=["gaia/fish/generic", "gaia/fish/tilapia"],
+		sea=dict(deep="tropic_beach_wet", fauna=[("gaia/fauna_dolphin_amazon", 2, 2), ("gaia/fauna_manatee", 1, 1)],
+			fish=["gaia/fish/generic", "gaia/fish/tilapia"],
 			seal=None, offshore=20),
 		water=dict(color=(0.36, 0.33, 0.22), tint=(0.42, 0.38, 0.26), murkiness=0.92, waviness=3),
 		sun=dict(color=(1.1, 1.02, 0.9), elevation=0.85, rotation=-0.5, ambient=(0.4, 0.42, 0.42))),
@@ -892,17 +910,21 @@ def build(key, config, src, data, rng_seed=7):
 			x, z = cx + rng.uniform(-9, 9), cz + rng.uniform(-9, 9)
 			if placer.ok(x, z, 1.2, base_distance=distance):
 				placer.add(data.check(template), x, z, 1.2, block=False)
-	# Seals on the coasts; fish near the land; whales, orcas and dolphins offshore.
-	for _ in range(int(40 * area * sea.get("density", 1)) if sea.get("seal") else 0):
+	# Seals on the coasts; fish near the land; whales, orcas and dolphins offshore. "seal" may be a list
+	# of shore animals (sea lions, elephant seals, penguins...): each colony is of one of them.
+	seals = sea.get("seal")
+	seals = [seals] if isinstance(seals, str) else list(seals or [])
+	for _ in range(int(40 * area * sea.get("density", 1)) if seals else 0):
 		i, j = rng.integers(0, n, 2)
-		if not (beach[i, j] or shore[i, j]) or regions[i, j] in ("cuyo", "litoral", "chile_north") or \
+		if not (beach[i, j] or shore[i, j]) or regions[i, j] in ("cuyo", "litoral") or \
 				REGIONS[regions[i, j]].get("no_seal"):
 			continue
+		colony = seals[rng.integers(0, len(seals))]
 		cx, cz = (j + 0.5) * TILE, (i + 0.5) * TILE
 		for _ in range(rng.integers(2, 6)):
 			x, z = cx + rng.uniform(-6, 6), cz + rng.uniform(-6, 6)
 			if placer.ok(x, z, 1.5, kind="shore", base_distance=50):
-				placer.add(data.check(sea["seal"]), x, z, 1.5, block=False)
+				placer.add(data.check(colony), x, z, 1.5, block=False)
 	for _ in range(int(220 * area)):
 		i, j = rng.integers(0, n, 2)
 		if not (wet[i, j] and 8 < sea_distance[i, j] < 60):
@@ -936,7 +958,8 @@ def write_scenario(path, key, config, result, preview):
 	settings = {
 		"CircularMap": True,
 		"Description": c["description"],
-		"Keywords": [],
+		# Real places: the "Geographic Maps" filter of the game setup (gui/maps/MapFiltersGeographic.js).
+		"Keywords": ["geographic"],
 		"LockTeams": False,
 		"Name": c["name"] if scenario_mode else "%s (%d)" % (c["name"], len(players)),
 		"PlayerData": [None] + c["players"] if scenario_mode else [""] + [{"Name": "Player %d" % p} for p in players],

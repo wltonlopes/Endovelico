@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Numidia, kingdom of Masinissa and Jugurtha: cedar forests on the Atlas and the Aurès, wheat plains, and the salt lakes at the edge of the desert. Lions, leopards, elephants and ostriches still live here.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Numídia (5)",
   "PlayerData": [

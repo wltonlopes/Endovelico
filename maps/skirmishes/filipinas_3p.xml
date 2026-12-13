@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Philippine archipelago, from Luzon to Mindanao, with Palawan and the northern tip of Borneo: volcanic islands of dipterocarp forest, balete figs and bamboo, Benguet pines in the Cordillera, mangroves and coconut groves on the coasts. Philippine deer, warty pigs, junglefowl, macaques, tamaraw, pythons and crocodiles; pygmy elephants, sun bears and clouded leopards only in Borneo.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Filipinas (3)",
   "PlayerData": [

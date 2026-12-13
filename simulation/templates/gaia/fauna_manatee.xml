@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_shark">
+  <Footprint>
+    <Square width="4.4" depth="6.8"/>
+    <Height>2.3</Height>
+  </Footprint>
+  <Health>
+    <Max>120</Max>
+  </Health>
+  <Identity>
+    <GenericName>West Indian Manatee</GenericName>
+    <SpecificName>Trichechus manatus</SpecificName>
+    <Icon>gaia/fauna_manatee.png</Icon>
+  </Identity>
+  <StatusBars>
+    <HeightOffset>3.3</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/manatee.xml</Actor>
+  </VisualActor>
+</Entity>

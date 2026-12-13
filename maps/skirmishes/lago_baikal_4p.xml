@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Lake Baikal, the deepest lake in the world, among the taiga of Siberia. Elk, reindeer and red deer in the forests, the Baikal seal in the lake, and the herders of the steppe in the south.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Lago Baikal (4)",
   "PlayerData": [

@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Jutland and the Danish islands, homeland of the Cimbri, the Teutones and the Angles. Beech forests, heaths and fjords. Red and roe deer, aurochs and wisent in the woods, seals and porpoises in the straits.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Jutlândia (4)",
   "PlayerData": [

@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The low coasts of the Frisii and the Chauci, behind the islands of the Wadden Sea: salt marshes, mounds raised against the tides, peat bogs and the forests of the Rhine. Geese and ducks in their thousands, seals on the sandbanks.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Frísia (4)",
   "PlayerData": [

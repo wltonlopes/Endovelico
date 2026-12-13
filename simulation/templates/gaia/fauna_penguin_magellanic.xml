@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_mallard">
+  <Footprint>
+    <Square width="1.2" depth="1.0"/>
+    <Height>1.8</Height>
+  </Footprint>
+  <Health>
+    <Max>5</Max>
+  </Health>
+  <Identity>
+    <GenericName>Magellanic Penguin</GenericName>
+    <SpecificName>Spheniscus magellanicus</SpecificName>
+    <Icon>gaia/fauna_penguin_magellanic.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>40</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>2.8</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/penguin_magellanic.xml</Actor>
+  </VisualActor>
+</Entity>

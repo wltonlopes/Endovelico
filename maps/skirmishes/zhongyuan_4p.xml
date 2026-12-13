@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Central Plain of the Yellow River, cradle of Chinese civilisation, where the Zhou, Qin and Han fought for the Mandate of Heaven. Fertile plains, the loess plateau to the west, and the Shandong hills by the sea. Deer and boars, and tigers and elephants still in the south.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Zhongyuan (4)",
   "PlayerData": [

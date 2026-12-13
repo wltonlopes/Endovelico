@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_gazelle">
+  <Footprint>
+    <Square width="1.1" depth="2.8"/>
+    <Height>2.9</Height>
+  </Footprint>
+  <Health>
+    <Max>20</Max>
+  </Health>
+  <Identity>
+    <GenericName>Pronghorn Buck</GenericName>
+    <SpecificName>Antilocapra americana</SpecificName>
+    <Icon>gaia/fauna_pronghorn.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>100</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>3.9</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/pronghorn.xml</Actor>
+  </VisualActor>
+</Entity>

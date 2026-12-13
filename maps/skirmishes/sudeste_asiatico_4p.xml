@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Mainland South-East Asia: the valleys of the Irrawaddy, the Chao Phraya and the Mekong, the kingdom of Funan and the Mon cities. Teak forests and rainforest, elephants, tigers and green peafowl.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Sudeste Asiático (4)",
   "PlayerData": [

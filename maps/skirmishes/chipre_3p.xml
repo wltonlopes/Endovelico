@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Cyprus, island of copper and of Aphrodite, divided among city kingdoms of Greeks and Phoenicians. The pine and cedar forests of the Troodos, the plain of the Mesaoria and the long Karpas peninsula.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Chipre (3)",
   "PlayerData": [

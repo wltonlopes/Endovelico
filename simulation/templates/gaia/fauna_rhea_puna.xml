@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_gazelle">
+  <Footprint>
+    <Square width="1.5" depth="2.4"/>
+    <Height>2.8</Height>
+  </Footprint>
+  <Health>
+    <Max>20</Max>
+  </Health>
+  <Identity>
+    <GenericName>Lesser Rhea</GenericName>
+    <SpecificName>Rhea pennata</SpecificName>
+    <Icon>gaia/fauna_rhea_puna.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>100</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>3.8</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/rhea_puna.xml</Actor>
+  </VisualActor>
+</Entity>

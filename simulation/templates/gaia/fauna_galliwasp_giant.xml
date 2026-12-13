@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="1.1" depth="2.5"/>
+    <Height>0.5</Height>
+  </Footprint>
+  <Health>
+    <Max>3</Max>
+  </Health>
+  <Identity>
+    <GenericName>Jamaican Giant Galliwasp</GenericName>
+    <SpecificName>Celestus occiduus</SpecificName>
+    <Icon>gaia/fauna_galliwasp_giant.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>15</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>1.5</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/galliwasp_giant.xml</Actor>
+  </VisualActor>
+</Entity>

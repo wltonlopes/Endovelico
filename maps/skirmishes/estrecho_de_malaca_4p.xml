@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Strait of Malacca between the Malay peninsula and Sumatra, highway of the spice trade. Rainforest and mangroves, tapirs, elephants, tigers and black panthers.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Estreito de Malaca (4)",
   "PlayerData": [

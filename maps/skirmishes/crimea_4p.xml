@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Tauric Chersonese: Scythian steppe in the north, Greek cities on the coasts and the Tauri in the mountains of the south. Saigas, wild horses and wolves on the plains, red deer and bears in the forests.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Crimeia (4)",
   "PlayerData": [

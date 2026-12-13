@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The lower Tagus, heart of Lusitania: cork-oak montados, the marshes of the estuary and the granite hills of the interior. Red deer, Iberian boars, Sorraia horses and aurochs graze the plains, the lynx and the wolf hunt them, and flamingos and storks crowd the river flats.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Rio Tejo (4)",
   "PlayerData": [
@@ -99603,26 +99605,26 @@
 		<Entity uid="16689">
 			<Template>gaia/fauna_whale_fin</Template>
 			<Player>0</Player>
-			<Position x="210.925" z="1591.072"/>
-			<Orientation y="0.0843"/>
+			<Position x="335.287" z="307.969"/>
+			<Orientation y="0.2924"/>
 		</Entity>
 		<Entity uid="16690">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="882.304" z="95.820"/>
-			<Orientation y="1.6667"/>
+			<Position x="791.820" z="100.366"/>
+			<Orientation y="1.9075"/>
 		</Entity>
 		<Entity uid="16691">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="869.286" z="101.833"/>
-			<Orientation y="6.1828"/>
+			<Position x="797.833" z="117.617"/>
+			<Orientation y="3.2033"/>
 		</Entity>
 		<Entity uid="16692">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="874.236" z="84.289"/>
-			<Orientation y="3.0437"/>
+			<Position x="780.289" z="105.626"/>
+			<Orientation y="4.2957"/>
 		</Entity>
 		<Entity uid="16693">
 			<Template>gaia/fauna_whale_humpback</Template>

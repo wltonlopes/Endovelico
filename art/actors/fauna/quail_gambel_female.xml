@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant file="fauna/quail_gambel_female.xml" name="Base">
+      <mesh>skeletal/fauna/quail_gambel_female.pmd</mesh>
+    </variant>
+  </group>
+  <group>
+    <variant name="quail_gambel_female" frequency="1">
+      <textures>
+        <texture file="skeletal/fauna/quail_gambel_female.png" name="baseTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>basic_trans.xml</material>
+</actor>

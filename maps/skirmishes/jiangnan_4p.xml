@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "South of the Yangtze: lakes, rice paddies and bamboo hills, the land of the Wu and Yue kingdoms, with the island of Taiwan across the strait. Deer, macaques and alligators, and tigers in the hills.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Jiangnan (4)",
   "PlayerData": [

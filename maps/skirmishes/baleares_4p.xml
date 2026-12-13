@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Mallorca, Menorca and the Pityusic islands, land of the Talaiotic culture and its famous slingers. Holm oaks, wild olives and Aleppo pines cover the islands, where feral goats, rabbits and partridges are the only game. Monk seals rest in the coves.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Baleares (4)",
   "PlayerData": [

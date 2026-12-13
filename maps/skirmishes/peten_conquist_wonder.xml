@@ -42,7 +42,9 @@
   "AllyView": false,
   "CircularMap": true,
   "Description": "Conquiste a maravilha no meio do mapa ou destrua completamente se inimigo, modo maravilha deve estar por padrão ativado, nesse mapa é impossivel contruir maravilhas sobrando assim somente a posibilidade de con quistar-la.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Peten - Conquist Wonder",
   "Nomad": false,

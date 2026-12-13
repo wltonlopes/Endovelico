@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Rusaddir, Phoenician port on the coast of the Rif, among the Mauri. Lagoons, dry plains and the forested mountains of the Rif, home of Barbary macaques and leopards.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Rusaddir (4)",
   "PlayerData": [

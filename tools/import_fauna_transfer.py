@@ -33,14 +33,15 @@ from scipy.spatial import cKDTree
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from import_fauna_catalog import (BASE_ACTORS, MOD, PUBLIC_ZIP, Textures, Vanilla, bone_alias, build_mesh,  # noqa: E402
-	dump_blend, fit_to_base, power_of_two, to_engine, write_pmd)
+	dump_blend, fit_to_base, fix_far_weights, power_of_two, to_engine, write_pmd)
 
 BASE_ACTORS.update({"wolf": "fauna/wolf.xml", "giraffe_adult": "fauna/giraffe_adult.xml"})
 
 # Base mesh -> its skeleton.
 SKELETONS = {"chicken": "BlenderChicken", "wolf": "Wolf", "giraffe_adult": "giraffe", "bull_a": "Bovidae_Skeleton",
 	"tiger": "BlenderFeline", "animal_boar": "Boar_Armature", "bear": "Ursidae_Armature", "Croc": "Crocodile",
-	"donkey": "Horse'"}
+	"donkey": "Horse'", "deer_mesh": "Deer", "wolfhound": "wolfhound", "fox": "fox_armature", "whale_fin": "whale1",
+	"goat": "Goat"}
 
 # Catalog rig -> bones of the target skeleton.
 BONE_MAPS = {
@@ -62,10 +63,23 @@ BONE_MAPS = {
 		"Leg_Cuisse_.R": "BackLeg1_R", "Leg_Ankle_.R": "BackLeg2_R", "Leg_Foot_.R": "BackLeg3_R", "Leg_Foot_.R_tip": "BackToe_R"},
 }
 
+def _cubes(numbers):
+	"""The plume quads ("Cubo.NNN") of one ostrich of Avestruz.blend."""
+	return ["Cubo." + n for n in numbers.split()]
+
+
 # actor: (body object, extra parts, base mesh, weights: "own" | "transfer" | BONE_MAPS key, texture objects)
 ANIMALS = {
-	"ostrich": ("avestrúz", [], "chicken", "turkey_to_chicken", ["avestrúz", "avestrúz.002"]),
-	"ostrich_female": ("avestrúz.001", [], "chicken", "turkey_to_chicken", ["avestrúz.001", "avestrúz.003"]),
+	# Avestruz.blend: North African (red neck) and southern (blue neck) ostriches, with white plumes on
+	# the wings and tail (quads with their own texture, joined to the body's in one atlas: PART_ATLAS).
+	"ostrich": ("avestrúz MACHO norteña", _cubes("054 055 052 053 051 044 042 041 043 045 049 050 047 048 046"),
+		"chicken", "turkey_to_chicken", ["avestrúz MACHO norteña"]),
+	"ostrich_female": ("avestrúz hembra NORTEÑA", _cubes("039 040 037 038 036 029 027 026 028 030 034 035 032 033 031"),
+		"chicken", "turkey_to_chicken", ["avestrúz hembra NORTEÑA"]),
+	"ostrich_south": ("avestrúz MACHO sureña", _cubes("024 025 022 023 021 014 012 011 013 015 019 020 017 018 016"),
+		"chicken", "turkey_to_chicken", ["avestrúz MACHO sureña"]),
+	"ostrich_south_female": ("avestrúz hembra SUREÑA", _cubes("009 010 007 008 006 477 472 471 473 478 004 005 002 003 001"),
+		"chicken", "turkey_to_chicken", ["avestrúz hembra SUREÑA"]),
 	"rhea": ("ñandú", [], "chicken", "turkey_to_chicken", ["ñandú"]),
 	"partridge": ("Partridge", [], "chicken", "transfer", ["Partridge"]),
 	"bongo": ("bongo", [], "wolf", "own", ["bongo"]),
@@ -125,13 +139,77 @@ ANIMALS = {
 	"crane_crowned": ("grulla coronada", [], "chicken", "turkey_to_chicken", ["grulla coronada"]),
 	"marabou": ("marabú", [], "chicken", "turkey_to_chicken", ["marabú"]),
 	"hornbill_ground": ("Cálao terrestre", [], "chicken", "turkey_to_chicken", ["Cálao terrestre"]),
+	# American catalog ("NOVO-fauna actualizada 3.blend"). Antilles:
+	"dog_aon": ("Aón", [], "wolfhound", "own", ["Aón"]),
+	"monkey_antillothrix": ("antillothrix", [], "bear", "transfer", ["antillothrix"]),
+	"hutia": ("jutia", [], "deer_mesh", "own", ["jutia"]),
+	"agouti": ("Agutí", [], "deer_mesh", "own", ["Agutí"]),
+	"solenodon": ("salenodon", [], "deer_mesh", "own", ["salenodon"]),
+	"galliwasp_giant": ("Lucio gigante", [], "Croc", "own", ["Lucio gigante"]),
+	# Rainforest:
+	"manatee": ("manatí", [], "whale_fin", "transfer", ["manatí"]),
+	"dolphin_amazon": ("delfín rosado", [], "whale_fin", "own", ["delfín rosado"]),
+	"wolf_maned": ("lobo guará", [], "fox", "own", ["lobo guará"]),
+	"muriqui": ("Muriquis", [], "bear", "transfer", ["Muriquis"]),
+	"jabiru": ("Jabirú", [], "chicken", "turkey_to_chicken", ["Jabirú"]),
+	"capybara": ("capibara", [], "bear", "own", ["capibara"]),
+	"uakari_bald": ("uacarí calvo", [], "bear", "transfer", ["uacarí calvo"]),
+	"sloth": ("oso perezoso", [], "bear", "own", ["oso perezoso"]),
+	"armadillo": ("armadillo", [], "animal_boar", "transfer", ["armadillo"]),
+	"coendou": ("coendu", [], "bear", "own", ["coendu"]),
+	# Andes:
+	"bear_spectacled": ("oso andino de anteojos", [], "bear", "own", ["oso andino de anteojos"]),
+	"rhea_puna": ("Suri", [], "chicken", "turkey_to_chicken", ["Suri"]),
+	"fox_culpeo": ("culpeo", [], "fox", "own", ["culpeo"]),
+	"goose_andean": ("Huallata", [], "chicken", "turkey_to_chicken", ["Huallata"]),
+	"pudu": ("pudu", [], "deer_mesh", "own", ["pudu"]),
+	"viscacha": ("Vizcacha", [], "deer_mesh", "own", ["Vizcacha"]),
+	"chinchilla": ("chinchilla", [], "deer_mesh", "own", ["chinchilla"]),
+	"guinea_pig": ("cuy", [], "deer_mesh", "own", ["cuy"]),
+	# Southern Cone:
+	"elephant_seal": ("elefante marino MACHO", [], "Croc", "transfer", ["elefante marino MACHO"]),
+	"elephant_seal_female": ("elefante marino HEMBRA", [], "Croc", "transfer", ["elefante marino HEMBRA"]),
+	"sea_lion": ("otario marino MACHO", [], "Croc", "transfer", ["otario marino MACHO"]),
+	"sea_lion_female": ("otario marino Hembra", [], "Croc", "transfer", ["otario marino Hembra"]),
+	"wolf_patagonian": ("lobo patagón", [], "wolf", "own", ["lobo patagón"]),
+	"goose_upland": ("Cauquén", [], "chicken", "turkey_to_chicken", ["Cauquén"]),
+	"penguin_magellanic": ("pinguino de magallanes", [], "chicken", "turkey_to_chicken", ["pinguino de magallanes"]),
+	"mara": ("mara", [], "deer_mesh", "own", ["mara"]),
+	# North America:
+	"wapiti": ("wapiti MACHO", ["cuerno wapiti", "cuerno wapiti.001"], "deer_mesh", "own", ["wapiti MACHO"]),
+	"wapiti_female": ("wapiti HEMBRA", [], "deer_mesh", "own", ["wapiti HEMBRA"]),
+	"bighorn": ("muflón.001", [], "goat", "own", ["muflón.001"]),
+	"bighorn_female": ("muflón.002", [], "goat", "own", ["muflón.002"]),
+	"pronghorn": ("berrendo macho", [], "deer_mesh", "own", ["berrendo macho"]),
+	"pronghorn_female": ("berrendo hembra", [], "deer_mesh", "own", ["berrendo hembra"]),
+	"auk_great": ("Alca Gigante", [], "chicken", "turkey_to_chicken", ["Alca Gigante"]),
+	"bobcat": ("lince rojo", [], "tiger", "own", ["lince rojo"]),
+	"badger_american": ("tejón americano", [], "bear", "own", ["tejón americano"]),
+	"wolverine": ("glotón", [], "bear", "own", ["glotón"]),
+	"prairie_dog": ("perrito de la pradera", [], "deer_mesh", "own", ["perrito de la pradera"]),
+	"quail_gambel": ("codorniz de Gambel", [], "chicken", "transfer", ["codorniz de Gambel"]),
+	"quail_gambel_female": ("codorniz de Gambel HEMBRA", [], "chicken", "transfer", ["codorniz de Gambel HEMBRA"]),
 }
+
+# Parts whose texture is not the body's (the ostrich plumes): the body texture and the part texture
+# are put side by side in one atlas (body on the left half, parts on the right), the UVs squeezed to
+# match, and each part quad gets a back face so that it shows from both sides.
+PART_ATLAS = {"ostrich", "ostrich_female", "ostrich_south", "ostrich_south_female"}
 
 
 # Bones of the base mesh left out of the weight transfer: the wolf's long tail would take the back of
 # the short-tailed saiga's legs.
 # The crocodile's hind legs would land in the middle of a seal's body, so pinnipeds leave them out.
-TRANSFER_IGNORE = {"saiga": r"^Tail[2-4]$", "seal_harbor": r"^Back[LR]", "walrus": r"^Back[LR]"}
+TRANSFER_IGNORE = {"saiga": r"^Tail[2-4]$", "seal_harbor": r"^Back[LR]", "walrus": r"^Back[LR]",
+	"elephant_seal": r"^Back[LR]", "elephant_seal_female": r"^Back[LR]", "sea_lion": r"^Back[LR]",
+	"sea_lion_female": r"^Back[LR]"}
+
+# Base animations left out, per actor (regex on the file name); none needed so far.
+ANIM_SKIP = {}
+
+# Triangles joining two body parts that move apart (regexes on the bone names of their corners) are
+# cut: the Hispaniolan monkey's hands are welded to its chin, and walking would drag the chin along.
+CUT_BRIDGES = {"monkey_antillothrix": (r"Head|Jaw", r"Paw|Claw")}
 
 # Bones of the base mesh moved along the body before the weight transfer: {bone: fraction of the
 # animal's length from the snout}. On a seal the crocodile's front legs are the fore flippers and its
@@ -139,6 +217,11 @@ TRANSFER_IGNORE = {"saiga": r"^Tail[2-4]$", "seal_harbor": r"^Back[LR]", "walrus
 TRANSFER_WARP = {
 	"seal_harbor": {"FrontLKnee": 0.26, "BackLKnee": 0.72},
 	"walrus": {"FrontLKnee": 0.30, "BackLKnee": 0.73},
+	# Sea lions stand on long fore flippers further forward; elephant seals are long and heavy.
+	"elephant_seal": {"FrontLKnee": 0.28, "BackLKnee": 0.74},
+	"elephant_seal_female": {"FrontLKnee": 0.28, "BackLKnee": 0.74},
+	"sea_lion": {"FrontLKnee": 0.30, "BackLKnee": 0.72},
+	"sea_lion_female": {"FrontLKnee": 0.30, "BackLKnee": 0.72},
 }
 
 
@@ -149,17 +232,27 @@ TRANSFER_WARP = {
 # animals whose back slopes (a gorilla stands high in front on its long arms).
 ANATOMY_WARP = {"cheetah": "belly", "leopard": "belly", "leopard_snow": "belly", "gorilla": "profile",
 	"baboon": "profile", "baboon_female": "profile", "mandrill": "profile", "mandrill_female": "profile",
-	"vervet": "profile", "bonobo": "profile", "gorilla_female": "profile"}
+	"vervet": "profile", "bonobo": "profile", "gorilla_female": "profile",
+	"monkey_antillothrix": "profile", "muriqui": "profile", "uakari_bald": "profile", "armadillo": "belly"}
 
 # Birds weighted on the turkey rig carry the whole visible leg on one bone; the leg is re-weighted by
 # height so that it bends at the ankle (the joint halfway down an ostrich's leg).
 BIRD_LEGS = {"ostrich", "ostrich_female", "rhea", "stork_white", "flamingo_greater", "egret_little", "heron_gray",
-	"goose_greylag", "mallard_02", "crane_crowned", "marabou", "hornbill_ground"}
+	"goose_greylag", "mallard_02", "crane_crowned", "marabou", "hornbill_ground",
+	"ostrich_south", "ostrich_south_female", "rhea_puna", "jabiru", "goose_andean", "goose_upland",
+	"penguin_magellanic", "auk_great"}
 
 # Animations kept on the ground frame by frame (actor: regex on the animation file name): the
 # crocodile's death rolls onto its side and jumps, which on the tall, heavy walrus would put half the
 # body underground and then throw it in the air.
-GROUNDED = {"seal_harbor": r"death", "walrus": r"death",
+GROUNDED = {"seal_harbor": r"death", "walrus": r"death", "elephant_seal": r"death",
+	# Short-legged animals on the bear and deer rigs: the bear sits back on its haunches and the deer
+	# lowers its body, which would put a badger or a guinea pig half underground.
+	"coendou": r"idle|walk|run|attack", "badger_american": r"idle|walk|run|attack", "wolverine": r"idle|walk|run|attack",
+	"monkey_antillothrix": r"idle|walk|run|attack", "guinea_pig": r"idle|walk|run|attack",
+	"viscacha": r"idle|walk|run|attack", "chinchilla": r"idle|walk|run|attack",
+	"solenodon": r"idle|walk|run|attack", "hutia": r"idle|walk|run|attack", "armadillo": r"walk|run|attack",
+	"elephant_seal_female": r"death", "sea_lion": r"death", "sea_lion_female": r"death",
 	"ostrich": r"idle_02", "ostrich_female": r"idle_02", "rhea": r"idle_02"}
 
 # Share of a bone's rotation (relative to its parent) kept from the base animation, per actor and
@@ -440,12 +533,30 @@ def yaw_matrix(quarter):
 	return np.array([[c, 0, s], [0, 1, 0], [-s, 0, c]])
 
 
-def transfer_fit(points, base):
+# Animals whose shape is too round for transfer_fit to tell head from flank: the quarter turn is given.
+# (The armadillo came out lying across the boar, its fore feet on the boar's jaw.)
+TRANSFER_YAW = {"armadillo": 0}
+
+# Vertex groups renamed before the weights are used, per actor (none needed so far).
+WEIGHT_RENAME = {}
+
+# Bones whose vertices are moved to another bone once the rest pose is fitted (the bones keep their
+# place): the pronghorn buck's rump, painted on the deer tail bones, swings a metre into the ground
+# when the deer runs, so it rides on the pelvis.
+RIGID_BONES = {"pronghorn": {"tail": "pelvis", "tail1": "pelvis"}}
+
+# Weight painting slips: vertices on a bone whose other vertices are at the far end of the body take the
+# weights of their neighbours (import_fauna_catalog.fix_far_weights). The pronghorn buck's horns are
+# painted on the tail and pelvis, which pulled those bones up to the head.
+FAR_WEIGHT_FIX = {"pronghorn"}
+
+
+def transfer_fit(points, base, quarters=range(4)):
 	"""Yaw and per-axis box mapping of the base mesh onto the animal, judged by how well the shapes overlap."""
 	base_points = base["positions"]
 	low_b, size_b = base_points.min(0), np.ptp(base_points, axis=0)
 	best = None
-	for quarter in range(4):
+	for quarter in quarters:
 		rotation = yaw_matrix(quarter)
 		rotated = points @ rotation
 		low, size = rotated.min(0), np.ptp(rotated, axis=0)
@@ -614,14 +725,25 @@ def main():
 		index = vanilla.bone_index[sid]
 		body = dict(objects[body_name])
 		parts = [dict(objects[n]) for n in part_names]
+		atlas_image = None
+		if actor in PART_ATLAS:
+			atlas_image = parts[0]["img"]
+			body["tris"] = [[(v, n, (0.5 * uv[0], uv[1])) for v, n, uv in tri] for tri in body["tris"]]
+			for part in parts:
+				tris = [[(v, n, (0.5 + 0.5 * uv[0], uv[1])) for v, n, uv in tri] for tri in part["tris"]]
+				back = [[(v, tuple(-c for c in n), uv) for v, n, uv in reversed(tri)] for tri in tris]
+				part["tris"] = tris + back
 		points = to_engine(body["verts"])
 
 		if weights == "transfer":
-			rotation, scale, shift = transfer_fit(points, base)
+			rotation, scale, shift = transfer_fit(points, base, [TRANSFER_YAW[actor]] if actor in TRANSFER_YAW else range(4))
 			offset = rotation @ shift
 			body["weights"] = transfer_weights(points @ rotation - shift, base, scale, std,
 				TRANSFER_IGNORE.get(actor), TRANSFER_WARP.get(actor), ANATOMY_WARP.get(actor))
 		else:
+			if actor in WEIGHT_RENAME:
+				for obj in [body] + parts:
+					obj["weights"] = [[(WEIGHT_RENAME[actor].get(n, n), w) for n, w in row] for row in obj["weights"]]
 			if weights in BONE_MAPS:
 				mapping = BONE_MAPS[weights]
 				for obj in [body] + parts:
@@ -639,6 +761,8 @@ def main():
 		fit = dict(rotation=rotation, offset=offset, scale=1.0)
 		positions, normals, uvs, indices, weight_values, faces = build_mesh(body, parts, fit, base, index, 1.0, parents)
 		fixed = fix_sides(positions, indices, weight_values, std)
+		if actor in FAR_WEIGHT_FIX:
+			print("  %s: %d vertices moved off far bones" % (actor, fix_far_weights(positions, indices, weight_values)))
 		positions, normals, uvs, indices, weight_values, faces = split_midline(
 			positions, normals, uvs, indices, weight_values, faces, std)
 		# Stand on the ground.
@@ -646,6 +770,19 @@ def main():
 		clean_weights(positions, indices, weight_values, faces, base, np.array([b[:3] for b in base["bones"]]) * scale)
 		rows = [[(int(b), float(w)) for b, w in zip(bi, bw) if b < num_bones and w > 0] for bi, bw in zip(indices, weight_values)]
 		new_rest = fit_rest_pose(base, rows_by_index(base), positions, rows, parents, scale)
+		for source, target_bone in RIGID_BONES.get(actor, {}).items():
+			moved = indices == std.index(source)
+			indices[moved] = std.index(target_bone)
+			# Two slots of one vertex now on the same bone: merge them.
+			for i in np.flatnonzero(moved.any(1)):
+				merged = {}
+				for b, w in zip(indices[i], weight_values[i]):
+					if b < num_bones and w > 0:
+						merged[int(b)] = merged.get(int(b), 0) + w
+				indices[i] = 255
+				weight_values[i] = 0
+				for k, (b, w) in enumerate(merged.items()):
+					indices[i, k], weight_values[i, k] = b, w
 		old_rest = np.array([b[:3] for b in base["bones"]])
 		rotations = np.array([b[3:] for b in base["bones"]])
 		bones = [tuple(t) + tuple(r) for t, r in zip(new_rest, rotations)]
@@ -654,6 +791,14 @@ def main():
 			moved = np.array(translation) * scale + (new_rest[bone] - old_rest[bone] * scale) if bone < num_bones else np.array(translation) * scale
 			props.append((name, tuple(moved), rot, bone))
 
+		if actor in CUT_BRIDGES:
+			first, second = CUT_BRIDGES[actor]
+			dominant = indices[np.arange(len(indices)), weight_values.argmax(1)]
+			names_of = lambda face: {std[dominant[v]] for v in face if dominant[v] < num_bones}
+			kept = [f for f in faces if not (any(re.search(first, n) for n in names_of(f)) and
+				any(re.search(second, n) for n in names_of(f)))]
+			print("  %s: %d bridging triangles cut" % (actor, len(faces) - len(kept)))
+			faces = kept
 		mesh_path = target("art", "meshes", "skeletal", "fauna", actor + ".pmd")
 		if args.force or not os.path.exists(mesh_path):
 			os.makedirs(os.path.dirname(mesh_path), exist_ok=True)
@@ -666,6 +811,8 @@ def main():
 		lines = []
 		for animation in ([] if actor in BIRD_LEGS else vanilla.actor_animations(BASE_ACTORS[base_name])):
 			path = os.path.splitext(animation["file"])[0]
+			if actor in ANIM_SKIP and re.search(ANIM_SKIP[actor], os.path.basename(path)):
+				continue
 			data = vanilla.animation(path)
 			if data is None:
 				continue
@@ -679,7 +826,7 @@ def main():
 					factors.update(scales)
 			if factors:
 				moved = scale_rotations(moved, new_pose, parents, std, factors)
-			if actor in GROUNDED and re.search(GROUNDED[actor], os.path.basename(path)):
+			if actor in GROUNDED and re.search(GROUNDED[actor], os.path.basename(path), re.I):
 				moved = lift_to_ground(moved, positions, indices, weight_values, new_pose)
 			attributes = dict(animation)
 			attributes["file"] = "fauna/%s/%s.psa" % (actor, os.path.basename(path))
@@ -698,6 +845,16 @@ def main():
 				continue
 			texture = "fauna/%s%s.png" % (actor, "_%d" % number if len(texture_objects) > 1 else "")
 			picture = Image.open(source).convert("RGBA")
+			if atlas_image:
+				side = min(512, power_of_two(max(picture.width, picture.height)))
+				plumes = textures.find(atlas_image)
+				atlas = Image.new("RGBA", (2 * side, side))
+				atlas.paste(picture.resize((side, side), Image.LANCZOS), (0, 0))
+				if plumes:
+					atlas.paste(Image.open(plumes).convert("RGBA").resize((side, side), Image.LANCZOS), (side, 0))
+				else:
+					print("  %s: plume texture %r not found" % (actor, atlas_image))
+				picture = atlas
 			buffer = io.BytesIO()
 			picture.resize((power_of_two(picture.width), power_of_two(picture.height)), Image.LANCZOS).save(buffer, "PNG")
 			save(target("art", "textures", "skins", "skeletal", texture), buffer.getvalue())

@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Java and the southern coast of Borneo, lands of volcanoes and rice terraces. Javan tigers, leopards and black panthers, banteng, deer and peafowl in the forests.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Java (4)",
   "PlayerData": [

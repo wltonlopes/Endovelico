@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="0.9" depth="1.4"/>
+    <Height>0.8</Height>
+  </Footprint>
+  <Health>
+    <Max>2</Max>
+  </Health>
+  <Identity>
+    <GenericName>Long-Tailed Chinchilla</GenericName>
+    <SpecificName>Chinchilla lanigera</SpecificName>
+    <Icon>gaia/fauna_chinchilla.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>15</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>1.8</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/chinchilla.xml</Actor>
+  </VisualActor>
+</Entity>

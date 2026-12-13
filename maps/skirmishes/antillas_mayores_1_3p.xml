@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Hispaniola, Puerto Rico and Jamaica, the islands of the Taíno caciques. Royal palms and rainforest, hutias, iguanas and crocodiles; the canoes of the Taíno and the Kalinago cross the straits.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Antilhas Maiores I (3)",
   "PlayerData": [
@@ -196,31 +198,31 @@
 			<Orientation y="3.3828"/>
 		</Entity>
 		<Entity uid="122">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="512.353" z="1094.943"/>
 			<Orientation y="3.6043"/>
 		</Entity>
 		<Entity uid="123">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="508.451" z="1101.536"/>
 			<Orientation y="0.6047"/>
 		</Entity>
 		<Entity uid="124">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="508.810" z="1101.898"/>
 			<Orientation y="5.1766"/>
 		</Entity>
 		<Entity uid="125">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="511.087" z="1097.021"/>
 			<Orientation y="4.5368"/>
 		</Entity>
 		<Entity uid="126">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="512.108" z="1106.073"/>
 			<Orientation y="1.0148"/>
@@ -682,31 +684,31 @@
 			<Orientation y="2.2313"/>
 		</Entity>
 		<Entity uid="203">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1043.951" z="874.866"/>
 			<Orientation y="0.0175"/>
 		</Entity>
 		<Entity uid="204">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1040.697" z="885.434"/>
 			<Orientation y="3.9244"/>
 		</Entity>
 		<Entity uid="205">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1054.348" z="872.926"/>
 			<Orientation y="2.2997"/>
 		</Entity>
 		<Entity uid="206">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1051.229" z="882.394"/>
 			<Orientation y="0.4189"/>
 		</Entity>
 		<Entity uid="207">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1044.921" z="882.017"/>
 			<Orientation y="4.3213"/>
@@ -1084,31 +1086,31 @@
 			<Orientation y="5.7783"/>
 		</Entity>
 		<Entity uid="270">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1711.654" z="828.567"/>
 			<Orientation y="4.6794"/>
 		</Entity>
 		<Entity uid="271">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1708.506" z="826.578"/>
 			<Orientation y="5.7612"/>
 		</Entity>
 		<Entity uid="272">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1705.066" z="830.301"/>
 			<Orientation y="0.1897"/>
 		</Entity>
 		<Entity uid="273">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1709.909" z="831.399"/>
 			<Orientation y="3.2264"/>
 		</Entity>
 		<Entity uid="274">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1700.515" z="835.706"/>
 			<Orientation y="2.4959"/>
@@ -12616,7 +12618,7 @@
 			<Orientation y="1.3274"/>
 		</Entity>
 		<Entity uid="2192">
-			<Template>actor|props/flora/reeds_beach_2.xml</Template>
+			<Template>actor|props/flora/grass_tropic_field_tall.xml</Template>
 			<Player>0</Player>
 			<Position x="23.615" z="873.242"/>
 			<Orientation y="6.1768"/>
@@ -18226,3298 +18228,3286 @@
 			<Orientation y="5.3533"/>
 		</Entity>
 		<Entity uid="3127">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="762.599" z="967.582"/>
 			<Orientation y="0.0817"/>
 		</Entity>
 		<Entity uid="3128">
-			<Template>gaia/fauna_paca</Template>
-			<Player>0</Player>
-			<Position x="449.006" z="1129.915"/>
-			<Orientation y="0.0650"/>
-		</Entity>
-		<Entity uid="3129">
-			<Template>gaia/fauna_paca</Template>
-			<Player>0</Player>
-			<Position x="450.375" z="1124.063"/>
-			<Orientation y="3.1693"/>
-		</Entity>
-		<Entity uid="3130">
-			<Template>gaia/fauna_paca</Template>
-			<Player>0</Player>
-			<Position x="1229.622" z="953.445"/>
-			<Orientation y="1.1207"/>
-		</Entity>
-		<Entity uid="3131">
-			<Template>gaia/fauna_dog_native_american_02</Template>
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
 			<Position x="1690.936" z="727.848"/>
 			<Orientation y="1.5200"/>
 		</Entity>
-		<Entity uid="3132">
-			<Template>gaia/fauna_dog_native_american_02</Template>
+		<Entity uid="3129">
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
 			<Position x="1674.090" z="719.205"/>
 			<Orientation y="2.5097"/>
 		</Entity>
-		<Entity uid="3133">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3130">
+			<Template>gaia/fauna_agouti</Template>
 			<Player>0</Player>
 			<Position x="1921.272" z="832.504"/>
 			<Orientation y="3.3775"/>
 		</Entity>
-		<Entity uid="3134">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3131">
+			<Template>gaia/fauna_agouti</Template>
 			<Player>0</Player>
 			<Position x="1918.580" z="828.285"/>
 			<Orientation y="0.4012"/>
 		</Entity>
-		<Entity uid="3135">
+		<Entity uid="3132">
 			<Template>gaia/fauna_iguana_green</Template>
 			<Player>0</Player>
 			<Position x="353.612" z="1181.262"/>
 			<Orientation y="3.8427"/>
 		</Entity>
-		<Entity uid="3136">
+		<Entity uid="3133">
 			<Template>gaia/fauna_crocodile_american</Template>
 			<Player>0</Player>
 			<Position x="1170.268" z="841.526"/>
 			<Orientation y="4.5281"/>
 		</Entity>
-		<Entity uid="3137">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3134">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="998.773" z="1113.780"/>
 			<Orientation y="2.9043"/>
 		</Entity>
-		<Entity uid="3138">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3135">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="995.199" z="1120.514"/>
 			<Orientation y="3.9559"/>
 		</Entity>
-		<Entity uid="3139">
+		<Entity uid="3136">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="995.779" z="1119.805"/>
+			<Orientation y="5.6062"/>
+		</Entity>
+		<Entity uid="3137">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="996.291" z="1125.904"/>
+			<Orientation y="4.8770"/>
+		</Entity>
+		<Entity uid="3138">
 			<Template>gaia/fauna_heron_gray</Template>
 			<Player>0</Player>
 			<Position x="362.781" z="969.760"/>
 			<Orientation y="2.9632"/>
 		</Entity>
-		<Entity uid="3140">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3139">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="967.858" z="791.076"/>
 			<Orientation y="2.0591"/>
 		</Entity>
+		<Entity uid="3140">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="960.498" z="794.791"/>
+			<Orientation y="0.2586"/>
+		</Entity>
 		<Entity uid="3141">
-			<Template>gaia/fauna_dog_native_american_02</Template>
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="966.726" z="787.046"/>
+			<Orientation y="5.2742"/>
+		</Entity>
+		<Entity uid="3142">
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
 			<Position x="1317.226" z="999.148"/>
 			<Orientation y="5.2996"/>
 		</Entity>
-		<Entity uid="3142">
-			<Template>gaia/fauna_dog_native_american_02</Template>
+		<Entity uid="3143">
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
 			<Position x="1309.331" z="993.401"/>
 			<Orientation y="2.3582"/>
 		</Entity>
-		<Entity uid="3143">
-			<Template>gaia/fauna_dog_native_american_02</Template>
+		<Entity uid="3144">
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
 			<Position x="1310.380" z="995.086"/>
 			<Orientation y="5.6161"/>
 		</Entity>
-		<Entity uid="3144">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3145">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="683.551" z="1789.426"/>
 			<Orientation y="2.1766"/>
 		</Entity>
-		<Entity uid="3145">
-			<Template>gaia/fauna_paca</Template>
-			<Player>0</Player>
-			<Position x="1358.236" z="878.206"/>
-			<Orientation y="2.5287"/>
-		</Entity>
 		<Entity uid="3146">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="1355.216" z="888.760"/>
-			<Orientation y="1.3171"/>
+			<Position x="678.345" z="1780.550"/>
+			<Orientation y="3.5499"/>
 		</Entity>
 		<Entity uid="3147">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1230.931" z="963.479"/>
 			<Orientation y="0.5943"/>
 		</Entity>
 		<Entity uid="3148">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1217.144" z="964.274"/>
 			<Orientation y="0.1893"/>
 		</Entity>
 		<Entity uid="3149">
-			<Template>gaia/fauna_paca</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1213.429" z="958.710"/>
 			<Orientation y="5.6116"/>
 		</Entity>
 		<Entity uid="3150">
-			<Template>gaia/fauna_iguana_green</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="839.292" z="904.675"/>
-			<Orientation y="4.9603"/>
+			<Position x="1215.612" z="956.331"/>
+			<Orientation y="3.0480"/>
 		</Entity>
 		<Entity uid="3151">
-			<Template>gaia/fauna_iguana_green</Template>
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="837.123" z="915.420"/>
-			<Orientation y="5.0373"/>
+			<Position x="1226.035" z="958.404"/>
+			<Orientation y="4.9890"/>
 		</Entity>
 		<Entity uid="3152">
-			<Template>gaia/fauna_crocodile_american</Template>
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="1216.675" z="963.210"/>
+			<Orientation y="4.2317"/>
+		</Entity>
+		<Entity uid="3153">
+			<Template>gaia/fauna_galliwasp_giant</Template>
 			<Player>0</Player>
 			<Position x="1867.378" z="779.864"/>
 			<Orientation y="0.5973"/>
 		</Entity>
-		<Entity uid="3153">
-			<Template>gaia/fauna_crocodile_american</Template>
+		<Entity uid="3154">
+			<Template>gaia/fauna_galliwasp_giant</Template>
 			<Player>0</Player>
 			<Position x="1868.696" z="786.718"/>
 			<Orientation y="3.0435"/>
 		</Entity>
-		<Entity uid="3154">
+		<Entity uid="3155">
 			<Template>gaia/fauna_iguana_green</Template>
 			<Player>0</Player>
 			<Position x="1004.821" z="963.560"/>
 			<Orientation y="0.4573"/>
 		</Entity>
-		<Entity uid="3155">
+		<Entity uid="3156">
 			<Template>gaia/fauna_boa_constrictor</Template>
 			<Player>0</Player>
 			<Position x="315.320" z="830.694"/>
 			<Orientation y="2.8115"/>
 		</Entity>
-		<Entity uid="3156">
+		<Entity uid="3157">
 			<Template>gaia/fauna_crocodile_morelet</Template>
 			<Player>0</Player>
 			<Position x="1223.968" z="1011.216"/>
 			<Orientation y="1.1915"/>
 		</Entity>
-		<Entity uid="3157">
+		<Entity uid="3158">
 			<Template>gaia/fauna_crocodile_morelet</Template>
 			<Player>0</Player>
 			<Position x="1223.754" z="1011.978"/>
 			<Orientation y="0.0677"/>
 		</Entity>
-		<Entity uid="3158">
+		<Entity uid="3159">
 			<Template>gaia/fauna_crocodile_morelet</Template>
 			<Player>0</Player>
 			<Position x="1222.543" z="1005.763"/>
 			<Orientation y="4.4076"/>
 		</Entity>
-		<Entity uid="3159">
-			<Template>gaia/fauna_iguana_green</Template>
+		<Entity uid="3160">
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
 			<Position x="869.063" z="894.383"/>
 			<Orientation y="0.8774"/>
 		</Entity>
-		<Entity uid="3160">
+		<Entity uid="3161">
+			<Template>gaia/fauna_dog_aon</Template>
+			<Player>0</Player>
+			<Position x="875.474" z="891.349"/>
+			<Orientation y="2.3288"/>
+		</Entity>
+		<Entity uid="3162">
 			<Template>gaia/fauna_iguana_green</Template>
 			<Player>0</Player>
 			<Position x="858.258" z="1040.793"/>
 			<Orientation y="4.7476"/>
 		</Entity>
-		<Entity uid="3161">
+		<Entity uid="3163">
 			<Template>gaia/fauna_iguana_green</Template>
 			<Player>0</Player>
 			<Position x="859.079" z="1038.954"/>
 			<Orientation y="5.0255"/>
 		</Entity>
-		<Entity uid="3162">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3164">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="481.177" z="1227.905"/>
 			<Orientation y="4.5230"/>
 		</Entity>
-		<Entity uid="3163">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3165">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="493.427" z="1232.410"/>
+			<Orientation y="5.8605"/>
+		</Entity>
+		<Entity uid="3166">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="490.498" z="1235.127"/>
+			<Orientation y="4.8715"/>
+		</Entity>
+		<Entity uid="3167">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="482.621" z="1235.578"/>
+			<Orientation y="2.3079"/>
+		</Entity>
+		<Entity uid="3168">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1893.128" z="834.630"/>
 			<Orientation y="4.4556"/>
 		</Entity>
-		<Entity uid="3164">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3169">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1893.952" z="823.091"/>
 			<Orientation y="2.7861"/>
 		</Entity>
-		<Entity uid="3165">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3170">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
 			<Position x="1905.497" z="828.673"/>
 			<Orientation y="4.0297"/>
 		</Entity>
-		<Entity uid="3166">
-			<Template>gaia/fauna_iguana_green</Template>
+		<Entity uid="3171">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="749.363" z="852.891"/>
-			<Orientation y="1.3555"/>
+			<Position x="1902.719" z="823.539"/>
+			<Orientation y="2.4510"/>
 		</Entity>
-		<Entity uid="3167">
+		<Entity uid="3172">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="1904.951" z="829.826"/>
+			<Orientation y="5.7117"/>
+		</Entity>
+		<Entity uid="3173">
+			<Template>gaia/fauna_hutia</Template>
+			<Player>0</Player>
+			<Position x="1896.891" z="820.883"/>
+			<Orientation y="5.3735"/>
+		</Entity>
+		<Entity uid="3174">
 			<Template>gaia/fauna_egret_little</Template>
 			<Player>0</Player>
 			<Position x="803.270" z="788.558"/>
 			<Orientation y="3.8587"/>
 		</Entity>
-		<Entity uid="3168">
-			<Template>gaia/fauna_iguana_green</Template>
+		<Entity uid="3175">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="839.117" z="1007.243"/>
-			<Orientation y="3.8366"/>
+			<Position x="647.160" z="1693.081"/>
+			<Orientation y="5.7449"/>
 		</Entity>
-		<Entity uid="3169">
-			<Template>gaia/fauna_iguana_green</Template>
+		<Entity uid="3176">
+			<Template>gaia/fauna_agouti</Template>
 			<Player>0</Player>
-			<Position x="850.836" z="1009.563"/>
-			<Orientation y="5.6684"/>
+			<Position x="819.852" z="951.526"/>
+			<Orientation y="2.7572"/>
 		</Entity>
-		<Entity uid="3170">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3177">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="988.949" z="1008.238"/>
-			<Orientation y="5.6881"/>
+			<Position x="615.998" z="1748.619"/>
+			<Orientation y="5.3105"/>
 		</Entity>
-		<Entity uid="3171">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3178">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="976.859" z="1019.549"/>
-			<Orientation y="5.3951"/>
+			<Position x="605.638" z="1741.854"/>
+			<Orientation y="5.5329"/>
 		</Entity>
-		<Entity uid="3172">
-			<Template>gaia/fauna_paca</Template>
+		<Entity uid="3179">
+			<Template>gaia/fauna_hutia</Template>
 			<Player>0</Player>
-			<Position x="977.164" z="1014.755"/>
-			<Orientation y="4.6359"/>
-		</Entity>
-		<Entity uid="3173">
-			<Template>gaia/fauna_paca</Template>
-			<Player>0</Player>
-			<Position x="712.380" z="945.637"/>
+			<Position x="608.380" z="1749.637"/>
 			<Orientation y="5.3347"/>
 		</Entity>
-		<Entity uid="3174">
-			<Template>gaia/fauna_crocodile_american</Template>
+		<Entity uid="3180">
+			<Template>gaia/fauna_galliwasp_giant</Template>
 			<Player>0</Player>
 			<Position x="1784.948" z="732.825"/>
 			<Orientation y="3.1076"/>
 		</Entity>
-		<Entity uid="3175">
-			<Template>gaia/fish/tuna</Template>
+		<Entity uid="3181">
+			<Template>gaia/fauna_crocodile_american</Template>
 			<Player>0</Player>
-			<Position x="402.000" z="1702.000"/>
-			<Orientation y="5.8528"/>
+			<Position x="876.121" z="1214.928"/>
+			<Orientation y="4.6508"/>
 		</Entity>
-		<Entity uid="3176">
-			<Template>gaia/fish/tuna</Template>
+		<Entity uid="3182">
+			<Template>gaia/fauna_crocodile_american</Template>
 			<Player>0</Player>
-			<Position x="458.000" z="1842.000"/>
-			<Orientation y="0.2313"/>
+			<Position x="876.057" z="1211.710"/>
+			<Orientation y="0.6884"/>
 		</Entity>
-		<Entity uid="3177">
-			<Template>gaia/fish/generic</Template>
+		<Entity uid="3183">
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
-			<Position x="294.000" z="758.000"/>
-			<Orientation y="4.9399"/>
+			<Position x="396.824" z="801.977"/>
+			<Orientation y="2.6895"/>
 		</Entity>
-		<Entity uid="3178">
-			<Template>gaia/fish/generic</Template>
+		<Entity uid="3184">
+			<Template>gaia/fauna_dog_aon</Template>
 			<Player>0</Player>
-			<Position x="186.000" z="1586.000"/>
-			<Orientation y="4.2105"/>
+			<Position x="406.568" z="803.474"/>
+			<Orientation y="5.6973"/>
 		</Entity>
-		<Entity uid="3179">
+		<Entity uid="3185">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1582.000" z="738.000"/>
 			<Orientation y="4.9957"/>
 		</Entity>
-		<Entity uid="3180">
+		<Entity uid="3186">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="166.000" z="1546.000"/>
 			<Orientation y="1.2708"/>
 		</Entity>
-		<Entity uid="3181">
+		<Entity uid="3187">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="262.000" z="978.000"/>
 			<Orientation y="0.9728"/>
 		</Entity>
-		<Entity uid="3182">
+		<Entity uid="3188">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="734.000" z="1614.000"/>
 			<Orientation y="4.4539"/>
 		</Entity>
-		<Entity uid="3183">
+		<Entity uid="3189">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="246.000" z="674.000"/>
 			<Orientation y="2.4858"/>
 		</Entity>
-		<Entity uid="3184">
+		<Entity uid="3190">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="138.000" z="1346.000"/>
 			<Orientation y="4.4439"/>
 		</Entity>
-		<Entity uid="3185">
+		<Entity uid="3191">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="886.000" z="750.000"/>
 			<Orientation y="5.3459"/>
 		</Entity>
-		<Entity uid="3186">
+		<Entity uid="3192">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="862.000" z="1726.000"/>
 			<Orientation y="1.2583"/>
 		</Entity>
-		<Entity uid="3187">
+		<Entity uid="3193">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1074.000" z="1218.000"/>
 			<Orientation y="4.3365"/>
 		</Entity>
-		<Entity uid="3188">
+		<Entity uid="3194">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="386.000" z="1330.000"/>
 			<Orientation y="6.2666"/>
 		</Entity>
-		<Entity uid="3189">
+		<Entity uid="3195">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1974.000" z="746.000"/>
 			<Orientation y="1.1835"/>
 		</Entity>
-		<Entity uid="3190">
+		<Entity uid="3196">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="366.000" z="1094.000"/>
 			<Orientation y="1.2112"/>
 		</Entity>
-		<Entity uid="3191">
+		<Entity uid="3197">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="578.000" z="1618.000"/>
 			<Orientation y="2.7532"/>
 		</Entity>
-		<Entity uid="3192">
+		<Entity uid="3198">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1962.000" z="858.000"/>
 			<Orientation y="6.2826"/>
 		</Entity>
-		<Entity uid="3193">
+		<Entity uid="3199">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1622.000" z="898.000"/>
 			<Orientation y="5.5082"/>
 		</Entity>
-		<Entity uid="3194">
+		<Entity uid="3200">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="470.000" z="1702.000"/>
 			<Orientation y="3.0417"/>
 		</Entity>
-		<Entity uid="3195">
+		<Entity uid="3201">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="50.000" z="1294.000"/>
 			<Orientation y="4.8996"/>
 		</Entity>
-		<Entity uid="3196">
+		<Entity uid="3202">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="662.000" z="1626.000"/>
 			<Orientation y="1.4586"/>
 		</Entity>
-		<Entity uid="3197">
+		<Entity uid="3203">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="386.000" z="1090.000"/>
 			<Orientation y="5.6247"/>
 		</Entity>
-		<Entity uid="3198">
+		<Entity uid="3204">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="990.000" z="1222.000"/>
 			<Orientation y="2.9203"/>
 		</Entity>
-		<Entity uid="3199">
+		<Entity uid="3205">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="210.000" z="1162.000"/>
 			<Orientation y="5.0384"/>
 		</Entity>
-		<Entity uid="3200">
+		<Entity uid="3206">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="822.000" z="1278.000"/>
 			<Orientation y="4.6080"/>
 		</Entity>
-		<Entity uid="3201">
+		<Entity uid="3207">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1926.000" z="666.000"/>
 			<Orientation y="5.8362"/>
 		</Entity>
-		<Entity uid="3202">
+		<Entity uid="3208">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1150.000" z="1186.000"/>
 			<Orientation y="5.7892"/>
 		</Entity>
-		<Entity uid="3203">
+		<Entity uid="3209">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="842.000" z="1678.000"/>
 			<Orientation y="3.2234"/>
 		</Entity>
-		<Entity uid="3204">
+		<Entity uid="3210">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="494.000" z="706.000"/>
 			<Orientation y="1.5170"/>
 		</Entity>
-		<Entity uid="3205">
+		<Entity uid="3211">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1286.000" z="1086.000"/>
 			<Orientation y="1.2746"/>
 		</Entity>
-		<Entity uid="3206">
+		<Entity uid="3212">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="406.000" z="1682.000"/>
 			<Orientation y="0.7435"/>
 		</Entity>
-		<Entity uid="3207">
+		<Entity uid="3213">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="762.000" z="1306.000"/>
 			<Orientation y="1.2706"/>
 		</Entity>
-		<Entity uid="3208">
+		<Entity uid="3214">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1986.000" z="718.000"/>
 			<Orientation y="5.0502"/>
 		</Entity>
-		<Entity uid="3209">
+		<Entity uid="3215">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="862.000" z="1798.000"/>
 			<Orientation y="5.3823"/>
 		</Entity>
-		<Entity uid="3210">
+		<Entity uid="3216">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="694.000" z="566.000"/>
 			<Orientation y="4.7990"/>
 		</Entity>
-		<Entity uid="3211">
+		<Entity uid="3217">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1306.000" z="1066.000"/>
 			<Orientation y="4.5891"/>
 		</Entity>
-		<Entity uid="3212">
+		<Entity uid="3218">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1262.000" z="1146.000"/>
 			<Orientation y="2.9715"/>
 		</Entity>
-		<Entity uid="3213">
+		<Entity uid="3219">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="694.000" z="542.000"/>
 			<Orientation y="6.2777"/>
 		</Entity>
-		<Entity uid="3214">
+		<Entity uid="3220">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1226.000" z="798.000"/>
 			<Orientation y="3.5990"/>
 		</Entity>
-		<Entity uid="3215">
+		<Entity uid="3221">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="330.000" z="1562.000"/>
 			<Orientation y="1.3837"/>
 		</Entity>
-		<Entity uid="3216">
+		<Entity uid="3222">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1306.000" z="1034.000"/>
 			<Orientation y="2.3879"/>
 		</Entity>
-		<Entity uid="3217">
+		<Entity uid="3223">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="394.000" z="1646.000"/>
 			<Orientation y="2.5886"/>
 		</Entity>
-		<Entity uid="3218">
+		<Entity uid="3224">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="282.000" z="1014.000"/>
 			<Orientation y="0.2512"/>
 		</Entity>
-		<Entity uid="3219">
+		<Entity uid="3225">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1478.000" z="710.000"/>
 			<Orientation y="5.4402"/>
 		</Entity>
-		<Entity uid="3220">
+		<Entity uid="3226">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="478.000" z="1754.000"/>
 			<Orientation y="0.0035"/>
 		</Entity>
-		<Entity uid="3221">
+		<Entity uid="3227">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="426.000" z="886.000"/>
 			<Orientation y="0.8267"/>
 		</Entity>
-		<Entity uid="3222">
+		<Entity uid="3228">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="50.000" z="774.000"/>
 			<Orientation y="3.0331"/>
 		</Entity>
-		<Entity uid="3223">
+		<Entity uid="3229">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="162.000" z="934.000"/>
 			<Orientation y="4.4855"/>
 		</Entity>
-		<Entity uid="3224">
+		<Entity uid="3230">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1562.000" z="666.000"/>
 			<Orientation y="0.5681"/>
 		</Entity>
-		<Entity uid="3225">
+		<Entity uid="3231">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="362.000" z="710.000"/>
 			<Orientation y="4.7029"/>
 		</Entity>
-		<Entity uid="3226">
+		<Entity uid="3232">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="66.000" z="922.000"/>
 			<Orientation y="1.2663"/>
 		</Entity>
-		<Entity uid="3227">
+		<Entity uid="3233">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="790.000" z="1574.000"/>
 			<Orientation y="3.1482"/>
 		</Entity>
-		<Entity uid="3228">
+		<Entity uid="3234">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="690.000" z="1294.000"/>
 			<Orientation y="2.1832"/>
 		</Entity>
-		<Entity uid="3229">
+		<Entity uid="3235">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="334.000" z="1278.000"/>
 			<Orientation y="0.7671"/>
 		</Entity>
-		<Entity uid="3230">
+		<Entity uid="3236">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1170.000" z="1042.000"/>
 			<Orientation y="0.3348"/>
 		</Entity>
-		<Entity uid="3231">
+		<Entity uid="3237">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="742.000" z="1666.000"/>
 			<Orientation y="3.5663"/>
 		</Entity>
-		<Entity uid="3232">
+		<Entity uid="3238">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1214.000" z="1150.000"/>
 			<Orientation y="2.9809"/>
 		</Entity>
-		<Entity uid="3233">
+		<Entity uid="3239">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1602.000" z="878.000"/>
 			<Orientation y="0.8295"/>
 		</Entity>
-		<Entity uid="3234">
+		<Entity uid="3240">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="826.000" z="1638.000"/>
 			<Orientation y="0.1689"/>
 		</Entity>
-		<Entity uid="3235">
+		<Entity uid="3241">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="882.000" z="770.000"/>
 			<Orientation y="2.9948"/>
 		</Entity>
-		<Entity uid="3236">
+		<Entity uid="3242">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="998.000" z="758.000"/>
 			<Orientation y="4.9034"/>
 		</Entity>
-		<Entity uid="3237">
+		<Entity uid="3243">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="738.000" z="1838.000"/>
 			<Orientation y="5.3958"/>
 		</Entity>
-		<Entity uid="3238">
+		<Entity uid="3244">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1830.000" z="862.000"/>
 			<Orientation y="0.9689"/>
 		</Entity>
-		<Entity uid="3239">
+		<Entity uid="3245">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="710.000" z="834.000"/>
 			<Orientation y="5.3113"/>
 		</Entity>
-		<Entity uid="3240">
+		<Entity uid="3246">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="718.000" z="1682.000"/>
 			<Orientation y="4.3442"/>
 		</Entity>
-		<Entity uid="3241">
+		<Entity uid="3247">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="318.000" z="1330.000"/>
 			<Orientation y="1.5991"/>
 		</Entity>
-		<Entity uid="3242">
+		<Entity uid="3248">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="150.000" z="678.000"/>
 			<Orientation y="0.2467"/>
 		</Entity>
-		<Entity uid="3243">
+		<Entity uid="3249">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="286.000" z="1162.000"/>
 			<Orientation y="3.3754"/>
 		</Entity>
-		<Entity uid="3244">
+		<Entity uid="3250">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1454.000" z="938.000"/>
 			<Orientation y="4.6826"/>
 		</Entity>
-		<Entity uid="3245">
+		<Entity uid="3251">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1038.000" z="750.000"/>
 			<Orientation y="4.9219"/>
 		</Entity>
-		<Entity uid="3246">
+		<Entity uid="3252">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="258.000" z="1258.000"/>
 			<Orientation y="3.2230"/>
 		</Entity>
-		<Entity uid="3247">
+		<Entity uid="3253">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="850.000" z="1310.000"/>
 			<Orientation y="3.3731"/>
 		</Entity>
-		<Entity uid="3248">
+		<Entity uid="3254">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="362.000" z="1018.000"/>
 			<Orientation y="4.6408"/>
 		</Entity>
-		<Entity uid="3249">
+		<Entity uid="3255">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1654.000" z="874.000"/>
 			<Orientation y="3.2624"/>
 		</Entity>
-		<Entity uid="3250">
+		<Entity uid="3256">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1242.000" z="1034.000"/>
 			<Orientation y="4.6084"/>
 		</Entity>
-		<Entity uid="3251">
+		<Entity uid="3257">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="362.000" z="1618.000"/>
 			<Orientation y="6.2474"/>
 		</Entity>
-		<Entity uid="3252">
+		<Entity uid="3258">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1518.000" z="722.000"/>
 			<Orientation y="1.7177"/>
 		</Entity>
-		<Entity uid="3253">
+		<Entity uid="3259">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1270.000" z="1054.000"/>
 			<Orientation y="4.7461"/>
 		</Entity>
-		<Entity uid="3254">
+		<Entity uid="3260">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="94.000" z="930.000"/>
 			<Orientation y="4.3093"/>
 		</Entity>
-		<Entity uid="3255">
+		<Entity uid="3261">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1050.000" z="786.000"/>
 			<Orientation y="5.0297"/>
 		</Entity>
-		<Entity uid="3256">
+		<Entity uid="3262">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="558.000" z="1246.000"/>
 			<Orientation y="1.3007"/>
 		</Entity>
-		<Entity uid="3257">
+		<Entity uid="3263">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="786.000" z="598.000"/>
 			<Orientation y="0.7435"/>
 		</Entity>
-		<Entity uid="3258">
+		<Entity uid="3264">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="842.000" z="1718.000"/>
 			<Orientation y="5.5482"/>
 		</Entity>
-		<Entity uid="3259">
+		<Entity uid="3265">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="618.000" z="1630.000"/>
 			<Orientation y="6.2274"/>
 		</Entity>
-		<Entity uid="3260">
+		<Entity uid="3266">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="290.000" z="714.000"/>
 			<Orientation y="6.0940"/>
 		</Entity>
-		<Entity uid="3261">
+		<Entity uid="3267">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="842.000" z="1782.000"/>
 			<Orientation y="4.5133"/>
 		</Entity>
-		<Entity uid="3262">
+		<Entity uid="3268">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1890.000" z="882.000"/>
 			<Orientation y="1.4168"/>
 		</Entity>
-		<Entity uid="3263">
+		<Entity uid="3269">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="198.000" z="1542.000"/>
 			<Orientation y="2.8550"/>
 		</Entity>
-		<Entity uid="3264">
+		<Entity uid="3270">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="538.000" z="1238.000"/>
 			<Orientation y="4.9007"/>
 		</Entity>
-		<Entity uid="3265">
+		<Entity uid="3271">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="298.000" z="1302.000"/>
 			<Orientation y="5.3031"/>
 		</Entity>
-		<Entity uid="3266">
+		<Entity uid="3272">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1742.000" z="878.000"/>
 			<Orientation y="1.4003"/>
 		</Entity>
-		<Entity uid="3267">
+		<Entity uid="3273">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="230.000" z="1262.000"/>
 			<Orientation y="0.4327"/>
 		</Entity>
-		<Entity uid="3268">
+		<Entity uid="3274">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="534.000" z="1618.000"/>
 			<Orientation y="5.0845"/>
 		</Entity>
-		<Entity uid="3269">
+		<Entity uid="3275">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="382.000" z="1026.000"/>
 			<Orientation y="6.0764"/>
 		</Entity>
-		<Entity uid="3270">
+		<Entity uid="3276">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="910.000" z="762.000"/>
 			<Orientation y="2.8240"/>
 		</Entity>
-		<Entity uid="3271">
+		<Entity uid="3277">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="434.000" z="1726.000"/>
 			<Orientation y="3.2903"/>
 		</Entity>
-		<Entity uid="3272">
+		<Entity uid="3278">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="342.000" z="1158.000"/>
 			<Orientation y="5.6045"/>
 		</Entity>
-		<Entity uid="3273">
+		<Entity uid="3279">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="502.000" z="1650.000"/>
 			<Orientation y="1.5709"/>
 		</Entity>
-		<Entity uid="3274">
+		<Entity uid="3280">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="754.000" z="1578.000"/>
 			<Orientation y="1.3363"/>
 		</Entity>
-		<Entity uid="3275">
+		<Entity uid="3281">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="2018.000" z="842.000"/>
 			<Orientation y="0.6535"/>
 		</Entity>
-		<Entity uid="3276">
+		<Entity uid="3282">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1658.000" z="894.000"/>
 			<Orientation y="2.1601"/>
 		</Entity>
-		<Entity uid="3277">
+		<Entity uid="3283">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="858.000" z="1286.000"/>
 			<Orientation y="5.3654"/>
 		</Entity>
-		<Entity uid="3278">
+		<Entity uid="3284">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1562.000" z="690.000"/>
 			<Orientation y="4.5245"/>
 		</Entity>
-		<Entity uid="3279">
+		<Entity uid="3285">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1478.000" z="862.000"/>
 			<Orientation y="0.2119"/>
 		</Entity>
-		<Entity uid="3280">
+		<Entity uid="3286">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="706.000" z="1846.000"/>
 			<Orientation y="1.1601"/>
 		</Entity>
-		<Entity uid="3281">
+		<Entity uid="3287">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="350.000" z="1554.000"/>
 			<Orientation y="3.5638"/>
 		</Entity>
-		<Entity uid="3282">
+		<Entity uid="3288">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="390.000" z="1746.000"/>
 			<Orientation y="0.8191"/>
 		</Entity>
-		<Entity uid="3283">
+		<Entity uid="3289">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="362.000" z="1130.000"/>
 			<Orientation y="0.4910"/>
 		</Entity>
-		<Entity uid="3284">
+		<Entity uid="3290">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="406.000" z="894.000"/>
 			<Orientation y="5.3905"/>
 		</Entity>
-		<Entity uid="3285">
+		<Entity uid="3291">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="766.000" z="1274.000"/>
 			<Orientation y="3.9786"/>
 		</Entity>
-		<Entity uid="3286">
+		<Entity uid="3292">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="462.000" z="742.000"/>
 			<Orientation y="3.6552"/>
 		</Entity>
-		<Entity uid="3287">
+		<Entity uid="3293">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1762.000" z="886.000"/>
 			<Orientation y="5.2755"/>
 		</Entity>
-		<Entity uid="3288">
+		<Entity uid="3294">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="370.000" z="1282.000"/>
 			<Orientation y="3.7018"/>
 		</Entity>
-		<Entity uid="3289">
+		<Entity uid="3295">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="510.000" z="1698.000"/>
 			<Orientation y="5.6440"/>
 		</Entity>
-		<Entity uid="3290">
+		<Entity uid="3296">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1026.000" z="766.000"/>
 			<Orientation y="5.5014"/>
 		</Entity>
-		<Entity uid="3291">
+		<Entity uid="3297">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="882.000" z="794.000"/>
 			<Orientation y="0.2433"/>
 		</Entity>
-		<Entity uid="3292">
+		<Entity uid="3298">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="286.000" z="1034.000"/>
 			<Orientation y="3.7332"/>
 		</Entity>
-		<Entity uid="3293">
+		<Entity uid="3299">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="722.000" z="1634.000"/>
 			<Orientation y="5.9147"/>
 		</Entity>
-		<Entity uid="3294">
+		<Entity uid="3300">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="578.000" z="1222.000"/>
 			<Orientation y="0.3814"/>
 		</Entity>
-		<Entity uid="3295">
+		<Entity uid="3301">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1090.000" z="830.000"/>
 			<Orientation y="2.0339"/>
 		</Entity>
-		<Entity uid="3296">
+		<Entity uid="3302">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="614.000" z="674.000"/>
 			<Orientation y="0.2165"/>
 		</Entity>
-		<Entity uid="3297">
+		<Entity uid="3303">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="2006.000" z="874.000"/>
 			<Orientation y="3.2426"/>
 		</Entity>
-		<Entity uid="3298">
+		<Entity uid="3304">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="94.000" z="1418.000"/>
 			<Orientation y="0.2197"/>
 		</Entity>
-		<Entity uid="3299">
+		<Entity uid="3305">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="482.000" z="1826.000"/>
 			<Orientation y="2.9128"/>
 		</Entity>
-		<Entity uid="3300">
+		<Entity uid="3306">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1638.000" z="674.000"/>
 			<Orientation y="3.6255"/>
 		</Entity>
-		<Entity uid="3301">
+		<Entity uid="3307">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1678.000" z="890.000"/>
 			<Orientation y="0.6487"/>
 		</Entity>
-		<Entity uid="3302">
+		<Entity uid="3308">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="622.000" z="634.000"/>
 			<Orientation y="4.2374"/>
 		</Entity>
-		<Entity uid="3303">
+		<Entity uid="3309">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="514.000" z="1714.000"/>
 			<Orientation y="2.6293"/>
 		</Entity>
-		<Entity uid="3304">
+		<Entity uid="3310">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1790.000" z="878.000"/>
 			<Orientation y="5.0393"/>
 		</Entity>
-		<Entity uid="3305">
+		<Entity uid="3311">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="854.000" z="706.000"/>
 			<Orientation y="2.1823"/>
 		</Entity>
-		<Entity uid="3306">
+		<Entity uid="3312">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1394.000" z="1042.000"/>
 			<Orientation y="5.2144"/>
 		</Entity>
-		<Entity uid="3307">
+		<Entity uid="3313">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="646.000" z="642.000"/>
 			<Orientation y="3.1039"/>
 		</Entity>
-		<Entity uid="3308">
+		<Entity uid="3314">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="182.000" z="686.000"/>
 			<Orientation y="3.8348"/>
 		</Entity>
-		<Entity uid="3309">
+		<Entity uid="3315">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1318.000" z="726.000"/>
 			<Orientation y="2.8659"/>
 		</Entity>
-		<Entity uid="3310">
+		<Entity uid="3316">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="190.000" z="946.000"/>
 			<Orientation y="2.2970"/>
 		</Entity>
-		<Entity uid="3311">
+		<Entity uid="3317">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="258.000" z="1162.000"/>
 			<Orientation y="5.3397"/>
 		</Entity>
-		<Entity uid="3312">
+		<Entity uid="3318">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="906.000" z="1294.000"/>
 			<Orientation y="6.0303"/>
 		</Entity>
-		<Entity uid="3313">
+		<Entity uid="3319">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="90.000" z="686.000"/>
 			<Orientation y="5.4456"/>
 		</Entity>
-		<Entity uid="3314">
+		<Entity uid="3320">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="878.000" z="1738.000"/>
 			<Orientation y="4.6296"/>
 		</Entity>
-		<Entity uid="3315">
+		<Entity uid="3321">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="126.000" z="910.000"/>
 			<Orientation y="3.9808"/>
 		</Entity>
-		<Entity uid="3316">
+		<Entity uid="3322">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="462.000" z="890.000"/>
 			<Orientation y="4.3014"/>
 		</Entity>
-		<Entity uid="3317">
+		<Entity uid="3323">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="94.000" z="950.000"/>
 			<Orientation y="0.2569"/>
 		</Entity>
-		<Entity uid="3318">
+		<Entity uid="3324">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="122.000" z="1302.000"/>
 			<Orientation y="0.8114"/>
 		</Entity>
-		<Entity uid="3319">
+		<Entity uid="3325">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1818.000" z="686.000"/>
 			<Orientation y="0.7804"/>
 		</Entity>
-		<Entity uid="3320">
+		<Entity uid="3326">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1494.000" z="918.000"/>
 			<Orientation y="4.2510"/>
 		</Entity>
-		<Entity uid="3321">
+		<Entity uid="3327">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="1718.000"/>
 			<Orientation y="3.3442"/>
 		</Entity>
-		<Entity uid="3322">
+		<Entity uid="3328">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="766.000" z="1802.000"/>
 			<Orientation y="1.6789"/>
 		</Entity>
-		<Entity uid="3323">
+		<Entity uid="3329">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="418.000" z="1362.000"/>
 			<Orientation y="3.0125"/>
 		</Entity>
-		<Entity uid="3324">
+		<Entity uid="3330">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1906.000" z="886.000"/>
 			<Orientation y="2.3113"/>
 		</Entity>
-		<Entity uid="3325">
+		<Entity uid="3331">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="314.000" z="1314.000"/>
 			<Orientation y="0.5403"/>
 		</Entity>
-		<Entity uid="3326">
+		<Entity uid="3332">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1754.000" z="658.000"/>
 			<Orientation y="2.9662"/>
 		</Entity>
-		<Entity uid="3327">
+		<Entity uid="3333">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="106.000" z="686.000"/>
 			<Orientation y="3.7789"/>
 		</Entity>
-		<Entity uid="3328">
+		<Entity uid="3334">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1306.000" z="1110.000"/>
 			<Orientation y="2.1953"/>
 		</Entity>
-		<Entity uid="3329">
+		<Entity uid="3335">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1778.000" z="662.000"/>
 			<Orientation y="0.6413"/>
 		</Entity>
-		<Entity uid="3330">
+		<Entity uid="3336">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1418.000" z="782.000"/>
 			<Orientation y="4.0816"/>
 		</Entity>
-		<Entity uid="3331">
+		<Entity uid="3337">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="706.000" z="1278.000"/>
 			<Orientation y="3.0015"/>
 		</Entity>
-		<Entity uid="3332">
+		<Entity uid="3338">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1590.000" z="638.000"/>
 			<Orientation y="1.4584"/>
 		</Entity>
-		<Entity uid="3333">
+		<Entity uid="3339">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="478.000" z="1730.000"/>
 			<Orientation y="2.6741"/>
 		</Entity>
-		<Entity uid="3334">
+		<Entity uid="3340">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="354.000" z="1582.000"/>
 			<Orientation y="5.9448"/>
 		</Entity>
-		<Entity uid="3335">
+		<Entity uid="3341">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1286.000" z="762.000"/>
 			<Orientation y="0.7652"/>
 		</Entity>
-		<Entity uid="3336">
+		<Entity uid="3342">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="346.000" z="1022.000"/>
 			<Orientation y="3.7171"/>
 		</Entity>
-		<Entity uid="3337">
+		<Entity uid="3343">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1118.000" z="1230.000"/>
 			<Orientation y="5.7216"/>
 		</Entity>
-		<Entity uid="3338">
+		<Entity uid="3344">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="766.000" z="1694.000"/>
 			<Orientation y="5.1888"/>
 		</Entity>
-		<Entity uid="3339">
+		<Entity uid="3345">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="558.000" z="1270.000"/>
 			<Orientation y="3.2585"/>
 		</Entity>
-		<Entity uid="3340">
+		<Entity uid="3346">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="102.000" z="1306.000"/>
 			<Orientation y="4.2179"/>
 		</Entity>
-		<Entity uid="3341">
+		<Entity uid="3347">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="658.000" z="1278.000"/>
 			<Orientation y="4.1918"/>
 		</Entity>
-		<Entity uid="3342">
+		<Entity uid="3348">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="622.000" z="606.000"/>
 			<Orientation y="3.0449"/>
 		</Entity>
-		<Entity uid="3343">
+		<Entity uid="3349">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="238.000" z="1538.000"/>
 			<Orientation y="3.1417"/>
 		</Entity>
-		<Entity uid="3344">
+		<Entity uid="3350">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="738.000" z="1302.000"/>
 			<Orientation y="6.2766"/>
 		</Entity>
-		<Entity uid="3345">
+		<Entity uid="3351">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="322.000" z="934.000"/>
 			<Orientation y="1.2956"/>
 		</Entity>
-		<Entity uid="3346">
+		<Entity uid="3352">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1634.000" z="642.000"/>
 			<Orientation y="0.9214"/>
 		</Entity>
-		<Entity uid="3347">
+		<Entity uid="3353">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1518.000" z="738.000"/>
 			<Orientation y="1.4577"/>
 		</Entity>
-		<Entity uid="3348">
+		<Entity uid="3354">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="730.000" z="1698.000"/>
 			<Orientation y="2.8197"/>
 		</Entity>
-		<Entity uid="3349">
+		<Entity uid="3355">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1230.000" z="1150.000"/>
 			<Orientation y="5.0768"/>
 		</Entity>
-		<Entity uid="3350">
+		<Entity uid="3356">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="658.000" z="1310.000"/>
 			<Orientation y="0.0608"/>
 		</Entity>
-		<Entity uid="3351">
+		<Entity uid="3357">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="118.000" z="670.000"/>
 			<Orientation y="5.3569"/>
 		</Entity>
-		<Entity uid="3352">
+		<Entity uid="3358">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="822.000" z="1614.000"/>
 			<Orientation y="2.1640"/>
 		</Entity>
-		<Entity uid="3353">
+		<Entity uid="3359">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="222.000" z="1182.000"/>
 			<Orientation y="4.2010"/>
 		</Entity>
-		<Entity uid="3354">
+		<Entity uid="3360">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="678.000" z="554.000"/>
 			<Orientation y="3.5355"/>
 		</Entity>
-		<Entity uid="3355">
+		<Entity uid="3361">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="106.000" z="1370.000"/>
 			<Orientation y="2.7881"/>
 		</Entity>
-		<Entity uid="3356">
+		<Entity uid="3362">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="234.000" z="986.000"/>
 			<Orientation y="0.6483"/>
 		</Entity>
-		<Entity uid="3357">
+		<Entity uid="3363">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="746.000" z="1746.000"/>
 			<Orientation y="5.5183"/>
 		</Entity>
-		<Entity uid="3358">
+		<Entity uid="3364">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="770.000" z="1606.000"/>
 			<Orientation y="1.7985"/>
 		</Entity>
-		<Entity uid="3359">
+		<Entity uid="3365">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1290.000" z="1146.000"/>
 			<Orientation y="3.7579"/>
 		</Entity>
-		<Entity uid="3360">
+		<Entity uid="3366">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="782.000" z="634.000"/>
 			<Orientation y="1.9589"/>
 		</Entity>
-		<Entity uid="3361">
+		<Entity uid="3367">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1274.000" z="1102.000"/>
 			<Orientation y="6.2308"/>
 		</Entity>
-		<Entity uid="3362">
+		<Entity uid="3368">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="374.000" z="1758.000"/>
 			<Orientation y="2.3403"/>
 		</Entity>
-		<Entity uid="3363">
+		<Entity uid="3369">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="106.000" z="1282.000"/>
 			<Orientation y="2.2385"/>
 		</Entity>
-		<Entity uid="3364">
+		<Entity uid="3370">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="538.000" z="1634.000"/>
 			<Orientation y="6.2049"/>
 		</Entity>
-		<Entity uid="3365">
+		<Entity uid="3371">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1482.000" z="806.000"/>
 			<Orientation y="4.1422"/>
 		</Entity>
-		<Entity uid="3366">
+		<Entity uid="3372">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1258.000" z="742.000"/>
 			<Orientation y="5.7743"/>
 		</Entity>
-		<Entity uid="3367">
+		<Entity uid="3373">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="398.000" z="1778.000"/>
 			<Orientation y="2.4974"/>
 		</Entity>
-		<Entity uid="3368">
+		<Entity uid="3374">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1014.000" z="1254.000"/>
 			<Orientation y="5.5037"/>
 		</Entity>
-		<Entity uid="3369">
+		<Entity uid="3375">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="706.000" z="1314.000"/>
 			<Orientation y="2.2722"/>
 		</Entity>
-		<Entity uid="3370">
+		<Entity uid="3376">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="602.000" z="1606.000"/>
 			<Orientation y="4.8662"/>
 		</Entity>
-		<Entity uid="3371">
+		<Entity uid="3377">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1446.000" z="770.000"/>
 			<Orientation y="0.6180"/>
 		</Entity>
-		<Entity uid="3372">
+		<Entity uid="3378">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="470.000" z="714.000"/>
 			<Orientation y="3.7309"/>
 		</Entity>
-		<Entity uid="3373">
+		<Entity uid="3379">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1434.000" z="810.000"/>
 			<Orientation y="2.9303"/>
 		</Entity>
-		<Entity uid="3374">
+		<Entity uid="3380">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1634.000" z="658.000"/>
 			<Orientation y="1.7580"/>
 		</Entity>
-		<Entity uid="3375">
+		<Entity uid="3381">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1530.000" z="782.000"/>
 			<Orientation y="4.5485"/>
 		</Entity>
-		<Entity uid="3376">
+		<Entity uid="3382">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1882.000" z="686.000"/>
 			<Orientation y="5.7214"/>
 		</Entity>
-		<Entity uid="3377">
+		<Entity uid="3383">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="806.000" z="1658.000"/>
 			<Orientation y="0.8287"/>
 		</Entity>
-		<Entity uid="3378">
+		<Entity uid="3384">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1126.000" z="802.000"/>
 			<Orientation y="6.0491"/>
 		</Entity>
-		<Entity uid="3379">
+		<Entity uid="3385">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="238.000" z="1230.000"/>
 			<Orientation y="2.6687"/>
 		</Entity>
-		<Entity uid="3380">
+		<Entity uid="3386">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="426.000" z="1746.000"/>
 			<Orientation y="3.9694"/>
 		</Entity>
-		<Entity uid="3381">
+		<Entity uid="3387">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="518.000" z="1842.000"/>
 			<Orientation y="1.7991"/>
 		</Entity>
-		<Entity uid="3382">
+		<Entity uid="3388">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="58.000" z="1254.000"/>
 			<Orientation y="5.8213"/>
 		</Entity>
-		<Entity uid="3383">
+		<Entity uid="3389">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1398.000" z="1014.000"/>
 			<Orientation y="2.5534"/>
 		</Entity>
-		<Entity uid="3384">
+		<Entity uid="3390">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="338.000" z="1130.000"/>
 			<Orientation y="3.1100"/>
 		</Entity>
-		<Entity uid="3385">
+		<Entity uid="3391">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="314.000" z="726.000"/>
 			<Orientation y="3.7684"/>
 		</Entity>
-		<Entity uid="3386">
+		<Entity uid="3392">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="602.000" z="1626.000"/>
 			<Orientation y="1.8776"/>
 		</Entity>
-		<Entity uid="3387">
+		<Entity uid="3393">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="338.000" z="738.000"/>
 			<Orientation y="0.4921"/>
 		</Entity>
-		<Entity uid="3388">
+		<Entity uid="3394">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="722.000" z="1594.000"/>
 			<Orientation y="4.4631"/>
 		</Entity>
-		<Entity uid="3389">
+		<Entity uid="3395">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1694.000" z="910.000"/>
 			<Orientation y="2.3384"/>
 		</Entity>
-		<Entity uid="3390">
+		<Entity uid="3396">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="258.000" z="1006.000"/>
 			<Orientation y="4.9054"/>
 		</Entity>
-		<Entity uid="3391">
+		<Entity uid="3397">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1886.000" z="646.000"/>
 			<Orientation y="2.9199"/>
 		</Entity>
-		<Entity uid="3392">
+		<Entity uid="3398">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="318.000" z="1122.000"/>
 			<Orientation y="1.8146"/>
 		</Entity>
-		<Entity uid="3393">
+		<Entity uid="3399">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="642.000" z="1870.000"/>
 			<Orientation y="2.3502"/>
 		</Entity>
-		<Entity uid="3394">
+		<Entity uid="3400">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="278.000" z="1262.000"/>
 			<Orientation y="2.3485"/>
 		</Entity>
-		<Entity uid="3395">
+		<Entity uid="3401">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1558.000" z="830.000"/>
 			<Orientation y="6.0039"/>
 		</Entity>
-		<Entity uid="3396">
+		<Entity uid="3402">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="630.000" z="1254.000"/>
 			<Orientation y="1.4407"/>
 		</Entity>
-		<Entity uid="3397">
+		<Entity uid="3403">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1186.000" z="1038.000"/>
 			<Orientation y="3.7566"/>
 		</Entity>
-		<Entity uid="3398">
+		<Entity uid="3404">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="930.000" z="742.000"/>
 			<Orientation y="0.7368"/>
 		</Entity>
-		<Entity uid="3399">
+		<Entity uid="3405">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="402.000" z="742.000"/>
 			<Orientation y="5.9580"/>
 		</Entity>
-		<Entity uid="3400">
+		<Entity uid="3406">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1942.000" z="866.000"/>
 			<Orientation y="1.1959"/>
 		</Entity>
-		<Entity uid="3401">
+		<Entity uid="3407">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="626.000" z="1922.000"/>
 			<Orientation y="4.7073"/>
 		</Entity>
-		<Entity uid="3402">
+		<Entity uid="3408">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="22.000" z="902.000"/>
 			<Orientation y="3.2786"/>
 		</Entity>
-		<Entity uid="3403">
+		<Entity uid="3409">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="938.000" z="1278.000"/>
 			<Orientation y="3.6481"/>
 		</Entity>
-		<Entity uid="3404">
+		<Entity uid="3410">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="394.000" z="706.000"/>
 			<Orientation y="0.6896"/>
 		</Entity>
-		<Entity uid="3405">
+		<Entity uid="3411">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="310.000" z="1678.000"/>
 			<Orientation y="2.2661"/>
 		</Entity>
-		<Entity uid="3406">
+		<Entity uid="3412">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1566.000" z="706.000"/>
 			<Orientation y="0.3030"/>
 		</Entity>
-		<Entity uid="3407">
+		<Entity uid="3413">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1502.000" z="866.000"/>
 			<Orientation y="2.1483"/>
 		</Entity>
-		<Entity uid="3408">
+		<Entity uid="3414">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="746.000" z="1818.000"/>
 			<Orientation y="1.5273"/>
 		</Entity>
-		<Entity uid="3409">
+		<Entity uid="3415">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="810.000" z="1806.000"/>
 			<Orientation y="1.0810"/>
 		</Entity>
-		<Entity uid="3410">
+		<Entity uid="3416">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="522.000" z="1282.000"/>
 			<Orientation y="5.6653"/>
 		</Entity>
-		<Entity uid="3411">
+		<Entity uid="3417">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1822.000" z="666.000"/>
 			<Orientation y="1.2324"/>
 		</Entity>
-		<Entity uid="3412">
+		<Entity uid="3418">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="210.000" z="694.000"/>
 			<Orientation y="5.7151"/>
 		</Entity>
-		<Entity uid="3413">
+		<Entity uid="3419">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1450.000" z="818.000"/>
 			<Orientation y="2.6680"/>
 		</Entity>
-		<Entity uid="3414">
+		<Entity uid="3420">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="370.000" z="1570.000"/>
 			<Orientation y="3.1395"/>
 		</Entity>
-		<Entity uid="3415">
+		<Entity uid="3421">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1986.000" z="874.000"/>
 			<Orientation y="2.1826"/>
 		</Entity>
-		<Entity uid="3416">
+		<Entity uid="3422">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="290.000" z="946.000"/>
 			<Orientation y="3.8095"/>
 		</Entity>
-		<Entity uid="3417">
+		<Entity uid="3423">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1146.000" z="798.000"/>
 			<Orientation y="0.7070"/>
 		</Entity>
-		<Entity uid="3418">
+		<Entity uid="3424">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="30.000" z="954.000"/>
 			<Orientation y="2.5298"/>
 		</Entity>
-		<Entity uid="3419">
+		<Entity uid="3425">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="450.000" z="922.000"/>
 			<Orientation y="3.3457"/>
 		</Entity>
-		<Entity uid="3420">
+		<Entity uid="3426">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="582.000" z="1250.000"/>
 			<Orientation y="5.9225"/>
 		</Entity>
-		<Entity uid="3421">
+		<Entity uid="3427">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="718.000" z="534.000"/>
 			<Orientation y="5.1940"/>
 		</Entity>
-		<Entity uid="3422">
+		<Entity uid="3428">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="66.000" z="1270.000"/>
 			<Orientation y="3.2980"/>
 		</Entity>
-		<Entity uid="3423">
+		<Entity uid="3429">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="726.000" z="1810.000"/>
 			<Orientation y="1.9121"/>
 		</Entity>
-		<Entity uid="3424">
+		<Entity uid="3430">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="114.000" z="754.000"/>
 			<Orientation y="0.1444"/>
 		</Entity>
-		<Entity uid="3425">
+		<Entity uid="3431">
+			<Template>gaia/fish/tuna</Template>
+			<Player>0</Player>
+			<Position x="462.000" z="1854.000"/>
+			<Orientation y="1.6230"/>
+		</Entity>
+		<Entity uid="3432">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="274.000" z="962.000"/>
 			<Orientation y="3.6998"/>
 		</Entity>
-		<Entity uid="3426">
+		<Entity uid="3433">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="286.000" z="886.000"/>
 			<Orientation y="4.9277"/>
 		</Entity>
-		<Entity uid="3427">
+		<Entity uid="3434">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1510.000" z="790.000"/>
 			<Orientation y="5.8888"/>
 		</Entity>
-		<Entity uid="3428">
+		<Entity uid="3435">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="738.000" z="1726.000"/>
 			<Orientation y="3.1484"/>
 		</Entity>
-		<Entity uid="3429">
+		<Entity uid="3436">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="410.000" z="722.000"/>
 			<Orientation y="3.2674"/>
 		</Entity>
-		<Entity uid="3430">
+		<Entity uid="3437">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="298.000" z="1698.000"/>
 			<Orientation y="4.1831"/>
 		</Entity>
-		<Entity uid="3431">
+		<Entity uid="3438">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1854.000" z="862.000"/>
 			<Orientation y="5.4348"/>
 		</Entity>
-		<Entity uid="3432">
+		<Entity uid="3439">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="670.000" z="1854.000"/>
 			<Orientation y="4.6538"/>
 		</Entity>
-		<Entity uid="3433">
+		<Entity uid="3440">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="754.000" z="1598.000"/>
 			<Orientation y="2.8131"/>
 		</Entity>
-		<Entity uid="3434">
+		<Entity uid="3441">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="966.000" z="754.000"/>
 			<Orientation y="2.8176"/>
 		</Entity>
-		<Entity uid="3435">
+		<Entity uid="3442">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="1534.000" z="822.000"/>
 			<Orientation y="3.0098"/>
 		</Entity>
-		<Entity uid="3436">
+		<Entity uid="3443">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="370.000" z="994.000"/>
 			<Orientation y="3.4531"/>
 		</Entity>
-		<Entity uid="3437">
+		<Entity uid="3444">
 			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
 			<Position x="846.000" z="1698.000"/>
 			<Orientation y="5.0605"/>
 		</Entity>
-		<Entity uid="3438">
+		<Entity uid="3445">
 			<Template>gaia/fish/generic</Template>
 			<Player>0</Player>
 			<Position x="1474.000" z="782.000"/>
 			<Orientation y="5.8868"/>
 		</Entity>
-		<Entity uid="3439">
-			<Template>gaia/fauna_shark_hammerhead</Template>
-			<Player>0</Player>
-			<Position x="244.404" z="647.943"/>
-			<Orientation y="2.8559"/>
-		</Entity>
-		<Entity uid="3440">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="501.282" z="158.417"/>
-			<Orientation y="1.7628"/>
-		</Entity>
-		<Entity uid="3441">
-			<Template>gaia/fauna_shark_bull</Template>
-			<Player>0</Player>
-			<Position x="1107.307" z="1999.556"/>
-			<Orientation y="2.9686"/>
-		</Entity>
-		<Entity uid="3442">
-			<Template>gaia/fauna_whale_humpback</Template>
-			<Player>0</Player>
-			<Position x="609.255" z="612.705"/>
-			<Orientation y="2.4076"/>
-		</Entity>
-		<Entity uid="3443">
-			<Template>gaia/fauna_whale_humpback</Template>
-			<Player>0</Player>
-			<Position x="1522.481" z="1014.095"/>
-			<Orientation y="6.2175"/>
-		</Entity>
-		<Entity uid="3444">
-			<Template>gaia/fauna_whale_humpback</Template>
-			<Player>0</Player>
-			<Position x="1087.046" z="2031.077"/>
-			<Orientation y="0.7407"/>
-		</Entity>
-		<Entity uid="3445">
-			<Template>gaia/fauna_whale_humpback</Template>
-			<Player>0</Player>
-			<Position x="1549.093" z="525.373"/>
-			<Orientation y="1.9421"/>
-		</Entity>
 		<Entity uid="3446">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fish/tuna</Template>
 			<Player>0</Player>
-			<Position x="1584.612" z="1771.448"/>
-			<Orientation y="4.4711"/>
+			<Position x="642.000" z="614.000"/>
+			<Orientation y="3.4839"/>
 		</Entity>
 		<Entity uid="3447">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="1581.417" z="1756.022"/>
-			<Orientation y="4.0138"/>
+			<Position x="1125.373" z="2021.418"/>
+			<Orientation y="4.9859"/>
 		</Entity>
 		<Entity uid="3448">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1565.308" z="1766.884"/>
-			<Orientation y="2.3617"/>
+			<Position x="93.519" z="1166.505"/>
+			<Orientation y="4.3093"/>
 		</Entity>
 		<Entity uid="3449">
-			<Template>gaia/fauna_shark_bull</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="521.175" z="1305.742"/>
-			<Orientation y="0.0318"/>
+			<Position x="94.636" z="1165.414"/>
+			<Orientation y="2.3708"/>
 		</Entity>
 		<Entity uid="3450">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1425.269" z="477.969"/>
-			<Orientation y="3.5705"/>
+			<Position x="74.872" z="1167.717"/>
+			<Orientation y="3.4376"/>
 		</Entity>
 		<Entity uid="3451">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
-			<Position x="1431.840" z="480.044"/>
-			<Orientation y="5.8129"/>
+			<Position x="260.161" z="1671.280"/>
+			<Orientation y="5.9198"/>
 		</Entity>
 		<Entity uid="3452">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1426.295" z="481.018"/>
-			<Orientation y="4.1331"/>
+			<Position x="954.884" z="1827.021"/>
+			<Orientation y="3.9878"/>
 		</Entity>
 		<Entity uid="3453">
-			<Template>gaia/fauna_shark_bull</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1715.564" z="1533.157"/>
-			<Orientation y="5.6820"/>
+			<Position x="943.551" z="1838.826"/>
+			<Orientation y="3.9729"/>
 		</Entity>
 		<Entity uid="3454">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1192.865" z="1491.262"/>
-			<Orientation y="1.9886"/>
+			<Position x="957.742" z="1818.121"/>
+			<Orientation y="2.6534"/>
 		</Entity>
 		<Entity uid="3455">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1190.226" z="1478.012"/>
-			<Orientation y="5.1924"/>
+			<Position x="1397.969" z="1311.638"/>
+			<Orientation y="3.6234"/>
 		</Entity>
 		<Entity uid="3456">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1185.303" z="1491.272"/>
-			<Orientation y="0.8817"/>
+			<Position x="1400.044" z="1320.204"/>
+			<Orientation y="2.1716"/>
 		</Entity>
 		<Entity uid="3457">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="78.948" z="699.006"/>
-			<Orientation y="2.7494"/>
+			<Position x="1401.018" z="1313.787"/>
+			<Orientation y="3.1614"/>
 		</Entity>
 		<Entity uid="3458">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="87.702" z="700.415"/>
-			<Orientation y="1.6731"/>
+			<Position x="772.856" z="167.564"/>
+			<Orientation y="1.8738"/>
 		</Entity>
 		<Entity uid="3459">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
-			<Position x="74.235" z="695.787"/>
-			<Orientation y="2.6582"/>
+			<Position x="1488.529" z="1536.865"/>
+			<Orientation y="3.4720"/>
 		</Entity>
 		<Entity uid="3460">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1604.223" z="1348.782"/>
-			<Orientation y="5.3789"/>
+			<Position x="1498.012" z="1861.834"/>
+			<Orientation y="0.8646"/>
 		</Entity>
 		<Entity uid="3461">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1623.598" z="1302.121"/>
-			<Orientation y="6.1489"/>
+			<Position x="1511.272" z="1845.368"/>
+			<Orientation y="2.1343"/>
 		</Entity>
 		<Entity uid="3462">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1615.669" z="1292.691"/>
-			<Orientation y="4.7013"/>
+			<Position x="1506.897" z="1861.553"/>
+			<Orientation y="4.9363"/>
 		</Entity>
 		<Entity uid="3463">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="1612.360" z="1300.663"/>
-			<Orientation y="4.8619"/>
+			<Position x="391.909" z="643.699"/>
+			<Orientation y="4.1487"/>
 		</Entity>
 		<Entity uid="3464">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
-			<Position x="961.428" z="116.245"/>
-			<Orientation y="6.2023"/>
+			<Position x="855.006" z="1956.502"/>
+			<Orientation y="5.6815"/>
 		</Entity>
 		<Entity uid="3465">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="973.316" z="106.487"/>
-			<Orientation y="3.9169"/>
+			<Position x="1178.235" z="751.787"/>
+			<Orientation y="2.6582"/>
 		</Entity>
 		<Entity uid="3466">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="965.449" z="110.473"/>
-			<Orientation y="5.1151"/>
+			<Position x="1192.176" z="757.434"/>
+			<Orientation y="5.8179"/>
 		</Entity>
 		<Entity uid="3467">
-			<Template>gaia/fauna_whale_humpback</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1404.449" z="1332.884"/>
-			<Orientation y="0.7920"/>
+			<Position x="1176.782" z="758.546"/>
+			<Orientation y="3.9979"/>
 		</Entity>
 		<Entity uid="3468">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1557.478" z="172.923"/>
-			<Orientation y="1.0791"/>
+			<Position x="1293.073" z="1559.303"/>
+			<Orientation y="2.7679"/>
 		</Entity>
 		<Entity uid="3469">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1549.157" z="159.021"/>
-			<Orientation y="0.6339"/>
+			<Position x="1303.598" z="1570.121"/>
+			<Orientation y="6.1489"/>
 		</Entity>
 		<Entity uid="3470">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="802.778" z="557.865"/>
-			<Orientation y="3.8203"/>
+			<Position x="1295.669" z="1560.691"/>
+			<Orientation y="4.7013"/>
 		</Entity>
 		<Entity uid="3471">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
-			<Position x="810.001" z="555.036"/>
-			<Orientation y="2.4194"/>
+			<Position x="929.316" z="290.487"/>
+			<Orientation y="3.9169"/>
 		</Entity>
 		<Entity uid="3472">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
-			<Position x="820.379" z="555.335"/>
-			<Orientation y="6.2029"/>
+			<Position x="957.538" z="1546.107"/>
+			<Orientation y="3.1701"/>
 		</Entity>
 		<Entity uid="3473">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1151.340" z="1902.965"/>
-			<Orientation y="6.2254"/>
+			<Position x="1905.025" z="643.873"/>
+			<Orientation y="1.6210"/>
 		</Entity>
 		<Entity uid="3474">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1159.895" z="1887.997"/>
-			<Orientation y="3.5937"/>
+			<Position x="1915.056" z="635.334"/>
+			<Orientation y="3.5118"/>
 		</Entity>
 		<Entity uid="3475">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1160.115" z="1895.522"/>
-			<Orientation y="3.6848"/>
+			<Position x="1910.295" z="624.568"/>
+			<Orientation y="1.6646"/>
 		</Entity>
 		<Entity uid="3476">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="697.054" z="1882.186"/>
-			<Orientation y="5.0351"/>
+			<Position x="1049.892" z="160.442"/>
+			<Orientation y="1.2614"/>
 		</Entity>
 		<Entity uid="3477">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="969.784" z="174.639"/>
-			<Orientation y="1.1847"/>
+			<Position x="1040.421" z="416.391"/>
+			<Orientation y="2.9535"/>
 		</Entity>
 		<Entity uid="3478">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="971.592" z="174.931"/>
-			<Orientation y="0.6557"/>
+			<Position x="1038.778" z="425.865"/>
+			<Orientation y="3.8203"/>
 		</Entity>
 		<Entity uid="3479">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="972.302" z="180.335"/>
-			<Orientation y="4.5788"/>
+			<Position x="1046.001" z="423.036"/>
+			<Orientation y="2.4194"/>
 		</Entity>
 		<Entity uid="3480">
-			<Template>gaia/fauna_whale_humpback</Template>
+			<Template>gaia/fauna_shark_bull</Template>
+			<Player>0</Player>
+			<Position x="472.469" z="1558.119"/>
+			<Orientation y="0.9939"/>
+		</Entity>
+		<Entity uid="3481">
+			<Template>gaia/fauna_manatee</Template>
+			<Player>0</Player>
+			<Position x="1342.707" z="1802.810"/>
+			<Orientation y="1.7475"/>
+		</Entity>
+		<Entity uid="3482">
+			<Template>gaia/fauna_shark_bull</Template>
+			<Player>0</Player>
+			<Position x="982.149" z="1967.340"/>
+			<Orientation y="5.4887"/>
+		</Entity>
+		<Entity uid="3483">
+			<Template>gaia/fauna_manatee</Template>
+			<Player>0</Player>
+			<Position x="635.997" z="1571.727"/>
+			<Orientation y="2.6482"/>
+		</Entity>
+		<Entity uid="3484">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="210.639" z="1030.525"/>
+			<Orientation y="1.4640"/>
+		</Entity>
+		<Entity uid="3485">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="210.931" z="1028.505"/>
+			<Orientation y="1.6497"/>
+		</Entity>
+		<Entity uid="3486">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="216.335" z="1043.490"/>
+			<Orientation y="3.8652"/>
+		</Entity>
+		<Entity uid="3487">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1901.740" z="1159.151"/>
 			<Orientation y="5.0135"/>
 		</Entity>
-		<Entity uid="3481">
+		<Entity uid="3488">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="994.558" z="1624.175"/>
 			<Orientation y="3.9797"/>
 		</Entity>
-		<Entity uid="3482">
+		<Entity uid="3489">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1005.289" z="1610.537"/>
 			<Orientation y="4.8557"/>
 		</Entity>
-		<Entity uid="3483">
+		<Entity uid="3490">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1009.574" z="1604.973"/>
 			<Orientation y="4.7073"/>
 		</Entity>
-		<Entity uid="3484">
+		<Entity uid="3491">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="1365.783" z="1204.678"/>
 			<Orientation y="0.7203"/>
 		</Entity>
-		<Entity uid="3485">
+		<Entity uid="3492">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="447.121" z="459.468"/>
 			<Orientation y="3.5103"/>
 		</Entity>
-		<Entity uid="3486">
+		<Entity uid="3493">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="449.375" z="444.056"/>
 			<Orientation y="1.9456"/>
 		</Entity>
-		<Entity uid="3487">
+		<Entity uid="3494">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="439.998" z="460.934"/>
 			<Orientation y="4.4414"/>
 		</Entity>
-		<Entity uid="3488">
+		<Entity uid="3495">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1506.564" z="1158.884"/>
 			<Orientation y="3.6309"/>
 		</Entity>
-		<Entity uid="3489">
+		<Entity uid="3496">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="350.632" z="1036.050"/>
 			<Orientation y="3.6622"/>
 		</Entity>
-		<Entity uid="3490">
+		<Entity uid="3497">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="1540.129" z="1306.266"/>
 			<Orientation y="5.8087"/>
 		</Entity>
-		<Entity uid="3491">
-			<Template>gaia/fauna_whale_humpback</Template>
+		<Entity uid="3498">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1253.262" z="1657.983"/>
 			<Orientation y="4.8837"/>
 		</Entity>
-		<Entity uid="3492">
+		<Entity uid="3499">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="434.081" z="1342.536"/>
 			<Orientation y="4.0114"/>
 		</Entity>
-		<Entity uid="3493">
+		<Entity uid="3500">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="95.834" z="1287.518"/>
 			<Orientation y="1.6961"/>
 		</Entity>
-		<Entity uid="3494">
+		<Entity uid="3501">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1746.953" z="542.908"/>
 			<Orientation y="3.1401"/>
 		</Entity>
-		<Entity uid="3495">
+		<Entity uid="3502">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1417.836" z="1572.443"/>
 			<Orientation y="3.0765"/>
 		</Entity>
-		<Entity uid="3496">
+		<Entity uid="3503">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1304.501" z="1177.859"/>
 			<Orientation y="1.6668"/>
 		</Entity>
-		<Entity uid="3497">
+		<Entity uid="3504">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1299.549" z="1162.821"/>
 			<Orientation y="5.4166"/>
 		</Entity>
-		<Entity uid="3498">
+		<Entity uid="3505">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1304.937" z="1157.092"/>
 			<Orientation y="0.5997"/>
 		</Entity>
-		<Entity uid="3499">
+		<Entity uid="3506">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="860.113" z="1577.813"/>
 			<Orientation y="0.7167"/>
 		</Entity>
-		<Entity uid="3500">
+		<Entity uid="3507">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="863.093" z="1576.933"/>
 			<Orientation y="1.6529"/>
 		</Entity>
-		<Entity uid="3501">
+		<Entity uid="3508">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="870.243" z="1563.313"/>
 			<Orientation y="0.0235"/>
 		</Entity>
-		<Entity uid="3502">
-			<Template>gaia/fauna_dolphin</Template>
+		<Entity uid="3509">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1147.877" z="1912.675"/>
 			<Orientation y="4.7312"/>
 		</Entity>
-		<Entity uid="3503">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1169.542" z="1922.319"/>
-			<Orientation y="1.0642"/>
-		</Entity>
-		<Entity uid="3504">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1169.537" z="1926.060"/>
-			<Orientation y="2.7073"/>
-		</Entity>
-		<Entity uid="3505">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1319.466" z="183.359"/>
-			<Orientation y="6.1917"/>
-		</Entity>
-		<Entity uid="3506">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1322.256" z="172.011"/>
-			<Orientation y="1.2624"/>
-		</Entity>
-		<Entity uid="3507">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1326.186" z="185.697"/>
-			<Orientation y="4.5802"/>
-		</Entity>
-		<Entity uid="3508">
+		<Entity uid="3510">
 			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="1739.137" z="928.795"/>
-			<Orientation y="3.7385"/>
-		</Entity>
-		<Entity uid="3509">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1417.210" z="1743.432"/>
-			<Orientation y="5.8923"/>
-		</Entity>
-		<Entity uid="3510">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1414.637" z="1748.495"/>
-			<Orientation y="3.3229"/>
+			<Position x="1322.065" z="189.537"/>
+			<Orientation y="5.2517"/>
 		</Entity>
 		<Entity uid="3511">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="1422.940" z="1745.956"/>
-			<Orientation y="2.8478"/>
+			<Position x="1836.011" z="1474.822"/>
+			<Orientation y="5.2847"/>
 		</Entity>
 		<Entity uid="3512">
 			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="1593.319" z="1800.498"/>
-			<Orientation y="2.9862"/>
+			<Position x="1098.555" z="2018.854"/>
+			<Orientation y="0.2975"/>
 		</Entity>
 		<Entity uid="3513">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
-			<Position x="1208.179" z="578.900"/>
-			<Orientation y="3.8416"/>
+			<Position x="1347.153" z="1670.536"/>
+			<Orientation y="3.9820"/>
 		</Entity>
 		<Entity uid="3514">
+			<Template>gaia/fauna_whale_humpback</Template>
+			<Player>0</Player>
+			<Position x="1208.179" z="1794.900"/>
+			<Orientation y="3.8416"/>
+		</Entity>
+		<Entity uid="3515">
 			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="62.655" z="1200.395"/>
 			<Orientation y="1.1526"/>
 		</Entity>
-		<Entity uid="3515">
-			<Template>gaia/fauna_whale_humpback</Template>
+		<Entity uid="3516">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1987.828" z="1293.585"/>
 			<Orientation y="4.7597"/>
 		</Entity>
-		<Entity uid="3516">
-			<Template>gaia/fauna_whale_humpback</Template>
+		<Entity uid="3517">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1014.785" z="731.417"/>
 			<Orientation y="1.5553"/>
 		</Entity>
-		<Entity uid="3517">
+		<Entity uid="3518">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1608.287" z="1668.748"/>
 			<Orientation y="4.6413"/>
 		</Entity>
-		<Entity uid="3518">
+		<Entity uid="3519">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1592.295" z="1677.415"/>
 			<Orientation y="1.9909"/>
 		</Entity>
-		<Entity uid="3519">
+		<Entity uid="3520">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1593.404" z="1655.864"/>
 			<Orientation y="5.8522"/>
 		</Entity>
-		<Entity uid="3520">
-			<Template>gaia/fauna_shark_bull</Template>
+		<Entity uid="3521">
+			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1573.374" z="967.474"/>
 			<Orientation y="6.1866"/>
 		</Entity>
-		<Entity uid="3521">
+		<Entity uid="3522">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="512.500" z="1549.819"/>
 			<Orientation y="5.1685"/>
 		</Entity>
-		<Entity uid="3522">
+		<Entity uid="3523">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="750.448" z="1916.065"/>
 			<Orientation y="3.8122"/>
 		</Entity>
-		<Entity uid="3523">
+		<Entity uid="3524">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="768.549" z="1917.051"/>
 			<Orientation y="1.6770"/>
 		</Entity>
-		<Entity uid="3524">
+		<Entity uid="3525">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="756.850" z="1904.461"/>
 			<Orientation y="3.8407"/>
 		</Entity>
-		<Entity uid="3525">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+		<Entity uid="3526">
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="1861.718" z="1386.452"/>
 			<Orientation y="3.4941"/>
 		</Entity>
-		<Entity uid="3526">
-			<Template>gaia/fauna_dolphin</Template>
+		<Entity uid="3527">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1183.555" z="736.388"/>
 			<Orientation y="1.4865"/>
 		</Entity>
-		<Entity uid="3527">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1185.681" z="726.140"/>
-			<Orientation y="6.1084"/>
-		</Entity>
 		<Entity uid="3528">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
-			<Position x="1172.240" z="726.883"/>
-			<Orientation y="3.6717"/>
+			<Position x="1629.333" z="592.240"/>
+			<Orientation y="3.3727"/>
 		</Entity>
 		<Entity uid="3529">
-			<Template>gaia/fauna_shark_bull</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1085.907" z="150.629"/>
-			<Orientation y="0.7228"/>
+			<Position x="1980.444" z="887.995"/>
+			<Orientation y="2.7524"/>
 		</Entity>
 		<Entity uid="3530">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1503.367" z="410.675"/>
-			<Orientation y="3.9893"/>
+			<Position x="1973.392" z="874.773"/>
+			<Orientation y="5.7177"/>
 		</Entity>
 		<Entity uid="3531">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1516.386" z="411.957"/>
-			<Orientation y="4.1912"/>
-		</Entity>
-		<Entity uid="3532">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1505.936" z="397.458"/>
-			<Orientation y="5.0936"/>
-		</Entity>
-		<Entity uid="3533">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1168.639" z="477.212"/>
-			<Orientation y="3.3782"/>
-		</Entity>
-		<Entity uid="3534">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1166.357" z="466.357"/>
-			<Orientation y="2.2061"/>
-		</Entity>
-		<Entity uid="3535">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1180.166" z="484.017"/>
-			<Orientation y="1.4705"/>
-		</Entity>
-		<Entity uid="3536">
 			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="1813.943" z="1055.526"/>
+			<Position x="1518.009" z="333.936"/>
+			<Orientation y="0.9054"/>
+		</Entity>
+		<Entity uid="3532">
+			<Template>gaia/fauna_manatee</Template>
+			<Player>0</Player>
+			<Position x="842.357" z="1654.357"/>
+			<Orientation y="2.2061"/>
+		</Entity>
+		<Entity uid="3533">
+			<Template>gaia/fauna_shark_bull</Template>
+			<Player>0</Player>
+			<Position x="1115.617" z="1298.034"/>
+			<Orientation y="3.2230"/>
+		</Entity>
+		<Entity uid="3534">
+			<Template>gaia/fauna_whale_humpback</Template>
+			<Player>0</Player>
+			<Position x="1813.943" z="1555.526"/>
 			<Orientation y="1.8665"/>
 		</Entity>
-		<Entity uid="3537">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+		<Entity uid="3535">
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="253.477" z="1025.514"/>
 			<Orientation y="0.4363"/>
 		</Entity>
-		<Entity uid="3538">
+		<Entity uid="3536">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="726.610" z="432.491"/>
 			<Orientation y="0.2829"/>
 		</Entity>
-		<Entity uid="3539">
+		<Entity uid="3537">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="721.614" z="424.744"/>
 			<Orientation y="3.9848"/>
 		</Entity>
-		<Entity uid="3540">
+		<Entity uid="3538">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="727.625" z="429.147"/>
 			<Orientation y="0.9780"/>
 		</Entity>
-		<Entity uid="3541">
+		<Entity uid="3539">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1427.608" z="1664.830"/>
 			<Orientation y="0.9263"/>
 		</Entity>
-		<Entity uid="3542">
+		<Entity uid="3540">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="1003.682" z="1588.438"/>
 			<Orientation y="1.9462"/>
 		</Entity>
-		<Entity uid="3543">
+		<Entity uid="3541">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1176.071" z="692.044"/>
 			<Orientation y="3.7924"/>
 		</Entity>
-		<Entity uid="3544">
+		<Entity uid="3542">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1155.963" z="688.723"/>
 			<Orientation y="1.7272"/>
 		</Entity>
-		<Entity uid="3545">
+		<Entity uid="3543">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1169.744" z="687.309"/>
 			<Orientation y="1.3529"/>
 		</Entity>
-		<Entity uid="3546">
+		<Entity uid="3544">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1416.094" z="1372.027"/>
 			<Orientation y="6.2831"/>
 		</Entity>
-		<Entity uid="3547">
+		<Entity uid="3545">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1406.593" z="1359.246"/>
 			<Orientation y="1.2423"/>
 		</Entity>
-		<Entity uid="3548">
+		<Entity uid="3546">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1404.861" z="1356.106"/>
 			<Orientation y="4.8437"/>
 		</Entity>
-		<Entity uid="3549">
+		<Entity uid="3547">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="771.637" z="279.919"/>
 			<Orientation y="5.2503"/>
 		</Entity>
-		<Entity uid="3550">
-			<Template>gaia/fauna_dolphin</Template>
+		<Entity uid="3548">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1365.036" z="109.426"/>
 			<Orientation y="2.1383"/>
 		</Entity>
+		<Entity uid="3549">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1549.099" z="1096.623"/>
+			<Orientation y="0.8460"/>
+		</Entity>
+		<Entity uid="3550">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1542.009" z="1108.140"/>
+			<Orientation y="4.2582"/>
+		</Entity>
 		<Entity uid="3551">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1371.011" z="117.073"/>
-			<Orientation y="3.3827"/>
+			<Position x="1527.019" z="1094.148"/>
+			<Orientation y="0.2486"/>
 		</Entity>
 		<Entity uid="3552">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
-			<Position x="1381.993" z="112.957"/>
-			<Orientation y="6.0474"/>
+			<Position x="901.578" z="1673.958"/>
+			<Orientation y="3.7999"/>
 		</Entity>
 		<Entity uid="3553">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="312.007" z="561.578"/>
-			<Orientation y="5.2249"/>
+			<Position x="1164.687" z="117.077"/>
+			<Orientation y="1.3358"/>
 		</Entity>
 		<Entity uid="3554">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="308.514" z="575.347"/>
-			<Orientation y="4.3570"/>
+			<Position x="1134.979" z="1907.417"/>
+			<Orientation y="4.6317"/>
 		</Entity>
 		<Entity uid="3555">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="300.687" z="557.077"/>
-			<Orientation y="1.3358"/>
+			<Position x="1129.326" z="1893.419"/>
+			<Orientation y="3.6743"/>
 		</Entity>
 		<Entity uid="3556">
-			<Template>gaia/fauna_whale_humpback</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="407.938" z="1671.001"/>
-			<Orientation y="5.8314"/>
+			<Position x="1142.833" z="1911.509"/>
+			<Orientation y="2.3961"/>
 		</Entity>
 		<Entity uid="3557">
-			<Template>gaia/fauna_shark_bull</Template>
+			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
-			<Position x="723.147" z="1462.109"/>
-			<Orientation y="6.0399"/>
+			<Position x="440.687" z="1547.114"/>
+			<Orientation y="4.5208"/>
 		</Entity>
 		<Entity uid="3558">
+			<Template>gaia/fauna_shark_bull</Template>
+			<Player>0</Player>
+			<Position x="723.147" z="1490.109"/>
+			<Orientation y="6.0399"/>
+		</Entity>
+		<Entity uid="3559">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1699.981" z="640.584"/>
 			<Orientation y="3.6372"/>
 		</Entity>
-		<Entity uid="3559">
+		<Entity uid="3560">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="808.927" z="1522.989"/>
 			<Orientation y="0.7623"/>
 		</Entity>
-		<Entity uid="3560">
+		<Entity uid="3561">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="823.799" z="1514.720"/>
 			<Orientation y="4.0689"/>
 		</Entity>
-		<Entity uid="3561">
+		<Entity uid="3562">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="824.490" z="1513.672"/>
 			<Orientation y="0.1538"/>
 		</Entity>
-		<Entity uid="3562">
-			<Template>gaia/fauna_whale_humpback</Template>
+		<Entity uid="3563">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="2018.620" z="963.451"/>
 			<Orientation y="4.9143"/>
 		</Entity>
-		<Entity uid="3563">
+		<Entity uid="3564">
 			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="1234.397" z="1947.206"/>
 			<Orientation y="0.3895"/>
 		</Entity>
-		<Entity uid="3564">
+		<Entity uid="3565">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="776.972" z="211.265"/>
 			<Orientation y="2.4163"/>
 		</Entity>
-		<Entity uid="3565">
+		<Entity uid="3566">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1430.547" z="1132.926"/>
 			<Orientation y="0.8583"/>
 		</Entity>
-		<Entity uid="3566">
+		<Entity uid="3567">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1424.387" z="1137.640"/>
 			<Orientation y="5.8333"/>
 		</Entity>
-		<Entity uid="3567">
+		<Entity uid="3568">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1442.766" z="1126.008"/>
 			<Orientation y="3.2670"/>
 		</Entity>
-		<Entity uid="3568">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+		<Entity uid="3569">
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="1467.317" z="662.192"/>
 			<Orientation y="4.1728"/>
 		</Entity>
-		<Entity uid="3569">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+		<Entity uid="3570">
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="992.352" z="1566.659"/>
 			<Orientation y="5.3658"/>
 		</Entity>
-		<Entity uid="3570">
+		<Entity uid="3571">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1229.991" z="488.859"/>
+			<Orientation y="4.6705"/>
+		</Entity>
+		<Entity uid="3572">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1245.264" z="492.874"/>
+			<Orientation y="4.3066"/>
+		</Entity>
+		<Entity uid="3573">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1243.104" z="501.385"/>
+			<Orientation y="3.2021"/>
+		</Entity>
+		<Entity uid="3574">
 			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="1260.263" z="315.596"/>
 			<Orientation y="5.6351"/>
 		</Entity>
-		<Entity uid="3571">
+		<Entity uid="3575">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="789.536" z="581.646"/>
 			<Orientation y="1.8533"/>
 		</Entity>
-		<Entity uid="3572">
+		<Entity uid="3576">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="774.282" z="581.698"/>
 			<Orientation y="6.1351"/>
 		</Entity>
-		<Entity uid="3573">
+		<Entity uid="3577">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="768.500" z="598.521"/>
 			<Orientation y="0.5326"/>
 		</Entity>
-		<Entity uid="3574">
+		<Entity uid="3578">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="1601.039" z="1413.403"/>
 			<Orientation y="1.1796"/>
 		</Entity>
-		<Entity uid="3575">
+		<Entity uid="3579">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="934.767" z="1685.020"/>
 			<Orientation y="1.5723"/>
 		</Entity>
-		<Entity uid="3576">
+		<Entity uid="3580">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="927.564" z="1677.464"/>
 			<Orientation y="0.8629"/>
 		</Entity>
-		<Entity uid="3577">
+		<Entity uid="3581">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="922.973" z="1689.473"/>
 			<Orientation y="3.7762"/>
 		</Entity>
-		<Entity uid="3578">
-			<Template>gaia/fauna_shark_bull</Template>
+		<Entity uid="3582">
+			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1772.589" z="1201.231"/>
 			<Orientation y="4.0868"/>
 		</Entity>
-		<Entity uid="3579">
+		<Entity uid="3583">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1194.288" z="321.316"/>
 			<Orientation y="1.9122"/>
 		</Entity>
-		<Entity uid="3580">
+		<Entity uid="3584">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1191.984" z="330.140"/>
 			<Orientation y="6.0060"/>
 		</Entity>
-		<Entity uid="3581">
+		<Entity uid="3585">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1212.799" z="322.332"/>
 			<Orientation y="4.6489"/>
 		</Entity>
-		<Entity uid="3582">
+		<Entity uid="3586">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1213.035" z="76.830"/>
 			<Orientation y="3.9324"/>
 		</Entity>
-		<Entity uid="3583">
+		<Entity uid="3587">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1210.475" z="87.921"/>
 			<Orientation y="0.5344"/>
 		</Entity>
-		<Entity uid="3584">
+		<Entity uid="3588">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1191.409" z="84.496"/>
 			<Orientation y="0.0878"/>
 		</Entity>
-		<Entity uid="3585">
+		<Entity uid="3589">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1466.992" z="1113.698"/>
 			<Orientation y="3.8883"/>
 		</Entity>
-		<Entity uid="3586">
+		<Entity uid="3590">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1455.950" z="1097.885"/>
 			<Orientation y="0.5047"/>
 		</Entity>
-		<Entity uid="3587">
+		<Entity uid="3591">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1460.451" z="1098.209"/>
 			<Orientation y="3.5277"/>
 		</Entity>
-		<Entity uid="3588">
+		<Entity uid="3592">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="155.383" z="1258.649"/>
 			<Orientation y="0.2678"/>
 		</Entity>
-		<Entity uid="3589">
+		<Entity uid="3593">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="156.481" z="1272.394"/>
 			<Orientation y="3.3005"/>
 		</Entity>
-		<Entity uid="3590">
+		<Entity uid="3594">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="155.926" z="1275.274"/>
 			<Orientation y="4.2049"/>
 		</Entity>
-		<Entity uid="3591">
-			<Template>gaia/fauna_dolphin</Template>
+		<Entity uid="3595">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1006.407" z="1968.569"/>
 			<Orientation y="0.1481"/>
 		</Entity>
-		<Entity uid="3592">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1003.741" z="1957.516"/>
-			<Orientation y="1.2940"/>
-		</Entity>
-		<Entity uid="3593">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1001.132" z="1969.334"/>
-			<Orientation y="5.9123"/>
-		</Entity>
-		<Entity uid="3594">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1571.325" z="636.995"/>
-			<Orientation y="4.7156"/>
-		</Entity>
-		<Entity uid="3595">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1349.649" z="203.079"/>
-			<Orientation y="5.9115"/>
-		</Entity>
 		<Entity uid="3596">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1338.311" z="189.879"/>
-			<Orientation y="3.3133"/>
+			<Position x="1669.132" z="1521.334"/>
+			<Orientation y="5.9123"/>
 		</Entity>
 		<Entity uid="3597">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1344.867" z="189.035"/>
-			<Orientation y="2.7623"/>
+			<Position x="1661.505" z="1525.983"/>
+			<Orientation y="2.2728"/>
 		</Entity>
 		<Entity uid="3598">
-			<Template>gaia/fauna_whale_humpback</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1427.422" z="1038.897"/>
-			<Orientation y="3.1342"/>
+			<Position x="1675.806" z="1507.390"/>
+			<Orientation y="2.4413"/>
 		</Entity>
 		<Entity uid="3599">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
-			<Position x="880.313" z="1926.702"/>
-			<Orientation y="2.6018"/>
+			<Position x="1782.134" z="649.028"/>
+			<Orientation y="2.8875"/>
 		</Entity>
 		<Entity uid="3600">
-			<Template>gaia/fauna_shark_bull</Template>
+			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
-			<Position x="587.292" z="1290.459"/>
-			<Orientation y="2.8415"/>
+			<Position x="812.289" z="1830.267"/>
+			<Orientation y="1.9818"/>
 		</Entity>
 		<Entity uid="3601">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
-			<Position x="1144.465" z="1410.743"/>
-			<Orientation y="3.2734"/>
+			<Position x="800.580" z="310.311"/>
+			<Orientation y="2.0626"/>
 		</Entity>
 		<Entity uid="3602">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1150.007" z="1403.349"/>
-			<Orientation y="5.2929"/>
+			<Position x="1820.551" z="1088.684"/>
+			<Orientation y="3.6906"/>
 		</Entity>
 		<Entity uid="3603">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1148.960" z="1401.988"/>
-			<Orientation y="4.0596"/>
+			<Position x="1827.422" z="1070.897"/>
+			<Orientation y="3.1342"/>
 		</Entity>
 		<Entity uid="3604">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="914.174" z="116.880"/>
-			<Orientation y="1.0632"/>
+			<Position x="1825.184" z="1082.296"/>
+			<Orientation y="2.7000"/>
 		</Entity>
 		<Entity uid="3605">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_manatee</Template>
+			<Player>0</Player>
+			<Position x="1244.313" z="1280.283"/>
+			<Orientation y="2.4326"/>
+		</Entity>
+		<Entity uid="3606">
+			<Template>gaia/fauna_whale_humpback</Template>
+			<Player>0</Player>
+			<Position x="749.449" z="1314.060"/>
+			<Orientation y="4.4946"/>
+		</Entity>
+		<Entity uid="3607">
+			<Template>gaia/fauna_manatee</Template>
+			<Player>0</Player>
+			<Position x="1576.892" z="503.219"/>
+			<Orientation y="0.3522"/>
+		</Entity>
+		<Entity uid="3608">
+			<Template>gaia/fauna_manatee</Template>
+			<Player>0</Player>
+			<Position x="1762.503" z="922.007"/>
+			<Orientation y="1.4003"/>
+		</Entity>
+		<Entity uid="3609">
+			<Template>gaia/fauna_whale_humpback</Template>
+			<Player>0</Player>
+			<Position x="914.174" z="1728.880"/>
+			<Orientation y="1.0632"/>
+		</Entity>
+		<Entity uid="3610">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="857.327" z="33.855"/>
 			<Orientation y="2.7511"/>
 		</Entity>
-		<Entity uid="3606">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="847.899" z="27.606"/>
-			<Orientation y="5.7233"/>
-		</Entity>
-		<Entity uid="3607">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="861.052" z="32.794"/>
-			<Orientation y="5.8641"/>
-		</Entity>
-		<Entity uid="3608">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="697.101" z="356.943"/>
-			<Orientation y="2.5633"/>
-		</Entity>
-		<Entity uid="3609">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="706.311" z="343.411"/>
-			<Orientation y="5.0912"/>
-		</Entity>
-		<Entity uid="3610">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="707.419" z="360.123"/>
-			<Orientation y="1.7956"/>
-		</Entity>
 		<Entity uid="3611">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="694.209" z="370.355"/>
-			<Orientation y="4.6713"/>
+			<Position x="311.861" z="357.052"/>
+			<Orientation y="5.9675"/>
 		</Entity>
 		<Entity uid="3612">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
-			<Position x="682.688" z="359.383"/>
-			<Orientation y="1.6234"/>
+			<Position x="900.123" z="1904.859"/>
+			<Orientation y="5.6016"/>
 		</Entity>
 		<Entity uid="3613">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="685.404" z="380.234"/>
-			<Orientation y="3.7777"/>
+			<Position x="1028.201" z="417.404"/>
+			<Orientation y="5.8208"/>
 		</Entity>
 		<Entity uid="3614">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="905.122" z="1834.774"/>
-			<Orientation y="4.1164"/>
+			<Position x="1036.430" z="412.060"/>
+			<Orientation y="0.7580"/>
 		</Entity>
 		<Entity uid="3615">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="915.516" z="1828.643"/>
-			<Orientation y="3.2374"/>
+			<Position x="1025.122" z="430.774"/>
+			<Orientation y="4.1164"/>
 		</Entity>
 		<Entity uid="3616">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
-			<Position x="905.262" z="1836.943"/>
-			<Orientation y="5.2498"/>
+			<Position x="1418.366" z="393.262"/>
+			<Orientation y="6.0065"/>
 		</Entity>
 		<Entity uid="3617">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1119.483" z="178.941"/>
-			<Orientation y="1.9752"/>
+			<Position x="187.632" z="1143.483"/>
+			<Orientation y="4.4351"/>
 		</Entity>
 		<Entity uid="3618">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1141.849" z="166.521"/>
-			<Orientation y="3.0345"/>
+			<Position x="185.545" z="1165.849"/>
+			<Orientation y="1.1835"/>
 		</Entity>
 		<Entity uid="3619">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1129.022" z="164.658"/>
-			<Orientation y="6.0898"/>
+			<Position x="189.591" z="1153.022"/>
+			<Orientation y="0.6960"/>
 		</Entity>
 		<Entity uid="3620">
-			<Template>gaia/fauna_whale_humpback</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1602.712" z="209.414"/>
-			<Orientation y="0.9536"/>
+			<Position x="1172.336" z="1710.712"/>
+			<Orientation y="2.9881"/>
 		</Entity>
 		<Entity uid="3621">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="196.293" z="1180.877"/>
-			<Orientation y="2.5271"/>
+			<Position x="1161.642" z="1711.935"/>
+			<Orientation y="3.1608"/>
 		</Entity>
 		<Entity uid="3622">
-			<Template>gaia/fauna_shark_bull</Template>
+			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1048.687" z="1734.353"/>
-			<Orientation y="3.8704"/>
+			<Position x="1179.915" z="1703.590"/>
+			<Orientation y="5.9185"/>
 		</Entity>
 		<Entity uid="3623">
+			<Template>gaia/fauna_shark_hammerhead</Template>
+			<Player>0</Player>
+			<Position x="1048.687" z="1414.353"/>
+			<Orientation y="3.8704"/>
+		</Entity>
+		<Entity uid="3624">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="875.891" z="1582.051"/>
 			<Orientation y="2.1611"/>
 		</Entity>
-		<Entity uid="3624">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+		<Entity uid="3625">
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
 			<Position x="803.241" z="177.832"/>
 			<Orientation y="2.5936"/>
 		</Entity>
-		<Entity uid="3625">
-			<Template>gaia/fauna_whale_humpback</Template>
+		<Entity uid="3626">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1625.400" z="1808.104"/>
 			<Orientation y="3.9587"/>
 		</Entity>
-		<Entity uid="3626">
+		<Entity uid="3627">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1557.235" z="1522.204"/>
 			<Orientation y="2.5351"/>
 		</Entity>
-		<Entity uid="3627">
+		<Entity uid="3628">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1569.395" z="1539.811"/>
 			<Orientation y="6.2687"/>
 		</Entity>
-		<Entity uid="3628">
+		<Entity uid="3629">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1566.512" z="1530.843"/>
 			<Orientation y="1.3977"/>
 		</Entity>
-		<Entity uid="3629">
+		<Entity uid="3630">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1098.240" z="784.259"/>
 			<Orientation y="2.2785"/>
 		</Entity>
-		<Entity uid="3630">
+		<Entity uid="3631">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1093.848" z="792.538"/>
 			<Orientation y="1.6896"/>
 		</Entity>
-		<Entity uid="3631">
+		<Entity uid="3632">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1089.777" z="789.045"/>
 			<Orientation y="0.8776"/>
 		</Entity>
-		<Entity uid="3632">
+		<Entity uid="3633">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1057.492" z="517.998"/>
 			<Orientation y="2.9726"/>
 		</Entity>
-		<Entity uid="3633">
+		<Entity uid="3634">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1076.551" z="519.481"/>
 			<Orientation y="5.4457"/>
 		</Entity>
-		<Entity uid="3634">
+		<Entity uid="3635">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1062.474" z="514.786"/>
 			<Orientation y="0.5688"/>
 		</Entity>
-		<Entity uid="3635">
+		<Entity uid="3636">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="1873.869" z="1343.530"/>
 			<Orientation y="2.4123"/>
 		</Entity>
-		<Entity uid="3636">
+		<Entity uid="3637">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1480.251" z="1588.277"/>
 			<Orientation y="4.6049"/>
 		</Entity>
-		<Entity uid="3637">
+		<Entity uid="3638">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1483.793" z="1585.238"/>
 			<Orientation y="0.6833"/>
 		</Entity>
-		<Entity uid="3638">
+		<Entity uid="3639">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1480.802" z="1592.221"/>
 			<Orientation y="6.2720"/>
 		</Entity>
-		<Entity uid="3639">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1540.077" z="1225.806"/>
-			<Orientation y="3.1072"/>
-		</Entity>
 		<Entity uid="3640">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1536.488" z="1222.704"/>
-			<Orientation y="1.2182"/>
+			<Position x="863.293" z="149.444"/>
+			<Orientation y="1.5748"/>
 		</Entity>
 		<Entity uid="3641">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1534.140" z="1230.200"/>
-			<Orientation y="5.2566"/>
+			<Position x="885.469" z="139.389"/>
+			<Orientation y="4.3177"/>
 		</Entity>
 		<Entity uid="3642">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="960.236" z="1916.924"/>
-			<Orientation y="4.8665"/>
+			<Position x="870.668" z="139.552"/>
+			<Orientation y="3.6930"/>
 		</Entity>
 		<Entity uid="3643">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="966.606" z="1935.648"/>
-			<Orientation y="2.4367"/>
+			<Position x="1896.758" z="1005.195"/>
+			<Orientation y="0.0628"/>
 		</Entity>
 		<Entity uid="3644">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="975.631" z="1919.385"/>
-			<Orientation y="4.6356"/>
+			<Position x="1904.389" z="1010.191"/>
+			<Orientation y="1.1713"/>
 		</Entity>
 		<Entity uid="3645">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1900.077" z="1009.806"/>
+			<Orientation y="3.1072"/>
+		</Entity>
+		<Entity uid="3646">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1638.140" z="558.200"/>
+			<Orientation y="5.2566"/>
+		</Entity>
+		<Entity uid="3647">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1656.565" z="550.871"/>
+			<Orientation y="1.2790"/>
+		</Entity>
+		<Entity uid="3648">
+			<Template>gaia/fauna_dolphin</Template>
+			<Player>0</Player>
+			<Position x="1640.236" z="544.924"/>
+			<Orientation y="4.8665"/>
+		</Entity>
+		<Entity uid="3649">
+			<Template>gaia/fauna_manatee</Template>
+			<Player>0</Player>
+			<Position x="1555.631" z="1067.385"/>
+			<Orientation y="4.6356"/>
+		</Entity>
+		<Entity uid="3650">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1139.868" z="1733.477"/>
 			<Orientation y="2.7860"/>
 		</Entity>
-		<Entity uid="3646">
-			<Template>gaia/fauna_whale_humpback</Template>
+		<Entity uid="3651">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1048.389" z="1617.823"/>
 			<Orientation y="3.9273"/>
 		</Entity>
-		<Entity uid="3647">
+		<Entity uid="3652">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="690.592" z="446.437"/>
 			<Orientation y="2.4293"/>
 		</Entity>
-		<Entity uid="3648">
+		<Entity uid="3653">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="702.281" z="443.730"/>
 			<Orientation y="4.2673"/>
 		</Entity>
-		<Entity uid="3649">
+		<Entity uid="3654">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="703.614" z="452.931"/>
 			<Orientation y="5.8469"/>
 		</Entity>
-		<Entity uid="3650">
-			<Template>gaia/fauna_whale_humpback</Template>
+		<Entity uid="3655">
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
 			<Position x="1825.435" z="1593.023"/>
 			<Orientation y="4.5355"/>
 		</Entity>
-		<Entity uid="3651">
+		<Entity uid="3656">
 			<Template>gaia/fauna_shark_bull</Template>
 			<Player>0</Player>
 			<Position x="1858.799" z="564.151"/>
 			<Orientation y="5.0880"/>
 		</Entity>
-		<Entity uid="3652">
+		<Entity uid="3657">
 			<Template>gaia/fauna_shark_hammerhead</Template>
 			<Player>0</Player>
 			<Position x="1416.698" z="381.425"/>
 			<Orientation y="5.1996"/>
 		</Entity>
-		<Entity uid="3653">
+		<Entity uid="3658">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1349.629" z="1875.987"/>
 			<Orientation y="5.9623"/>
 		</Entity>
-		<Entity uid="3654">
+		<Entity uid="3659">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1362.921" z="1896.059"/>
 			<Orientation y="4.9883"/>
 		</Entity>
-		<Entity uid="3655">
+		<Entity uid="3660">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="1346.253" z="1888.929"/>
 			<Orientation y="4.8766"/>
 		</Entity>
-		<Entity uid="3656">
+		<Entity uid="3661">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="243.838" z="599.698"/>
 			<Orientation y="4.9656"/>
 		</Entity>
-		<Entity uid="3657">
+		<Entity uid="3662">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="240.003" z="580.861"/>
 			<Orientation y="1.7989"/>
 		</Entity>
-		<Entity uid="3658">
+		<Entity uid="3663">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
 			<Position x="240.271" z="586.264"/>
 			<Orientation y="4.7305"/>
 		</Entity>
-		<Entity uid="3659">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1814.804" z="1545.663"/>
-			<Orientation y="5.1662"/>
-		</Entity>
-		<Entity uid="3660">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1816.368" z="1533.314"/>
-			<Orientation y="2.1840"/>
-		</Entity>
-		<Entity uid="3661">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1816.047" z="1542.440"/>
-			<Orientation y="3.2566"/>
-		</Entity>
-		<Entity uid="3662">
-			<Template>gaia/fauna_shark_bull</Template>
-			<Player>0</Player>
-			<Position x="804.951" z="1507.276"/>
-			<Orientation y="0.4111"/>
-		</Entity>
-		<Entity uid="3663">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="1984.579" z="1036.538"/>
-			<Orientation y="0.6166"/>
-		</Entity>
 		<Entity uid="3664">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_manatee</Template>
 			<Player>0</Player>
-			<Position x="1980.317" z="1024.112"/>
-			<Orientation y="4.4257"/>
+			<Position x="1574.220" z="1548.428"/>
+			<Orientation y="4.6148"/>
 		</Entity>
 		<Entity uid="3665">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="1984.031" z="1022.618"/>
-			<Orientation y="1.0760"/>
+			<Position x="1553.663" z="409.733"/>
+			<Orientation y="2.7144"/>
 		</Entity>
 		<Entity uid="3666">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="832.058" z="284.712"/>
-			<Orientation y="5.1951"/>
+			<Position x="1541.314" z="398.342"/>
+			<Orientation y="2.6302"/>
 		</Entity>
 		<Entity uid="3667">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="834.808" z="286.032"/>
-			<Orientation y="4.5498"/>
+			<Position x="1550.440" z="402.439"/>
+			<Orientation y="2.9117"/>
 		</Entity>
 		<Entity uid="3668">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="829.525" z="286.102"/>
-			<Orientation y="2.2986"/>
+			<Position x="779.276" z="375.570"/>
+			<Orientation y="5.1872"/>
 		</Entity>
 		<Entity uid="3669">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="874.963" z="1462.849"/>
-			<Orientation y="2.9442"/>
+			<Position x="778.040" z="388.286"/>
+			<Orientation y="5.3408"/>
 		</Entity>
 		<Entity uid="3670">
 			<Template>gaia/fauna_dolphin</Template>
 			<Player>0</Player>
-			<Position x="892.962" z="1457.453"/>
-			<Orientation y="4.2117"/>
+			<Position x="788.894" z="375.628"/>
+			<Orientation y="0.9364"/>
 		</Entity>
 		<Entity uid="3671">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="874.927" z="1462.059"/>
-			<Orientation y="1.3317"/>
+			<Position x="1988.031" z="898.618"/>
+			<Orientation y="1.0760"/>
 		</Entity>
 		<Entity uid="3672">
-			<Template>gaia/fauna_shark_hammerhead</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="358.792" z="1357.414"/>
-			<Orientation y="2.0332"/>
+			<Position x="1446.545" z="286.602"/>
+			<Orientation y="1.6473"/>
 		</Entity>
 		<Entity uid="3673">
-			<Template>gaia/fauna_dolphin</Template>
+			<Template>gaia/fauna_whale_humpback</Template>
 			<Player>0</Player>
-			<Position x="827.991" z="1597.107"/>
-			<Orientation y="2.5654"/>
-		</Entity>
-		<Entity uid="3674">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="824.982" z="1579.865"/>
-			<Orientation y="5.5198"/>
-		</Entity>
-		<Entity uid="3675">
-			<Template>gaia/fauna_dolphin</Template>
-			<Player>0</Player>
-			<Position x="814.385" z="1596.821"/>
-			<Orientation y="5.6201"/>
+			<Position x="1807.168" z="648.953"/>
+			<Orientation y="3.6804"/>
 		</Entity>
 	</Entities>
 	<Paths/>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_walrus">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>18</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="6.3" depth="7.5"/>
+    <Height>4.3</Height>
+  </Footprint>
+  <Health>
+    <Max>200</Max>
+  </Health>
+  <Identity>
+    <GenericName>Southern Elephant Seal Bull</GenericName>
+    <SpecificName>Mirounga leonina</SpecificName>
+    <Icon>gaia/fauna_elephant_seal.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>400</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>5.3</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/elephant_seal.xml</Actor>
+  </VisualActor>
+</Entity>

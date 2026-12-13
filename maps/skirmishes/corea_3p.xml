@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Korean peninsula of the Three Kingdoms, Goguryeo, Baekje and Silla. Pine and oak mountains over narrow valleys of rice; the Amur tiger and leopard hunt deer and boars.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Coreia (3)",
   "PlayerData": [

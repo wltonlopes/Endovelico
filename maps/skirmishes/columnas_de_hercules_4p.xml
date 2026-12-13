@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Pillars of Hercules, gate between the Inner Sea and the Ocean. Turdetanian and Phoenician cities watch the strait from Iberia, Mauri kingdoms from Africa. Barbary macaques and lions live on one shore, lynxes and Iberian boars on the other; dolphins and tuna cross between them.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Columnas de Hércules (4)",
   "PlayerData": [

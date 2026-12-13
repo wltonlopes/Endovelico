@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_gazelle">
+  <Footprint>
+    <Square width="2.2" depth="4.6"/>
+    <Height>4.5</Height>
+  </Footprint>
+  <Health>
+    <Max>40</Max>
+  </Health>
+  <Identity>
+    <GenericName>Southern Ostrich</GenericName>
+    <SpecificName>Struthio camelus australis</SpecificName>
+    <Icon>gaia/fauna_ostrich_south.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>200</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>5.5</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/ostrich_south.xml</Actor>
+  </VisualActor>
+</Entity>

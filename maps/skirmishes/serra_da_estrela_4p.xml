@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The Mons Herminius, highest range of Lusitania and refuge of Viriathus. Pine and oak forests climb from the montado to the bare granite plateau where snow lies in winter. Roe deer, boars, wolves and the Cantabrian bear live in its valleys.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Serra da Estrela (4)",
   "PlayerData": [

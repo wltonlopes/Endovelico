@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_fox_red">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>3</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="1.1" depth="2.2"/>
+    <Height>1.0</Height>
+  </Footprint>
+  <Health>
+    <Max>15</Max>
+  </Health>
+  <Identity>
+    <GenericName>American Badger</GenericName>
+    <SpecificName>Taxidea taxus</SpecificName>
+    <Icon>gaia/fauna_badger_american.png</Icon>
+  </Identity>
+  <StatusBars>
+    <HeightOffset>2.0</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/badger_american.xml</Actor>
+  </VisualActor>
+</Entity>

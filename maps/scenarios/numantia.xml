@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "134-133 BC. After twenty years of war, the Celtiberian city of Numantia still defies Rome. Scipio Aemilianus has ringed the hill with nine kilometres of walls, towers and seven camps, and blocked the Douro. Numantia must break the siege or endure; Rome must starve it into surrender.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": true,
   "Name": "Siege of Numantia",
   "PlayerData": [

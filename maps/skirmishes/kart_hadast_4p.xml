@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The land of Carthage: the gulf of Tunis, the Cap Bon and the wheat fields of the Bagradas valley. Olive groves and fig trees, Numidian horsemen in the hills, and the North African elephants that Carthage trained for war.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Kart-Hadasht (4)",
   "PlayerData": [

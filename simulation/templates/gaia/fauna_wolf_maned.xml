@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_fox_red">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>6</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="1.1" depth="3.2"/>
+    <Height>2.5</Height>
+  </Footprint>
+  <Health>
+    <Max>30</Max>
+  </Health>
+  <Identity>
+    <GenericName>Maned Wolf</GenericName>
+    <SpecificName>Chrysocyon brachyurus</SpecificName>
+    <Icon>gaia/fauna_wolf_maned.png</Icon>
+  </Identity>
+  <StatusBars>
+    <HeightOffset>3.5</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/wolf_maned.xml</Actor>
+  </VisualActor>
+</Entity>

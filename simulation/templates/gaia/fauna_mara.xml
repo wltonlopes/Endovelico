@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="0.8" depth="1.4"/>
+    <Height>1.2</Height>
+  </Footprint>
+  <Health>
+    <Max>6</Max>
+  </Health>
+  <Identity>
+    <GenericName>Patagonian Mara</GenericName>
+    <SpecificName>Dolichotis patagonum</SpecificName>
+    <Icon>gaia/fauna_mara.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>50</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>2.2</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/mara.xml</Actor>
+  </VisualActor>
+</Entity>

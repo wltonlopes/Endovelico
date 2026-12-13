@@ -214,7 +214,8 @@ _SAVANNA_BASE = dict(
 B["sahel"] = dict(_SAVANNA_BASE,
 	base=mix(("savanna_grass_b", 3), ("savanna_dirt_a", 2), ("savanna_shrubs_b", 2), ("savanna_dirt_plants_cracked", 1)),
 	trees=[T("acacia", 4), T("baobab", 2), T("palm_doum", 2), T("bush_badlands", 2)], forest_density=0.1, scatter=0.008, dry=True,
-	fauna=[F("gazelle", 5, 3), F("topi", 3, 3), F("ostrich", 2, 3), F("giraffe", 2, 2), F("warthog", 2, 2), F("guineafowl", 2, 3),
+	fauna=[F("gazelle", 5, 3), F("topi", 3, 3), F("ostrich", 2, 3), F("ostrich_female", 1, 3), F("giraffe", 2, 2),
+		F("warthog", 2, 2), F("guineafowl", 2, 3),
 		F("crane_crowned", 1, 2), F("elephant_african_bush", 1, 2), F("hyena", 1, 1), F("cheetah", 1, 1), F("lion", 1, 2)],
 	colour=(186, 164, 100))
 B["sahel_wetland"] = dict(_SAVANNA_BASE,
@@ -252,7 +253,7 @@ B["east_african_savanna"] = dict(_SAVANNA_BASE,
 	base=mix(("savanna_grass_a", 3), ("savanna_grass_b", 2), ("savanna_dirt_a_red", 1), ("savanna_shrubs_a", 2)),
 	trees=[T("acacia", 4), T("acacia_large", 2), T("baobab", 1), T("bush_badlands", 2)], forest_density=0.12, scatter=0.008,
 	fauna=[F("wildebeest", 5, 3), F("zebra", 4, 3), F("topi", 2, 3), F("eland", 2, 3), F("giraffe", 2, 2), F("warthog", 2, 2),
-		F("buffalo_cape", 2, 3), F("ostrich", 1, 3), F("baboon", 1, 3), F("rhinoceros_white", 1, 1),
+		F("buffalo_cape", 2, 3), F("ostrich", 1, 3), F("ostrich_female", 1, 3), F("baboon", 1, 3), F("rhinoceros_white", 1, 1),
 		F("elephant_african_bush", 1, 2), F("hyena", 1, 2), F("cheetah", 1, 1), F("leopard", 1, 1), F("lion", 1, 2)],
 	colour=(170, 160, 92))
 B["lake_forest"] = dict(B["african_rainforest"],
@@ -264,7 +265,8 @@ B["lake_forest"] = dict(B["african_rainforest"],
 B["kalahari"] = dict(_SAVANNA_BASE,
 	base=mix(("savanna_dirt_a", 2), ("savanna_grass_b", 3), ("savanna_sand_dunes_100", 1), ("savanna_dirt_rocks_a", 1)),
 	trees=[T("acacia", 4), T("bush_badlands", 3), T("baobab_3_mature", 1)], forest_density=0.07, scatter=0.006, dry=True,
-	fauna=[F("oryx", 5, 3), F("gazelle", 3, 3), F("wildebeest", 2, 3), F("eland", 2, 3), F("ostrich", 2, 3), F("meerkat", 1, 3),
+	fauna=[F("oryx", 5, 3), F("gazelle", 3, 3), F("wildebeest", 2, 3), F("eland", 2, 3), F("ostrich_south", 2, 3),
+		F("ostrich_south_female", 1, 3), F("meerkat", 1, 3),
 		F("aardvark", 1, 1), F("porcupine_crested", 1, 1), F("hyena", 1, 1), F("cheetah", 1, 1), F("lion", 1, 2)],
 	colour=(196, 172, 110))
 B["okavango"] = dict(_SAVANNA_BASE,
@@ -273,12 +275,14 @@ B["okavango"] = dict(_SAVANNA_BASE,
 	scatter=0.012, decor=[A("props/flora/papyrus", 3), A("props/flora/reeds_a", 2), A("props/flora/grass_tropic_field_tall", 3)],
 	fauna=[F("buffalo_cape", 3, 3), F("kudu", 2, 3), F("zebra", 2, 3), F("wildebeest", 2, 3), F("hippopotamus", 2, 2),
 		F("crocodile_nile", 2, 2), F("elephant_african_bush", 2, 2), F("giraffe", 1, 2), F("baboon", 1, 3), F("warthog", 1, 2),
+		F("ostrich_south", 1, 3),
 		F("crane_crowned", 1, 2), F("marabou", 1, 2), F("wild_dog_african", 1, 2), F("leopard", 1, 1), F("lion", 1, 2)],
 	colour=(110, 140, 70))
 B["afar"] = dict(B["desert"],
 	base=mix(("savanna_dirt_rocks_b", 2), ("desert_dirt_rocks_1", 2), ("savanna_dirt_b", 2), ("desert_grass_a_stones", 1)),
 	cliff="savanna_cliff_b", trees=[T("acacia", 4), T("bush_badlands", 3), T("palm_doum", 1)], forest_density=0.05,
-	fauna=[F("gazelle", 4, 3), F("oryx", 2, 3), F("ostrich", 2, 3), F("kudu", 1, 3), F("wild_ass_european", 2, 3),
+	fauna=[F("gazelle", 4, 3), F("oryx", 2, 3), F("ostrich", 2, 3), F("ostrich_female", 1, 3), F("kudu", 1, 3),
+		F("wild_ass_european", 2, 3),
 		F("baboon", 1, 3), F("hyena", 1, 1), F("cheetah", 1, 1), F("lion", 1, 1)], colour=(190, 164, 116))
 B["ethiopian_highland"] = dict(_SAVANNA_BASE,
 	base=mix(("alpine_grass_d", 2), ("savanna_grass_a", 2), ("steppe_grass_dirt_66", 2), ("alpine_grass_rocky", 1)),
@@ -459,6 +463,43 @@ B["lanka_dry"] = dict(B["indochina_dry"],
 	fauna=[F("deer", 5, 3), F("buffalo_cape", 1, 3), F("boar", 2, 3), F("peacock", 2, 2), F("chicken", 2, 3),
 		F("elephant_asian", 2, 2), F("crocodile_nile", 1, 1), F("monitor_nile", 1, 1), F("bear_black", 1, 1),
 		F("leopard", 1, 1)])
+# Saurashtra and the lands around it (Gujarat, Kutch, Sindh): dry thorn scrub and grasslands, the teak
+# forest of Gir (last home of the Asiatic lion), the Thar desert, the Indus delta and the mangroves of
+# the gulfs. Stand-ins: deer = chital, gazelle = chinkara and blackbuck, wild ass = the khur of the Rann,
+# crocodile = mugger, goat = Sindh ibex.
+B["kathiawar"] = dict(B["indochina_dry"],
+	base=mix(("india_grass_dirt_01", 3), ("savanna_grass_b", 2), ("india_dirt_01", 2), ("savanna_shrubs_b", 1)),
+	trees=[T("acacia", 4), T("palm_palmyra", 2), T("banyan", 1), T("teak", 1), T("bush_badlands", 2)],
+	forest_density=0.15, scatter=0.01,
+	decor=[A("props/flora/grass_savanna", 3), A("props/flora/bush_dry_a", 2), A("props/flora/grass_tropical", 2)],
+	fauna=[F("gazelle", 5, 3), F("deer", 3, 3), F("boar", 2, 3), F("peacock", 2, 2), F("wild_ass_european", 1, 3),
+		F("hyena", 1, 1), F("wolf", 1, 2), F("leopard", 1, 1), F("lion", 1, 2)], colour=(170, 156, 96))
+B["gir_forest"] = dict(B["indochina_dry"],
+	trees=[T("teak", 5), T("banyan", 2), T("acacia", 2), T("bamboo", 1), T("palm_palmyra", 1)], forest_density=0.5,
+	fauna=[F("deer", 5, 3), F("boar", 3, 3), F("gazelle", 1, 3), F("peacock", 2, 2), F("crocodile_nile", 1, 1),
+		F("hyena", 1, 1), F("leopard", 1, 1), F("lion", 2, 2)], colour=(112, 124, 62))
+B["gujarat_plain"] = dict(B["indochina_dry"],
+	trees=[T("teak", 3), T("banyan", 2), T("palm_palmyra", 2), T("acacia", 2), T("bamboo", 1)], forest_density=0.3,
+	fauna=[F("deer", 4, 3), F("gazelle", 3, 3), F("boar", 3, 3), F("peacock", 2, 2), F("crocodile_nile", 1, 1),
+		F("wolf", 1, 2), F("hyena", 1, 1), F("leopard", 1, 1), F("tiger", 1, 1)], colour=(130, 140, 70))
+B["thar"] = dict(B["desert"],
+	base=mix(("desert_sand_dunes_50", 2), ("desert_grass_a_sand", 2), ("desert_sand_scrub", 3), ("desert_dirt_rocks_2", 1)),
+	trees=[T("acacia", 3), T("bush_badlands", 3), T("date_palm", 1)], forest_density=0.05, scatter=0.004,
+	fauna=[F("gazelle", 5, 3), F("wild_ass_european", 3, 3), F("camel", 1, 2), F("peacock", 1, 2), F("fox_red", 1, 1),
+		F("wolf", 1, 2), F("hyena", 1, 1)], colour=(204, 178, 124))
+B["kirthar"] = dict(B["thar"],
+	base=mix(("desert_dirt_rocks_2", 3), ("desert_grass_a_stones", 2), ("desert_rough", 2), ("desert_dirt_rough", 1)),
+	cliff="desert_cliff_4", trees=[T("acacia", 2), T("bush_badlands", 3), T("juniper_prickly", 1)], forest_density=0.06,
+	fauna=[F("goat", 4, 3), F("gazelle", 3, 3), F("wild_ass_european", 1, 3), F("wolf", 1, 2), F("hyena", 1, 1),
+		F("leopard", 1, 1)], colour=(176, 150, 112))
+B["indus_delta"] = dict(B["asian_wetland"],
+	base=mix(("india_grass_mud_01", 3), ("tropic_grass_c", 2), ("india_grass_01", 2), ("tropic_mud_a", 1)),
+	trees=[T("tamarix", 3), T("palm_palmyra", 2), T("acacia", 1), T("bush_tropic", 2)], forest_density=0.2,
+	fauna=[F("deer", 3, 3), F("boar", 3, 3), F("flamingo_greater", 3, 3), F("mallard", 2, 3), F("egret_little", 2, 2),
+		F("heron_gray", 1, 1), F("crocodile_nile", 2, 2), F("otter", 1, 1)], colour=(110, 132, 76))
+B["kutch_mangrove"] = dict(B["asian_mangrove"],
+	fauna=[F("flamingo_greater", 4, 3), F("egret_little", 2, 2), F("heron_gray", 1, 1), F("deer", 1, 3),
+		F("monitor_nile", 1, 1), F("crocodile_nile", 1, 1)])
 
 # ---- North America
 B["eastern_forest"] = dict(
@@ -467,36 +508,37 @@ B["eastern_forest"] = dict(
 	trees=[T("oak", 4), T("maple", 3), T("euro_beech", 2), T("pine", 2), T("bush_temperate", 1)],
 	forest_density=0.65, scatter=0.02, fruit="gaia/fruit/berry_03", reeds="actor|props/flora/cattails.xml",
 	decor=[A("props/flora/ferns", 2), A("props/flora/bush_tempe_me_lush", 3), A("props/flora/grass_soft_large_tall", 2)],
-	fauna=[F("deer_white_tailed", 5, 3), F("turkey", 3, 3), F("deer_red", 1, 3), F("bison", 1, 3), F("bison_female", 1, 3),
-		F("raccoon", 1, 1), F("opossum", 1, 1), F("skunk", 1, 1), F("fox_gray", 1, 1), F("beaver_eurasian", 1, 1),
-		F("bear_black", 1, 1), F("wolf", 1, 2), F("puma", 1, 1)],
+	fauna=[F("deer_white_tailed", 5, 3), F("turkey", 3, 3), F("wapiti", 1, 3), F("wapiti_female", 1, 3), F("bison", 1, 3),
+		F("bison_female", 1, 3), F("raccoon", 1, 1), F("opossum", 1, 1), F("skunk", 1, 1), F("fox_gray", 1, 1),
+		F("beaver_eurasian", 1, 1), F("bobcat", 1, 1), F("bear_black", 1, 1), F("wolf", 1, 2), F("puma", 1, 1)],
 	stone="gaia/rock/temperate_large", metal="gaia/ore/temperate_large", colour=(70, 118, 62))
 B["appalachian_high"] = dict(B["eastern_forest"],
 	base=mix(("alpine_grass_b", 2), ("temperate_grass_dirt_03", 2), ("new_alpine_grass_mossy", 2), ("alpine_forrestfloor", 1)),
 	forest="alpine_forrestfloor", trees=[T("fir", 4), T("pine", 2), T("euro_birch", 2), T("maple", 1)],
-	fauna=[F("deer_white_tailed", 4, 3), F("deer_red", 2, 3), F("turkey", 2, 3), F("bear_black", 1, 1), F("wolf", 1, 2),
-		F("puma", 1, 1)], colour=(62, 104, 64))
+	fauna=[F("deer_white_tailed", 4, 3), F("wapiti", 2, 3), F("wapiti_female", 1, 3), F("turkey", 2, 3), F("bobcat", 1, 1),
+		F("bear_black", 1, 1), F("wolf", 1, 2), F("puma", 1, 1)], colour=(62, 104, 64))
 B["great_lakes_forest"] = dict(B["eastern_forest"],
 	trees=[T("maple", 3), T("oak", 2), T("euro_birch", 2), T("pine", 3), T("fir", 2)],
-	fauna=[F("deer_white_tailed", 5, 3), F("moose", 2, 2), F("turkey", 2, 3), F("caribou", 1, 3), F("beaver_eurasian", 2, 1),
-		F("goose_greylag", 1, 3), F("raccoon", 1, 1), F("otter", 1, 1), F("fox_red", 1, 1), F("bear_black", 1, 1),
-		F("wolf", 1, 2)])
+	fauna=[F("deer_white_tailed", 5, 3), F("moose", 2, 2), F("turkey", 2, 3), F("wapiti", 1, 3), F("caribou", 1, 3),
+		F("beaver_eurasian", 2, 1), F("goose_greylag", 1, 3), F("raccoon", 1, 1), F("otter", 1, 1), F("fox_red", 1, 1),
+		F("bobcat", 1, 1), F("wolverine", 1, 1), F("bear_black", 1, 1), F("wolf", 1, 2)])
 B["north_woods"] = dict(B["boreal"],
 	fauna=[F("caribou", 4, 3), F("caribou_female", 2, 3), F("moose", 2, 2), F("deer_white_tailed", 2, 3), F("beaver_eurasian", 1, 1),
-		F("otter", 1, 1), F("bear_black", 1, 1), F("wolf", 2, 2)])
+		F("otter", 1, 1), F("wolverine", 1, 1), F("bear_black", 1, 1), F("wolf", 2, 2)])
 B["prairie"] = dict(B["pontic_steppe"],
 	base=mix(("steppe_grass_green_a", 3), ("temperate_grass_04", 2), ("steppe_grass_c", 2), ("steppe_grass_a", 1)),
 	trees=[T("bush_temperate", 3), T("oak", 1), T("poplar", 2)], dry=False,
 	decor=[A("props/flora/grass_steppe_field_tall", 4), A("props/flora/grass_field_flowering_tall", 2)],
-	fauna=[F("bison", 6, 3), F("bison_female", 4, 3), F("deer_white_tailed", 3, 3), F("turkey", 1, 3), F("coyote", 1, 2),
-		F("skunk", 1, 1), F("wolf", 2, 2)], colour=(130, 150, 80))
+	fauna=[F("bison", 6, 3), F("bison_female", 4, 3), F("pronghorn", 3, 3), F("pronghorn_female", 2, 3),
+		F("deer_white_tailed", 3, 3), F("wapiti", 1, 3), F("prairie_dog", 2, 3), F("turkey", 1, 3), F("coyote", 1, 2),
+		F("badger_american", 1, 1), F("skunk", 1, 1), F("wolf", 2, 2)], colour=(130, 150, 80))
 B["gulf_coast"] = dict(B["eastern_forest"],
 	base=mix(("temperate_grass_01", 3), ("savanna_grass_a_wetseason", 2), ("temp_grass_wet", 2), ("tropic_grass_c", 1)),
 	trees=[T("pine_maritime", 4), T("oak", 2), T("cypress_wild", 2), T("medit_fan_palm", 2), T("bush_tropic", 1)],
 	forest_density=0.45, fruit="gaia/fruit/berry_03", reeds="actor|props/flora/reeds_pond_lush_b.xml",
 	fauna=[F("deer_white_tailed", 5, 3), F("turkey", 3, 3), F("bison", 1, 3), F("raccoon", 1, 1), F("opossum", 1, 1),
-		F("fox_gray", 1, 1), F("crocodile_american", 2, 2), F("bear_black", 1, 1), F("wolf", 1, 2), F("puma", 1, 1)],
-	colour=(92, 128, 68))
+		F("fox_gray", 1, 1), F("crocodile_american", 2, 2), F("bobcat", 1, 1), F("bear_black", 1, 1), F("wolf", 1, 2),
+		F("puma", 1, 1)], colour=(92, 128, 68))
 B["everglades"] = dict(B["gulf_coast"],
 	base=mix(("tropic_swamp_a", 2), ("savanna_grass_a_wetseason", 3), ("tropic_grass_c", 2), ("temp_grass_wet", 1)),
 	forest="tropic_plants", trees=[T("cypress_wild", 3), T("mangrove", 3), T("medit_fan_palm", 2), T("palm_tropical", 1)],
@@ -509,20 +551,23 @@ B["california_oak"] = dict(
 	trees=[T("oak", 3), T("oak_holly", 3), T("bush_mediterranean", 3), T("pine", 1)], forest_density=0.25, scatter=0.014,
 	fruit="gaia/fruit/berry_04", reeds="actor|props/flora/reeds_pond_lush_a.xml",
 	decor=[A("props/flora/bush_medit_me_dry", 3), A("props/flora/grass_soft_dry_large", 3), A("geology/stone_granite_small", 1)],
-	fauna=[F("deer_white_tailed_02", 4, 3), F("deer_red", 3, 3), F("turkey", 1, 3), F("fox_gray", 1, 1), F("skunk", 1, 1),
-		F("raccoon", 1, 1), F("coyote", 1, 2), F("bear_brown", 1, 1), F("puma", 1, 1)],
+	fauna=[F("deer_white_tailed_02", 4, 3), F("wapiti", 2, 3), F("wapiti_female", 2, 3), F("pronghorn", 1, 3), F("turkey", 1, 3),
+		F("fox_gray", 1, 1), F("skunk", 1, 1), F("raccoon", 1, 1), F("badger_american", 1, 1), F("bobcat", 1, 1),
+		F("coyote", 1, 2), F("bear_brown", 1, 1), F("puma", 1, 1)],
 	stone="gaia/rock/mediterranean_large", metal="gaia/ore/mediterranean_large", colour=(160, 150, 92))
 B["pacific_conifer"] = dict(B["eastern_forest"],
 	base=mix(("alpine_grass_b_wild", 2), ("temperate_grass_dirt_03", 2), ("temperate_forestfloor_01", 1), ("temp_grass_mossy", 2)),
 	forest="temp_forestfloor_pine", trees=[T("fir", 4), T("pine", 3), T("pine_w", 2), T("oak", 1)], forest_density=0.65,
-	fauna=[F("deer_white_tailed_02", 4, 3), F("deer_red", 3, 3), F("raccoon", 1, 1), F("skunk", 1, 1), F("bear_black", 1, 1),
-		F("bear_brown", 1, 1), F("wolf", 1, 2), F("puma", 1, 1)], colour=(56, 98, 60))
+	fauna=[F("deer_white_tailed_02", 4, 3), F("wapiti", 2, 3), F("wapiti_female", 1, 3), F("raccoon", 1, 1), F("skunk", 1, 1),
+		F("bobcat", 1, 1), F("wolverine", 1, 1), F("bear_black", 1, 1), F("bear_brown", 1, 1), F("wolf", 1, 2), F("puma", 1, 1)],
+	colour=(56, 98, 60))
 B["great_basin"] = dict(B["desert"],
 	base=mix(("desert_grass_a", 3), ("desert_sand_scrub", 2), ("steppe_dirt_b", 2), ("desert_dirt_rocks_1", 1)),
 	cliff="desert_cliff_badlands", trees=[T("juniper_prickly", 3), T("bush_badlands", 3), T("pine", 1)], forest_density=0.08,
 	fruit="gaia/fruit/berry_04",
-	fauna=[F("deer_white_tailed_02", 4, 3), F("sheep", 2, 3), F("coyote", 1, 2), F("fox_gray", 1, 1), F("skunk", 1, 1),
-		F("snake", 1, 1), F("puma", 1, 1)], colour=(186, 168, 124))
+	fauna=[F("deer_white_tailed_02", 4, 3), F("pronghorn", 3, 3), F("pronghorn_female", 2, 3), F("bighorn", 2, 3),
+		F("bighorn_female", 1, 3), F("prairie_dog", 1, 3), F("coyote", 1, 2), F("fox_gray", 1, 1), F("skunk", 1, 1),
+		F("badger_american", 1, 1), F("snake", 1, 1), F("bobcat", 1, 1), F("puma", 1, 1)], colour=(186, 168, 124))
 B["colorado_plateau"] = dict(B["great_basin"],
 	base=mix(("desert_dirt_badlands", 2), ("desert_grass_a_stones", 2), ("savanna_dirt_rocks_a_red", 2), ("desert_sand_scrub", 2)),
 	cliff="desert_cliff_badlands_3", trees=[T("juniper_prickly", 4), T("pine", 1), T("bush_badlands", 3)], forest_density=0.12,
@@ -531,26 +576,28 @@ B["ponderosa"] = dict(B["great_basin"],
 	base=mix(("steppe_grass_dirt_66", 2), ("temperate_grass_dirt_03", 2), ("alpine_grass_d", 2), ("desert_grass_a", 1)),
 	forest="temp_forestfloor_pine", trees=[T("pine", 5), T("pine_w", 2), T("juniper_prickly", 1)], forest_density=0.45,
 	dry=False,
-	fauna=[F("deer_white_tailed_02", 4, 3), F("deer_red", 3, 3), F("turkey", 2, 3), F("bear_black", 1, 1), F("puma", 1, 1),
-		F("wolf", 1, 2)], colour=(96, 118, 74))
+	fauna=[F("deer_white_tailed_02", 4, 3), F("wapiti", 2, 3), F("wapiti_female", 2, 3), F("turkey", 2, 3), F("bighorn", 1, 3),
+		F("bobcat", 1, 1), F("bear_black", 1, 1), F("puma", 1, 1), F("wolf", 1, 2)], colour=(96, 118, 74))
 B["sonoran"] = dict(B["desert"],
 	base=mix(("desert_sand_scrub", 3), ("desert_dirt_rocks_3_scrub", 2), ("desert_plants_a", 2), ("desert_dirt_rough_2", 1)),
 	cliff="desert_cliff_badlands_2",
 	trees=[T("flora_cactus_stenocerus_large", 3), T("flora_cactus_stenocerus_small", 3), T("acacia", 2), T("bush_badlands", 2)],
 	forest_density=0.1, scatter=0.01, fruit="gaia/fruit/berry_04",
 	decor=[A("props/flora/bush_desert_a", 3), A("props/flora/plant_desert_a", 2), A("geology/stone_desert_med", 1)],
-	fauna=[F("deer_white_tailed_02", 3, 3), F("peccary", 3, 3), F("sheep", 1, 3), F("coyote", 1, 2), F("coati", 1, 2),
-		F("fox_gray", 1, 1), F("snake", 1, 1), F("puma", 1, 1), F("jaguar", 1, 1)], colour=(196, 170, 118))
+	fauna=[F("deer_white_tailed_02", 3, 3), F("peccary", 3, 3), F("quail_gambel", 2, 3), F("quail_gambel_female", 1, 3),
+		F("pronghorn", 1, 3), F("bighorn", 1, 3), F("coyote", 1, 2), F("coati", 1, 2), F("fox_gray", 1, 1),
+		F("badger_american", 1, 1), F("snake", 1, 1), F("bobcat", 1, 1), F("puma", 1, 1), F("jaguar", 1, 1)],
+	colour=(196, 170, 118))
 B["sierra_madre"] = dict(B["ponderosa"],
 	trees=[T("pine", 4), T("oak", 3), T("juniper_prickly", 1)],
 	fauna=[F("deer_white_tailed", 4, 3), F("turkey", 2, 3), F("peccary", 2, 3), F("coati", 1, 2), F("squirrel", 1, 1),
-		F("bear_black", 1, 1), F("puma", 1, 1), F("jaguar", 1, 1)])
+		F("bobcat", 1, 1), F("bear_black", 1, 1), F("puma", 1, 1), F("jaguar", 1, 1)])
 
 # ---- Mesoamerica and the Caribbean
 _MAYA = [F("brocket_yucatan", 3, 2), F("deer_white_tailed", 4, 3), F("peccary", 3, 3), F("turkey", 2, 3), F("curassow", 1, 2),
 	F("chachalaca", 1, 3), F("guan_crested", 1, 2), F("monkey_spider", 1, 3), F("monkey_howler", 1, 3), F("coati", 1, 3),
 	F("tapir", 1, 1), F("iguana_green", 1, 1), F("basilisk", 1, 1), F("opossum", 1, 1), F("tamandua", 1, 1),
-	F("boa_constrictor", 1, 1), F("ocelot", 1, 1), F("puma", 1, 1), F("jaguar", 1, 1)]
+	F("boa_constrictor", 1, 1), F("armadillo", 1, 1), F("ocelot", 1, 1), F("puma", 1, 1), F("jaguar", 1, 1)]
 B["maya_forest"] = dict(base.REGIONS["varzea_forest"],
 	base=mix(("tropic_grass_plants", 3), ("tropic_dirt_b_plants", 2), ("tropic_grass_a", 2), ("tropic_plants_b", 1)),
 	forest="tropic_forestfloor_a",
@@ -574,53 +621,58 @@ B["pine_oak_highland"] = dict(B["sierra_madre"],
 		F("squirrel", 1, 1), F("coyote", 1, 2), F("puma", 1, 1)])
 B["antilles"] = dict(B["maya_forest"],
 	trees=[T("tropic_rainforest", 3), T("palm_royal", 3), T("palm_tropical", 2), T("bush_tropic", 2)], forest_density=0.55,
-	fauna=[F("paca", 4, 2), F("iguana_green", 3, 1), F("dog_native_american_02", 1, 2), F("chachalaca", 1, 3),
-		F("crocodile_american", 1, 1), F("boa_constrictor", 1, 1)])
+	fauna=[F("hutia", 4, 3), F("agouti", 2, 2), F("iguana_green", 3, 1), F("dog_aon", 1, 2), F("solenodon", 1, 1),
+		F("monkey_antillothrix", 1, 3), F("galliwasp_giant", 1, 1), F("crocodile_american", 1, 1), F("boa_constrictor", 1, 1)])
 B["antilles_dry"] = dict(B["antilles"],
 	base=mix(("tropic_dirt_a_plants", 2), ("savanna_grass_a", 2), ("tropic_grass_c", 3), ("tropic_beach_dry_plants", 1)),
 	trees=[T("bush_tropic", 3), T("palm_tropical", 3), T("acacia", 1), T("flora_cactus_stenocerus_small", 1)], forest_density=0.25,
-	fauna=[F("paca", 3, 2), F("iguana_green", 3, 1), F("flamingo_greater", 2, 3), F("crocodile_american", 1, 1)],
+	fauna=[F("hutia", 3, 3), F("iguana_green", 3, 1), F("flamingo_greater", 2, 3), F("solenodon", 1, 1),
+		F("galliwasp_giant", 1, 1), F("crocodile_american", 1, 1)],
 	colour=(130, 140, 80))
 
 # ---- South America
 B["pantanal"] = dict(base.REGIONS["campos"],
 	fauna=[F("deer_white_tailed", 4, 3), F("peccary", 3, 3), F("rhea", 2, 3), F("caiman", 4, 2), F("tapir_lowland", 1, 1),
 		F("otter_tropical", 1, 2), F("anteater_02", 1, 1), F("tinamou", 2, 3), F("curassow", 1, 2), F("stork_white", 1, 2),
-		F("turtle_tracaja", 1, 1), F("monkey_howler", 1, 3), F("tapeti", 1, 2), F("jaguar_02", 1, 1)])
+		F("turtle_tracaja", 1, 1), F("monkey_howler", 1, 3), F("tapeti", 1, 2), F("capybara", 4, 3), F("jabiru", 2, 2),
+		F("armadillo", 1, 1), F("wolf_maned", 1, 1), F("jaguar_02", 1, 1)])
 B["pantanal_forest"] = dict(base.REGIONS["varzea_forest"],
 	fauna=[F("peccary", 4, 3), F("brocket_red", 2, 2), F("tapir_lowland", 2, 1), F("monkey_howler", 2, 3), F("coati", 2, 3),
-		F("curassow", 1, 2), F("tamandua", 1, 1), F("boa_constrictor", 1, 1), F("ocelot", 1, 1), F("jaguar_02", 1, 1)])
+		F("curassow", 1, 2), F("tamandua", 1, 1), F("capybara", 1, 3), F("coendou", 1, 1), F("boa_constrictor", 1, 1),
+		F("ocelot", 1, 1), F("jaguar_02", 1, 1)])
 B["cerrado"] = dict(base.REGIONS["campos"],
 	base=mix(("savanna_grass_a", 3), ("savanna_dirt_a_red", 1), ("savanna_shrubs_a", 2), ("savanna_grass_b", 2)),
 	forest="savanna_forestfloor_b_red", cliff="savanna_cliff_a_red",
 	trees=[T("acacia", 2), T("bush_tropic", 3), T("palm_tropical", 1), T("baobab_2_young", 1)], forest_density=0.2,
 	fauna=[F("rhea", 4, 3), F("deer_white_tailed", 3, 3), F("anteater_02", 1, 1), F("tinamou", 2, 3), F("peccary", 2, 3),
-		F("tapeti", 1, 2), F("puma", 1, 1)], colour=(150, 140, 80))
+		F("tapeti", 1, 2), F("armadillo", 1, 1), F("wolf_maned", 2, 1), F("puma", 1, 1)], colour=(150, 140, 80))
 B["puna"] = dict(
 	base=mix(("steppe_grass_b", 3), ("alpine_grass_d", 2), ("steppe_grass_dirt_66", 2), ("alpine_grass_rocky", 1)),
 	forest="steppe_grass_c", shore="steppe_river_rocks", beach="steppe_river_rocks_wet", cliff="alpine_cliff_b",
 	trees=[T("bush_steppe_01", 3), T("bush_steppe_02", 2), T("podocarpus_lambertii", 1)], forest_density=0.06, scatter=0.004,
 	fruit="gaia/fruit/berry_02", reeds="actor|props/flora/reeds_pond_dry.xml", dry=True, no_seal=True,
 	decor=[A("props/flora/grass_steppe_field_tall", 3), A("props/flora/grass_soft_dry_tuft_a", 3), A("geology/stone_granite_small", 1)],
-	fauna=[F("guanaco", 5, 3), F("llama", 3, 3), F("rhea", 2, 3), F("tinamou", 2, 3), F("deer_white_tailed", 1, 3),
-		F("flamingo_greater", 2, 3), F("skunk", 1, 1), F("fox_gray", 1, 1), F("puma", 1, 1)],
+	fauna=[F("guanaco", 5, 3), F("llama", 3, 3), F("rhea_puna", 3, 3), F("tinamou", 2, 3), F("deer_white_tailed", 1, 3),
+		F("viscacha", 2, 2), F("chinchilla", 1, 2), F("goose_andean", 2, 3), F("flamingo_greater", 2, 3), F("skunk", 1, 1),
+		F("fox_culpeo", 1, 1), F("fox_gray", 1, 1), F("puma", 1, 1)],
 	stone="gaia/rock/alpine_large", metal="gaia/ore/alpine_large", colour=(150, 144, 100))
 B["coastal_desert"] = dict(B["desert"],
 	base=mix(("desert_sand_smooth_b", 3), ("desert_dirt_rocks_1", 2), ("desert_sand_stones", 2), ("desert_pebbles_rough", 1)),
 	trees=[T("bush_badlands", 2), T("acacia", 1)], forest_density=0.02, scatter=0.001, no_seal=False,
-	fauna=[F("guanaco", 4, 3), F("tinamou", 1, 3), F("fox_gray", 1, 1)], colour=(204, 184, 140))
+	fauna=[F("guanaco", 4, 3), F("tinamou", 1, 3), F("fox_culpeo", 1, 1), F("fox_gray", 1, 1)], colour=(204, 184, 140))
 B["andean_valley"] = dict(B["nile"],
 	base=mix(("medit_grass_field", 2), ("desert_grass_a", 2), ("temperate_grass_dirt_02", 2), ("medit_grass_wild", 1)),
 	forest="medit_grass_wild", cliff="desert_cliff_badlands",
 	trees=[T("acacia", 2), T("palm_tropical", 1), T("bush_mediterranean", 3), T("podocarpus_lambertii", 1)],
 	fruit="gaia/fruit/berry_04", reeds="actor|props/flora/reeds_pond_lush_a.xml",
 	decor=[A("props/flora/grass_field_lush_tall", 2), A("props/flora/reeds_a", 2), A("props/flora/bush_medit_me", 2)],
-	fauna=[F("deer_white_tailed", 3, 3), F("llama", 3, 3), F("guanaco", 2, 3), F("tinamou", 2, 3), F("dog_native_american_02", 1, 2),
-		F("skunk", 1, 1), F("puma", 1, 1)], colour=(120, 140, 80))
+	fauna=[F("deer_white_tailed", 3, 3), F("llama", 3, 3), F("guanaco", 2, 3), F("tinamou", 2, 3), F("guinea_pig", 2, 2),
+		F("viscacha", 1, 2), F("dog_native_american_02", 1, 2), F("skunk", 1, 1), F("fox_culpeo", 1, 1),
+		F("bear_spectacled", 1, 1), F("puma", 1, 1)], colour=(120, 140, 80))
 B["yungas"] = dict(base.REGIONS["varzea_forest"],
 	trees=[T("tropic_rainforest", 4), T("podocarpus_lambertii", 2), T("palm_tropical", 1), T("strangler", 1), T("bush_tropic", 2)],
 	fauna=[F("brocket_red", 3, 2), F("peccary", 3, 3), F("tapir_lowland", 1, 1), F("monkey_howler", 2, 3), F("coati", 2, 3),
-		F("guan_crested", 1, 2), F("bear_black", 1, 1), F("jaguar_02", 1, 1), F("puma", 1, 1)])
+		F("guan_crested", 1, 2), F("coendou", 1, 1), F("bear_spectacled", 1, 1), F("jaguar_02", 1, 1), F("puma", 1, 1)])
 
 # ---- Atlantic islands
 B["canary_dry"] = dict(
@@ -736,7 +788,9 @@ CLIMATE = {
 # Seas: fauna (template, weight, kind), fish near and far from the coast, seals.
 SEAS = {
 	"north_atlantic": dict(deep="temp_sea_rocks", fauna=[F("orca", 1, 2), F("whale_humpback", 1, 1), F("whale_fin", 1, 1), F("dolphin", 2, 3)],
-		fish=["gaia/fish/generic", "gaia/fish/generic"], seal="gaia/fauna_seal_harbor"),
+		fish=["gaia/fish/generic", "gaia/fish/generic"],
+		# The great auk bred on the rocky shores of the whole North Atlantic until modern times.
+		seal=["gaia/fauna_seal_harbor", "gaia/fauna_seal_harbor", "gaia/fauna_auk_great"]),
 	"baltic": dict(deep="temp_sea_rocks", fauna=[F("dolphin", 1, 2)], fish=["gaia/fish/generic", "gaia/fish/generic"],
 		seal="gaia/fauna_seal_harbor", offshore=30),
 	"medit": dict(deep="medit_sea_depths", fauna=[F("dolphin", 3, 3), F("whale_fin", 1, 1)], fish=["gaia/fish/generic", "gaia/fish/tuna"],
@@ -750,8 +804,16 @@ SEAS = {
 		F("dolphin", 2, 3), F("shark", 1, 1)], fish=["gaia/fish/generic", "gaia/fish/tuna"], seal="gaia/fauna_seal_harbor"),
 	"east_asia": dict(deep="temp_sea_rocks", fauna=[F("dolphin", 2, 3), F("whale_fin", 1, 1), F("whale_humpback", 1, 1)],
 		fish=["gaia/fish/generic", "gaia/fish/tuna"], seal="gaia/fauna_seal_harbor"),
-	"gulf": dict(deep="tropic_ocean_depths", fauna=[F("dolphin", 3, 3), F("shark_bull", 1, 1), F("shark_hammerhead", 1, 1)],
+	"gulf": dict(deep="tropic_ocean_depths", fauna=[F("dolphin", 3, 3), F("manatee", 2, 1), F("shark_bull", 1, 1),
+		F("shark_hammerhead", 1, 1)],
 		fish=["gaia/fish/generic", "gaia/fish/tuna"], seal=None),
+	# Caribbean: the tropical sea with manatees (not in the Asian seas, where the sea cow is the dugong).
+	"caribbean": dict(deep="tropic_ocean_depths", fauna=[F("dolphin", 3, 3), F("manatee", 2, 1), F("whale_humpback", 1, 1),
+		F("shark_hammerhead", 1, 1), F("shark_bull", 1, 1)], fish=["gaia/fish/generic", "gaia/fish/tuna"], seal=None),
+	# Pacific coast of South America (Humboldt current): sea lions on the beaches, no harbour seals.
+	"south_pacific": dict(deep="steppe_river_rocks_wet", fauna=[F("whale_humpback", 1, 1), F("whale_fin", 1, 1), F("orca", 1, 2),
+		F("dolphin", 2, 3)], fish=["gaia/fish/generic", "gaia/fish/tuna"],
+		seal=["gaia/fauna_sea_lion", "gaia/fauna_sea_lion_female", "gaia/fauna_sea_lion_female"]),
 	"lake": dict(deep="steppe_river_rocks_wet", fauna=[], fish=["gaia/fish/generic", "gaia/fish/generic"], seal=None),
 	"tropical_lake": dict(deep="savanna_riparian_wet", fauna=[], fish=["gaia/fish/tilapia", "gaia/fish/tilapia"], seal=None),
 	"baikal": dict(deep="steppe_river_rocks_wet", fauna=[], fish=["gaia/fish/generic", "gaia/fish/generic"],
@@ -788,8 +850,10 @@ HL_CENTRAL_ASIA = [F("goat", 3, 3), F("marmot_alpine", 2, 2), F("deer_red", 2, 3
 HL_EAST_ASIA = [F("goat", 3, 3), F("deer", 2, 3), F("bear_black", 1, 1)]
 HL_TROPIC_ASIA = [F("deer", 3, 3), F("boar", 2, 3), F("bear_black", 1, 1), F("leopard", 1, 1)]
 HL_PHILIPPINES = [F("deer", 3, 3), F("boar", 3, 3), F("macaque_barbary", 1, 3)]
-HL_NORTH_AMERICA = [F("deer_red", 3, 3), F("sheep", 3, 3), F("bear_brown", 1, 1), F("puma", 1, 1)]
-HL_ANDES = [F("guanaco", 4, 3), F("llama", 2, 3), F("puma", 1, 1)]
+HL_NORTH_AMERICA = [F("wapiti", 3, 3), F("bighorn", 3, 3), F("bighorn_female", 2, 3), F("wolverine", 1, 1),
+	F("bear_brown", 1, 1), F("puma", 1, 1)]
+HL_ANDES = [F("guanaco", 4, 3), F("llama", 2, 3), F("viscacha", 2, 2), F("puma", 1, 1)]
+HL_GUJARAT = [F("goat", 3, 3), F("gazelle", 2, 3), F("wolf", 1, 2), F("leopard", 1, 1)]
 HL_MESOAMERICA = [F("deer_white_tailed", 3, 3), F("turkey", 2, 3), F("puma", 1, 1)]
 HL_AFRICA = [F("goat", 3, 3), F("baboon", 3, 3), F("leopard", 1, 1)]
 
@@ -1035,6 +1099,20 @@ MAPS = {
 		"Java and the southern coast of Borneo, lands of volcanoes and rice terraces. Javan tigers, leopards "
 		"and black panthers, banteng, deer and peafowl in the forests.",
 		snow=(95, 95), animal=S + "chicken", highland=HL_TROPIC_ASIA),
+	"saurasthra": M("Saurasthra (Gujarat)", "Saurashtra", "savanna", "tropical",
+		zones("kathiawar",
+			("gujarat_plain", where(lambda x, z, e: x > 410)),
+			("thar", where(lambda x, z, e: (z > 330) & (x > 270))),
+			("kirthar", where(lambda x, z, e: (x < 140) & (z > 290))),
+			("gir_forest", where(lambda x, z, e: (x > 230) & (x < 380) & (z < 140))),
+			("indus_delta", lambda x, z, e, ctx: (x > 120) & (x < 290) & (z > 240) & (ctx["land_distance"] < 24)),
+			("kutch_mangrove", sea_coast(10))),
+		"Saurashtra and the lands around the gulfs of Kutch and Khambhat: the Harappan ports of Lothal and "
+		"Dholavira, the rock edicts of Ashoka at Girnar, the Western Satraps and the kings of Valabhi. Dry thorn "
+		"scrub and grasslands with chinkara, blackbuck and chital; the teak forest of Gir, the last home of the "
+		"Asiatic lion; the Thar desert and the wild asses of the Rann; flamingos in the Indus delta and the "
+		"mangroves of the gulfs.",
+		snow=(95, 95), animal=S + "peacock", highland=HL_GUJARAT),
 	"filipinas": M("Filipinas", "Filipinas", "tropical", "tropical",
 		zones("philippines",
 			("palawan", where(lambda x, z, e: (x < 215) & (z < 275))),
@@ -1089,17 +1167,17 @@ MAPS = {
 		"tall rainforest in the south. Ocellated turkeys, brocket deer, peccaries, monkeys and jaguars, "
 		"and flamingos on the lagoons.",
 		snow=(95, 95), animal=S + "turkey", highland=HL_MESOAMERICA),
-	"istmo_centroamericano": M("Istmo centroamericano", "Istmo Centro-Americano", "tropical", "tropical",
+	"istmo_centroamericano": M("Istmo centroamericano", "Istmo Centro-Americano", "tropical", "caribbean",
 		zones("central_american_forest", ("pine_oak_highland", above(22)), ("maya_coast", sea_coast(12))),
 		"The Central American isthmus between two oceans: volcanoes, cloud forests and rainforests, land of "
 		"the Maya, the Lenca and the Chibcha. Tapirs, monkeys, jaguars and crocodiles.",
 		snow=(95, 95), animal=S + "curassow", highland=HL_MESOAMERICA),
-	"antillas_mayores_1": M("Antillas Mayores 1", "Antilhas Maiores I", "tropical", "tropical",
+	"antillas_mayores_1": M("Antillas Mayores 1", "Antilhas Maiores I", "tropical", "caribbean",
 		zones("antilles", ("antilles_dry", lambda x, z, e, c: e < 4), ("maya_coast", sea_coast(8))),
 		"Hispaniola, Puerto Rico and Jamaica, the islands of the Taíno caciques. Royal palms and rainforest, "
 		"hutias, iguanas and crocodiles; the canoes of the Taíno and the Kalinago cross the straits.",
 		snow=(95, 95), animal=S + "iguana_green", highland=HL_MESOAMERICA),
-	"antillas_mayores_2": M("Antillas Mayores 2", "Antilhas Maiores II", "tropical", "tropical",
+	"antillas_mayores_2": M("Antillas Mayores 2", "Antilhas Maiores II", "tropical", "caribbean",
 		zones("antilles", ("antilles_dry", lambda x, z, e, c: e < 4), ("maya_coast", sea_coast(8))),
 		"Cuba, Jamaica and the windward coast of Hispaniola, land of the Taíno and of the older Guanahatabey. "
 		"Savannas, rainforest and mangroves, hutias, iguanas, Cuban crocodiles and flamingos.",
@@ -1116,7 +1194,7 @@ MAPS = {
 		"Lake Titicaca on the Altiplano, birthplace of Tiwanaku and of the Inca legends. Cold grasslands of "
 		"ichu where llamas, vicuñas and rheas graze, Andean flamingos on the shores and snowy peaks around.",
 		snow=(118, 118), animal=S + "tinamou", highland=HL_ANDES),
-	"chala": M("Chala ", "Chala", "desert", "pacific",
+	"chala": M("Chala ", "Chala", "desert", "south_pacific",
 		with_crest(zones("coastal_desert", ("andean_valley", near_water(60)), ("puna", above(38)),
 			("yungas", lambda x, z, e, c: ~west_of_crest(14)(x, z, e, c) & (e < 38)))),
 		"The Chala, the desert coast of Peru, cut by green river valleys of Nazca, Paracas and Moche farmers. "

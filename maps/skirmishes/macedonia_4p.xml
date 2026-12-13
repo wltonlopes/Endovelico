@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "Macedonia, Thessaly and Chalcidice: the plains of the kings, the forests that built their fleets and Mount Olympus. Herodotus tells of the lions that attacked Xerxes' camels here; bears, wolves, aurochs and red deer roam the mountains.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Macedônia (4)",
   "PlayerData": [

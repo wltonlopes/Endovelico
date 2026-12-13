@@ -40,7 +40,9 @@
 {
   "CircularMap": true,
   "Description": "The amber coast of the Baltic: the forests of the Aesti and Venedi in the south, the rocky shores of Scandinavia in the north. Elk, wisent and aurochs in the forests, reindeer in the north, seals on the skerries.",
-  "Keywords": [],
+  "Keywords": [
+    "geographic"
+  ],
   "LockTeams": false,
   "Name": "Báltico (5)",
   "PlayerData": [

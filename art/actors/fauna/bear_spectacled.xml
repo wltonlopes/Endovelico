@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant file="fauna/bear_spectacled.xml" name="Base">
+      <mesh>skeletal/fauna/bear_spectacled.pmd</mesh>
+    </variant>
+  </group>
+  <group>
+    <variant name="bear_spectacled" frequency="1">
+      <textures>
+        <texture file="skeletal/fauna/bear_spectacled.png" name="baseTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>basic_trans.xml</material>
+</actor>

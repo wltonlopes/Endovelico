@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_walrus">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>10</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="5.7" depth="6.9"/>
+    <Height>3.5</Height>
+  </Footprint>
+  <Health>
+    <Max>120</Max>
+  </Health>
+  <Identity>
+    <GenericName>Southern Elephant Seal Cow</GenericName>
+    <SpecificName>Mirounga leonina</SpecificName>
+    <Icon>gaia/fauna_elephant_seal_female.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>300</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>4.5</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/elephant_seal_female.xml</Actor>
+  </VisualActor>
+</Entity>
