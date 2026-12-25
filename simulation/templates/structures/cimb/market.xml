@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_economic_market">
+  <Footprint replace="">
+    <Square width="28.0" depth="28.0" />
+    <Height>13.2</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cimb</Civ>
+    <SpecificName>Kaupōną</SpecificName>
+    <GenericName>Market</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="27.0" depth="27.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cimbri/market.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/support_trader
+    </Entities>
+  </Trainer>
+</Entity>

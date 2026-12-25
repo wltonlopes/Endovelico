@@ -14,7 +14,7 @@
     <Classes datatype="tokens">CivSpecific</Classes>
     <VisibleClasses datatype="tokens">Promontory</VisibleClasses>
     <Icon>structures/fortress.png</Icon>
-    <Tooltip>Train the warband (Wēnyos) and ships. Coastal stronghold of a chieftain.</Tooltip>
+    <Tooltip>Build on a shoreline. Train the warband (Wēnyos), women, livestock and ships. Coastal stronghold of a chieftain.</Tooltip>
     <Requirements>
       <Techs datatype="tokens">phase_town</Techs>
     </Requirements>
@@ -25,8 +25,12 @@
   <Trainer>
     <BatchTimeModifier>0.8</BatchTimeModifier>
     <Entities datatype="tokens" replace="">
+      units/{civ}/support_female_citizen
       units/{civ}/infantry_maceman_b
       units/{civ}/cavalry_swordsman_b
+      gaia/fauna_cattle_cow_trainable
+      gaia/fauna_sheep_trainable
+      gaia/fauna_pig_trainable
       units/{civ}/ship_fishing
       units/{civ}/ship_merchant
       units/{civ}/ship_arrow
@@ -37,9 +41,15 @@
     <Range>40</Range>
   </Vision>
   <BuildRestrictions>
+    <Territory>own ally neutral</Territory>
     <PlacementType>shore</PlacementType>
     <Category>Dock</Category>
   </BuildRestrictions>
+  <Position>
+    <Floating>true</Floating>
+    <FloatDepth>0.0</FloatDepth>
+  </Position>
+  <TerritoryDecay disable="" />
   <Footprint replace="">
     <Square width="28.5" depth="28.0" />
     <Height>13.8</Height>

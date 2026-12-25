@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_special">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <stone>200</stone>
+      <metal>200</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>2000</Max>
+  </Health>
+  <Identity>
+    <Classes datatype="tokens">CivSpecific</Classes>
+    <VisibleClasses datatype="tokens">-City Town GreatHall</VisibleClasses>
+    <Icon>structures/hall.png</Icon>
+    <Tooltip>Train Champions and the Prophetess.</Tooltip>
+    <Requirements>
+      <Techs datatype="tokens">-phase_city phase_town</Techs>
+    </Requirements>
+    <Civ>cher</Civ>
+    <GenericName>Communal House</GenericName>
+    <SpecificName>Hallą</SpecificName>
+  </Identity>
+  <Trainer>
+    <BatchTimeModifier>0.8</BatchTimeModifier>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/champion_infantry_swordsman
+      units/{civ}/champion_infantry_javelineer
+      units/{civ}/champion_infantry_trumpeter
+      units/{civ}/champion_healer
+      units/{civ}/champion_cavalry_axeman
+    </Entities>
+  </Trainer>
+  <ProductionQueue />
+  <Vision>
+    <Range>40</Range>
+  </Vision>
+  <Footprint replace="">
+    <Square width="16.0" depth="25.5" />
+    <Height>10.3</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="15.0" depth="24.5" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cherusci/great_hall.xml</Actor>
+    <FoundationActor>structures/fndn_4x6.xml</FoundationActor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_special">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <wood>300</wood>
+      <stone>100</stone>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>2000</Max>
+  </Health>
+  <Identity>
+    <Classes datatype="tokens">CivSpecific</Classes>
+    <VisibleClasses datatype="tokens">-City Town Village</VisibleClasses>
+    <Icon>structures/military_settlement.png</Icon>
+    <Tooltip>Train the auxiliary raiders of the Suebi.</Tooltip>
+    <Requirements>
+      <Techs datatype="tokens">-phase_city phase_town</Techs>
+    </Requirements>
+    <Civ>sueb</Civ>
+    <GenericName>Germanic Village</GenericName>
+    <SpecificName>Wīhsą</SpecificName>
+  </Identity>
+  <Trainer>
+    <BatchTimeModifier>0.8</BatchTimeModifier>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/infantry_maceman_b
+      units/{civ}/infantry_slinger_b
+      units/{civ}/infantry_harii_b
+      units/{civ}/infantry_pikeman_b
+    </Entities>
+  </Trainer>
+  <ProductionQueue />
+  <Vision>
+    <Range>40</Range>
+  </Vision>
+  <Footprint replace="">
+    <Square width="21.5" depth="22.0" />
+    <Height>9.0</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="20.5" depth="21.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/suebi/village.xml</Actor>
+    <FoundationActor>structures/fndn_5x6.xml</FoundationActor>
+  </VisualActor>
+</Entity>

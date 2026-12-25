@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_economic_market">
+  <Footprint replace="">
+    <Square width="20.5" depth="22.0" />
+    <Height>10.3</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Kaupôsbōþlą</SpecificName>
+    <GenericName>Market</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="19.5" depth="21.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cherusci/market.xml</Actor>
+    <FoundationActor>structures/fndn_5x6.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/support_trader
+    </Entities>
+  </Trainer>
+</Entity>

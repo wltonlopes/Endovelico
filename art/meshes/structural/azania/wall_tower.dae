@@ -91,12 +91,6 @@
   </library_geometries>
   <library_visual_scenes>
     <visual_scene id="Scene" name="Scene">
-      <node id="prop_projectile" name="prop_projectile" type="NODE">
-        <matrix sid="transform">1 0 0 -0.0241065 0 1 0 0.0570271 0 0 1 19.35616 0 0 0 1</matrix>
-      </node>
-      <node id="prop_garrisoned" name="prop_garrisoned" type="NODE">
-        <matrix sid="transform">1 0 0 -0.0241065 0 1 0 0.0570271 0 0 1 2 0 0 0 1</matrix>
-      </node>
       <node id="wall_tower" name="wall_tower" type="NODE">
         <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
         <instance_geometry url="#Esfera_568-mesh" name="wall_tower">
@@ -109,6 +103,12 @@
             </technique_common>
           </bind_material>
         </instance_geometry>
+        <node id="prop_projectile" name="prop_projectile" type="NODE">
+          <matrix sid="transform">1 0 0 -0.0241065 0 1 0 0.0570271 0 0 1 19.35616 0 0 0 1</matrix>
+        </node>
+        <node id="prop_garrisoned" name="prop_garrisoned" type="NODE">
+          <matrix sid="transform">1 0 0 -0.0241065 0 1 0 0.0570271 0 0 1 16.4 0 0 0 1</matrix>
+        </node>
       </node>
     </visual_scene>
   </library_visual_scenes>

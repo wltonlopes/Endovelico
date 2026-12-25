@@ -24,7 +24,18 @@
             "Type": "peace"
         }
     ],
-    "CivBonuses": [],
+    "CivBonuses": [
+        {
+            "Name": "Cuneus",
+            "History": "The Germanic tribes charged in a wedge, with kinsmen side by side.",
+            "Description": "The first strike of a soldier in formation against each enemy deals +15% damage."
+        },
+        {
+            "Name": "Nigra Scuta, Tincta Corpora",
+            "History": "The Harii blackened their shields, dyed their bodies and chose dark nights for battle.",
+            "Description": "Enemy units near the Harii −50% vision range."
+        }
+    ],
     "CivChoices": [
         "civ_choices/sueb/ariovistus",
         "civ_choices/sueb/arminius",
@@ -59,17 +70,15 @@
         }
     ],
     "AINames": [
-        "Divico",
-        "Ambiorix",
         "Ariovistus",
-        "Cassivellaunus",
-        "Liscus",
-        "Valetiacos",
-        "Asterix",
-        "Acichorius",
-        "Cerethrius",
-        "Bolgios",
-        "Deiotarus"
+        "Cimberius",
+        "Nasua",
+        "Maroboduus",
+        "Catualda",
+        "Vannius",
+        "Sido",
+        "Vangio",
+        "Masyos"
     ],
     "SkirmishReplacements": {
         "skirmish/units/default_cavalry": "units/sueb/cavalry_scout",

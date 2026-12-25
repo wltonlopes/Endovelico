@@ -1,0 +1,97 @@
+{
+	"Code": "cimb",
+	"Culture": [
+		"germ"
+	],
+	"Region": [
+		"Europe"
+	],
+	"Music": [
+		{
+			"File": "A_Brothers_Revenge.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Northern_Frontier.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "As_Seasons_Change.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Epitaph.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Whistler.ogg",
+			"Type": "peace"
+		}
+	],
+	"CivBonuses": [
+		{
+			"Name": "Furor Teutonicus",
+			"History": "The onslaught of the Cimbri and the Teutones terrified the Roman legions.",
+			"Description": "The first strike of a Champion against each enemy deals +15% damage."
+		},
+		{
+			"Name": "Spirit of the Women",
+			"History": "The women stood on the wagons behind the battle line and urged on the warriors.",
+			"Description": "Soldiers near women +10% attack damage."
+		}
+	],
+	"WallSets": [
+		"structures/wallset_palisade",
+		"structures/cimb/wallset_stone"
+	],
+	"StartEntities": [
+		{
+			"Template": "structures/cimb/civil_centre"
+		},
+		{
+			"Template": "units/cimb/support_female_citizen",
+			"Count": 4
+		},
+		{
+			"Template": "units/cimb/infantry_spearman_b",
+			"Count": 2
+		},
+		{
+			"Template": "units/cimb/infantry_javelineer_b",
+			"Count": 2
+		},
+		{
+			"Template": "units/cimb/cavalry_javelineer_b"
+		},
+		{
+			"Template": "units/cimb/support_wagon"
+		}
+	],
+	"AINames": [
+		"Boiorix",
+		"Lugius",
+		"Claodicus",
+		"Caesorix",
+		"Teutobod",
+		"Divico",
+		"Oenomaus",
+		"Castus",
+		"Gannicus",
+		"Ambiorix",
+		"Indutiomarus"
+	],
+	"SkirmishReplacements": {
+		"skirmish/units/default_infantry_melee_b": "units/cimb/infantry_spearman_b",
+		"skirmish/units/default_infantry_ranged_b": "units/cimb/infantry_javelineer_b",
+		"skirmish/units/default_cavalry": "units/cimb/cavalry_javelineer_b",
+		"skirmish/structures/default_house_10": "structures/cimb/house",
+		"skirmish/structures/default_house_5": "structures/cimb/house",
+		"skirmish/structures/default_defense_tower": "structures/{civ}/defense_tower",
+		"skirmish/structures/default_wall_long": "structures/cimb/wall_long",
+		"skirmish/structures/default_wall_medium": "structures/cimb/wall_medium",
+		"skirmish/structures/default_wall_short": "structures/cimb/wall_short",
+		"skirmish/structures/default_wall_tower": "structures/cimb/wall_tower",
+		"skirmish/structures/default_wall_gate": "structures/cimb/wall_gate"
+	},
+	"SelectableInGameSetup": true
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_defensive_wall_short">
+  <Footprint replace="">
+    <Square width="12.0" depth="6.5" />
+    <Height>13.2</Height>
+  </Footprint>
+  <Identity>
+    <Civ>cimb</Civ>
+    <SpecificName>Garðr</SpecificName>
+    <GenericName>Wooden Wall</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="11.5" depth="6.0" />
+  </Obstruction>
+  <StatusBars>
+    <HeightOffset>14.2</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>structures/cimbri/wall_short.xml</Actor>
+  </VisualActor>
+  <WallPiece>
+    <Length>11.6</Length>
+  </WallPiece>
+</Entity>

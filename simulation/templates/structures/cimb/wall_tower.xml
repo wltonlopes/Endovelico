@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_defensive_wall_tower">
+  <Footprint replace="">
+    <Square width="6.5" depth="7.0" />
+    <Height>19.3</Height>
+  </Footprint>
+  <Identity>
+    <Civ>cimb</Civ>
+    <SpecificName>Warða</SpecificName>
+    <GenericName>Wall Tower</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="6.0" depth="6.5" />
+  </Obstruction>
+  <StatusBars>
+    <HeightOffset>20.3</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>structures/cimbri/wall_tower.xml</Actor>
+    <FoundationActor>structures/fndn_2x2.xml</FoundationActor>
+  </VisualActor>
+  <WallPiece>
+    <Length>5.9</Length>
+  </WallPiece>
+</Entity>

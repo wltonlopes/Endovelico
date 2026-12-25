@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="0.8" depth="1.0"/>
+    <Height>1.3</Height>
+  </Footprint>
+  <Health>
+    <Max>3</Max>
+  </Health>
+  <Identity>
+    <GenericName>Tibetan Snowcock</GenericName>
+    <SpecificName>Tetraogallus tibetanus</SpecificName>
+    <Icon>gaia/fauna_snowcock_tibetan.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>30</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>2.3</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/snowcock_tibetan.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,12 @@
+{
+	"type": "global",
+	"affects": [
+		"Unit"
+	],
+	"affectedPlayers": [
+		"MutualAlly"
+	],
+	"modifications": [],
+	"auraName": "Suebian Confederation",
+	"auraDescription": "Units −5% training time for each Civic Center you own (up to −40%)."
+}

@@ -2,13 +2,13 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/chibchas/wall_med.dae</mesh>
+    <variant frequency="1" name="wall_medium">
+      <mesh>structural/chibchas/wall_medium_b.dae</mesh>
       <textures>
         <texture file="structural/chibc/struct.png" name="baseTex"/>
         <texture file="structural/chibc/struct_spec.png" name="specTex"/>
         <texture file="structural/chibc/struct_norm.png" name="normTex"/>
-        <texture file="structural/ao/chibchas/wall_med_ao.png" name="aoTex"/>
+        <texture file="structural/ao/chibchas/wall_long_ao.png" name="aoTex"/>
       </textures>
     </variant>
   </group>
@@ -16,7 +16,7 @@
     <variant frequency="1" name="ungarrisoned"/>
     <variant name="garrisoned">
       <props>
-        <prop actor="props/special/common/garrison_flag_araw.xml" attachpoint="garrisoned"/>
+        <prop actor="props/special/common/garrison_flag_araw.xml" attachpoint="root"/>
       </props>
     </variant>
   </group>

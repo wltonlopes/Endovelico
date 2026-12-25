@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_player">
+  <Auras datatype="tokens">
+      teambonuses/cimb_player_teambonus_migration
+      teambonuses/cimb_player_teambonus_nordic_camp
+    </Auras>
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Cimbri</GenericName>
+    <SpecificName>Kimbrōz</SpecificName>
+    <History>The Cimbri came from Jutland, in the north of modern Denmark. In the late 2nd century BC, joined by the Teutones and the Ambrones and later by the Celtic Tigurini, they wandered through Gaul, Hispania and Noricum and destroyed several Roman armies, the greatest at Arausio in 105 BC. Gaius Marius defeated the Teutones and the Ambrones at Aquae Sextiae in 102 BC and the Cimbri at Vercellae in 101 BC.</History>
+    <Icon>emblems/emblem_cimb.png</Icon>
+  </Identity>
+  <Player>
+    <Formations datatype="tokens">
+      special/formations/shield_wall
+      special/formations/anti_cavalry
+    </Formations>
+  </Player>
+</Entity>

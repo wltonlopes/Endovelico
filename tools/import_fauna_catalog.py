@@ -240,8 +240,10 @@ class Vanilla:
 		self.zip = zipfile.ZipFile(path)
 		self.names = set(self.zip.namelist())
 		self.skeletons = {}
-		sources = [self.zip.read(n) for n in self.names if n.startswith("art/skeletons/") and n.endswith(".xml")]
-		sources += [open(f, "rb").read() for f in glob.glob(os.path.join(MOD, "art", "skeletons", "*.xml"))]
+		# Name order, always the same: which rig gets a reused id ("Horse", "Horse'") depends on it,
+		# and "Horse'" has to be the rig of the donkey (horse_old.xml).
+		sources = [self.zip.read(n) for n in sorted(self.names) if n.startswith("art/skeletons/") and n.endswith(".xml")]
+		sources += [open(f, "rb").read() for f in sorted(glob.glob(os.path.join(MOD, "art", "skeletons", "*.xml")))]
 		for data in sources:
 			try:
 				root = ET.fromstring(data)

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_wagon">
+  <Cost>
+    <Resources>
+      <food>25</food>
+      <wood>50</wood>
+    </Resources>
+  </Cost>
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Cimbrian Wagon</GenericName>
+    <SpecificName>Waǵnaz</SpecificName>
+    <Icon>units/germ/support_wagon.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/germans/wagon.xml</Actor>
+  </VisualActor>
+</Entity>

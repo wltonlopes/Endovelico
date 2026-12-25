@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/germ/champion_healer">
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Prophetess</GenericName>
+    <SpecificName>Wōđanaz</SpecificName>
+    <Tooltip>Heal units. Weakens enemies and inspires warriors nearby.</Tooltip>
+  </Identity>
+</Entity>

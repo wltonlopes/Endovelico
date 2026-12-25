@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_stable">
+  <Identity>
+    <Civ>cimb</Civ>
+    <SpecificName>Hrossąhús</SpecificName>
+    <GenericName>Stable</GenericName>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/cimbri/stable.xml</Actor>
+    <FoundationActor>structures/fndn_5x5.xml</FoundationActor>
+  </VisualActor>
+  <Footprint replace="">
+    <Square width="21.5" depth="21.5" />
+    <Height>13.5</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="20.5" depth="20.5" />
+  </Obstruction>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/cavalry_javelineer_b
+      units/{civ}/cavalry_spearman_b
+      units/{civ}/champion_cavalry_javelineer
+    </Entities>
+  </Trainer>
+</Entity>

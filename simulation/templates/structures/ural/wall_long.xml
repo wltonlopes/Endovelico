@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_long">
   <Footprint>
-    <Square width="38.5" depth="7.0"/>
+    <Square width="26.2" depth="7.0" />
     <Height>9.0</Height>
   </Footprint>
   <Identity>
     <Civ>ural</Civ>
     <SelectionGroupName>structures/gara_wallset_stone</SelectionGroupName>
-    <SpecificName></SpecificName>
+    <SpecificName />
   </Identity>
   <Obstruction>
-    <Static width="36.0" depth="7.0"/>
+    <Static width="25.2" depth="7.0" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>14.0</HeightOffset>
@@ -62,4 +62,7 @@
   <VisualActor>
     <Actor>structures/ural/wall_long.xml</Actor>
   </VisualActor>
+  <WallPiece>
+    <Length>25.7</Length>
+  </WallPiece>
 </Entity>

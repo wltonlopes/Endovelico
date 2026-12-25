@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_wonder">
+  <Footprint replace="">
+    <Square width="49.0" depth="46.5" />
+    <Height>36.0</Height>
+  </Footprint>
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Sanctuary</GenericName>
+    <SpecificName>Hörgr</SpecificName>
+  </Identity>
+  <Obstruction>
+    <Static width="48.0" depth="45.5" />
+  </Obstruction>
+  <VisualActor>
+    <FoundationActor>structures/fndn_12x12.xml</FoundationActor>
+    <Actor>structures/cimbri/wonder.xml</Actor>
+  </VisualActor>
+</Entity>

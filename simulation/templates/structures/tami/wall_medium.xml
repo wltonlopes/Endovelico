@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_medium">
   <Footprint>
-    <Square width="26.0" depth="7.0"/>
+    <Square width="16.4" depth="7.0" />
     <Height>9.0</Height>
   </Footprint>
   <Identity>
@@ -10,7 +10,7 @@
     <SpecificName>Matil</SpecificName>
   </Identity>
   <Obstruction>
-    <Static width="24.0" depth="7.0"/>
+    <Static width="15.4" depth="7.0" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>14.0</HeightOffset>
@@ -40,9 +40,9 @@
     </TurretPoints>
   </TurretHolder>
   <VisualActor>
-       <Actor>structures/tamiles/wall_med.xml</Actor>
+    <Actor>structures/tamiles/wall_med.xml</Actor>
   </VisualActor>
   <WallPiece>
-    <Length>24.0</Length>
+    <Length>15.9</Length>
   </WallPiece>
 </Entity>

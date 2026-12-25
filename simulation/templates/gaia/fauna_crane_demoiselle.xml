@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="1.1" depth="1.3"/>
+    <Height>2.0</Height>
+  </Footprint>
+  <Health>
+    <Max>5</Max>
+  </Health>
+  <Identity>
+    <GenericName>Demoiselle Crane</GenericName>
+    <SpecificName>Grus virgo</SpecificName>
+    <Icon>gaia/fauna_crane_demoiselle.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>45</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>3.0</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/crane_demoiselle.xml</Actor>
+  </VisualActor>
+</Entity>

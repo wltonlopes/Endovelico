@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/germ/support_civilian_house">
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Cheruscan Freeman</GenericName>
+    <SpecificName>Būraz</SpecificName>
+  </Identity>
+</Entity>

@@ -44943,25 +44943,25 @@
 			<Orientation y="3.9683"/>
 		</Entity>
 		<Entity uid="7579">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="268.493" z="1679.307"/>
 			<Orientation y="6.0002"/>
 		</Entity>
 		<Entity uid="7580">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="260.515" z="1665.284"/>
 			<Orientation y="3.0719"/>
 		</Entity>
 		<Entity uid="7581">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="267.321" z="1676.899"/>
 			<Orientation y="1.9481"/>
 		</Entity>
 		<Entity uid="7582">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="260.299" z="1665.850"/>
 			<Orientation y="4.4755"/>
@@ -45189,13 +45189,13 @@
 			<Orientation y="4.1767"/>
 		</Entity>
 		<Entity uid="7620">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1633.043" z="659.334"/>
 			<Orientation y="2.3067"/>
 		</Entity>
 		<Entity uid="7621">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1639.678" z="663.739"/>
 			<Orientation y="3.2483"/>
@@ -45315,25 +45315,25 @@
 			<Orientation y="2.9422"/>
 		</Entity>
 		<Entity uid="7641">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="618.793" z="1903.670"/>
 			<Orientation y="4.9736"/>
 		</Entity>
 		<Entity uid="7642">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="615.730" z="1911.210"/>
 			<Orientation y="5.2134"/>
 		</Entity>
 		<Entity uid="7643">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="608.375" z="1918.561"/>
 			<Orientation y="0.3983"/>
 		</Entity>
 		<Entity uid="7644">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="602.744" z="1912.419"/>
 			<Orientation y="1.5365"/>
@@ -45405,25 +45405,25 @@
 			<Orientation y="0.3934"/>
 		</Entity>
 		<Entity uid="7656">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="366.923" z="1134.429"/>
 			<Orientation y="5.8201"/>
 		</Entity>
 		<Entity uid="7657">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="363.075" z="1141.917"/>
 			<Orientation y="2.1841"/>
 		</Entity>
 		<Entity uid="7658">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="357.892" z="1126.128"/>
 			<Orientation y="4.5484"/>
 		</Entity>
 		<Entity uid="7659">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="363.317" z="1137.988"/>
 			<Orientation y="3.4394"/>
@@ -45723,49 +45723,49 @@
 			<Orientation y="2.0279"/>
 		</Entity>
 		<Entity uid="7709">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1001.256" z="976.116"/>
 			<Orientation y="6.2331"/>
 		</Entity>
 		<Entity uid="7710">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1006.388" z="981.602"/>
 			<Orientation y="4.8364"/>
 		</Entity>
 		<Entity uid="7711">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1002.347" z="981.382"/>
 			<Orientation y="0.0815"/>
 		</Entity>
 		<Entity uid="7712">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1006.286" z="973.613"/>
 			<Orientation y="0.0450"/>
 		</Entity>
 		<Entity uid="7713">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="998.210" z="983.627"/>
 			<Orientation y="0.3582"/>
 		</Entity>
 		<Entity uid="7714">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1009.139" z="987.388"/>
 			<Orientation y="0.7500"/>
 		</Entity>
 		<Entity uid="7715">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="998.550" z="974.377"/>
 			<Orientation y="3.3616"/>
 		</Entity>
 		<Entity uid="7716">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1001.726" z="974.310"/>
 			<Orientation y="3.4915"/>
@@ -47277,43 +47277,43 @@
 			<Orientation y="4.2768"/>
 		</Entity>
 		<Entity uid="7968">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1105.472" z="2024.491"/>
 			<Orientation y="4.8516"/>
 		</Entity>
 		<Entity uid="7969">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1103.172" z="2025.996"/>
 			<Orientation y="2.9640"/>
 		</Entity>
 		<Entity uid="7970">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1111.635" z="2021.699"/>
 			<Orientation y="1.0343"/>
 		</Entity>
 		<Entity uid="7971">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1111.150" z="2017.904"/>
 			<Orientation y="4.4708"/>
 		</Entity>
 		<Entity uid="7972">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1101.723" z="2023.102"/>
 			<Orientation y="5.8888"/>
 		</Entity>
 		<Entity uid="7973">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1112.796" z="2022.610"/>
 			<Orientation y="1.8324"/>
 		</Entity>
 		<Entity uid="7974">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1113.828" z="2022.855"/>
 			<Orientation y="0.0756"/>
@@ -47583,37 +47583,37 @@
 			<Orientation y="5.9036"/>
 		</Entity>
 		<Entity uid="8019">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="511.025" z="1061.239"/>
 			<Orientation y="3.1058"/>
 		</Entity>
 		<Entity uid="8020">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="517.241" z="1056.307"/>
 			<Orientation y="5.3512"/>
 		</Entity>
 		<Entity uid="8021">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="517.679" z="1054.319"/>
 			<Orientation y="3.3109"/>
 		</Entity>
 		<Entity uid="8022">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="520.122" z="1056.913"/>
 			<Orientation y="0.5843"/>
 		</Entity>
 		<Entity uid="8023">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="513.640" z="1062.363"/>
 			<Orientation y="2.3326"/>
 		</Entity>
 		<Entity uid="8024">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="520.694" z="1054.884"/>
 			<Orientation y="5.2312"/>
@@ -48057,49 +48057,49 @@
 			<Orientation y="1.3008"/>
 		</Entity>
 		<Entity uid="8098">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1210.689" z="1913.528"/>
 			<Orientation y="4.6684"/>
 		</Entity>
 		<Entity uid="8099">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1222.418" z="1905.266"/>
 			<Orientation y="1.1744"/>
 		</Entity>
 		<Entity uid="8100">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1215.279" z="1908.646"/>
 			<Orientation y="2.8818"/>
 		</Entity>
 		<Entity uid="8101">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1222.646" z="1900.842"/>
 			<Orientation y="0.7234"/>
 		</Entity>
 		<Entity uid="8102">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1206.097" z="1904.829"/>
 			<Orientation y="3.2007"/>
 		</Entity>
 		<Entity uid="8103">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1209.195" z="1911.447"/>
 			<Orientation y="0.0811"/>
 		</Entity>
 		<Entity uid="8104">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1208.454" z="1901.015"/>
 			<Orientation y="1.9607"/>
 		</Entity>
 		<Entity uid="8105">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_crane_demoiselle</Template>
 			<Player>0</Player>
 			<Position x="1215.590" z="1912.669"/>
 			<Orientation y="1.7221"/>
@@ -48333,37 +48333,37 @@
 			<Orientation y="2.8327"/>
 		</Entity>
 		<Entity uid="8144">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1116.252" z="1740.818"/>
 			<Orientation y="1.9188"/>
 		</Entity>
 		<Entity uid="8145">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1121.503" z="1741.243"/>
 			<Orientation y="4.6032"/>
 		</Entity>
 		<Entity uid="8146">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1117.910" z="1750.407"/>
 			<Orientation y="1.1315"/>
 		</Entity>
 		<Entity uid="8147">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1123.183" z="1750.682"/>
 			<Orientation y="3.1174"/>
 		</Entity>
 		<Entity uid="8148">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1127.297" z="1734.219"/>
 			<Orientation y="0.1258"/>
 		</Entity>
 		<Entity uid="8149">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1122.252" z="1735.761"/>
 			<Orientation y="3.7975"/>
@@ -49077,37 +49077,37 @@
 			<Orientation y="0.8614"/>
 		</Entity>
 		<Entity uid="8268">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1004.025" z="1643.311"/>
 			<Orientation y="4.4419"/>
 		</Entity>
 		<Entity uid="8269">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="994.550" z="1636.048"/>
 			<Orientation y="2.0527"/>
 		</Entity>
 		<Entity uid="8270">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="995.535" z="1641.604"/>
 			<Orientation y="1.8713"/>
 		</Entity>
 		<Entity uid="8271">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="994.796" z="1644.752"/>
 			<Orientation y="3.1015"/>
 		</Entity>
 		<Entity uid="8272">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1006.176" z="1632.929"/>
 			<Orientation y="1.2225"/>
 		</Entity>
 		<Entity uid="8273">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="698.135" z="1039.133"/>
 			<Orientation y="1.8600"/>
@@ -49335,31 +49335,31 @@
 			<Orientation y="5.7453"/>
 		</Entity>
 		<Entity uid="8311">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1376.488" z="1581.649"/>
 			<Orientation y="2.3234"/>
 		</Entity>
 		<Entity uid="8312">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1377.500" z="1582.269"/>
 			<Orientation y="2.0801"/>
 		</Entity>
 		<Entity uid="8313">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1384.716" z="1579.092"/>
 			<Orientation y="3.7665"/>
 		</Entity>
 		<Entity uid="8314">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1384.643" z="1581.077"/>
 			<Orientation y="2.0894"/>
 		</Entity>
 		<Entity uid="8315">
-			<Template>gaia/fauna_saiga</Template>
+			<Template>gaia/fauna_bustard_great</Template>
 			<Player>0</Player>
 			<Position x="1378.111" z="1574.414"/>
 			<Orientation y="1.7806"/>

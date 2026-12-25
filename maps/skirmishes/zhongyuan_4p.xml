@@ -73185,43 +73185,43 @@
 			<Orientation y="2.3138"/>
 		</Entity>
 		<Entity uid="12286">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="865.620" z="506.637"/>
 			<Orientation y="0.2465"/>
 		</Entity>
 		<Entity uid="12287">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="873.432" z="501.463"/>
 			<Orientation y="3.5828"/>
 		</Entity>
 		<Entity uid="12288">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="863.392" z="499.102"/>
 			<Orientation y="2.4399"/>
 		</Entity>
 		<Entity uid="12289">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="872.197" z="506.729"/>
 			<Orientation y="6.0591"/>
 		</Entity>
 		<Entity uid="12290">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="876.038" z="508.143"/>
 			<Orientation y="3.1990"/>
 		</Entity>
 		<Entity uid="12291">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="868.204" z="502.848"/>
 			<Orientation y="4.7475"/>
 		</Entity>
 		<Entity uid="12292">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="872.447" z="502.376"/>
 			<Orientation y="5.6612"/>
@@ -73575,19 +73575,19 @@
 			<Orientation y="4.8244"/>
 		</Entity>
 		<Entity uid="12351">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="312.150" z="1479.182"/>
 			<Orientation y="2.2006"/>
 		</Entity>
 		<Entity uid="12352">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="318.362" z="1474.978"/>
 			<Orientation y="2.4789"/>
 		</Entity>
 		<Entity uid="12353">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="315.228" z="1473.514"/>
 			<Orientation y="4.3253"/>
@@ -73635,31 +73635,31 @@
 			<Orientation y="5.9574"/>
 		</Entity>
 		<Entity uid="12361">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="704.707" z="264.874"/>
 			<Orientation y="3.9596"/>
 		</Entity>
 		<Entity uid="12362">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="713.053" z="257.096"/>
 			<Orientation y="4.0537"/>
 		</Entity>
 		<Entity uid="12363">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="706.574" z="265.035"/>
 			<Orientation y="4.2113"/>
 		</Entity>
 		<Entity uid="12364">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="713.495" z="249.668"/>
 			<Orientation y="2.6413"/>
 		</Entity>
 		<Entity uid="12365">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="697.530" z="260.307"/>
 			<Orientation y="0.0352"/>
@@ -74103,97 +74103,97 @@
 			<Orientation y="0.3304"/>
 		</Entity>
 		<Entity uid="12439">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="962.694" z="1215.134"/>
 			<Orientation y="2.0597"/>
 		</Entity>
 		<Entity uid="12440">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="966.135" z="1213.087"/>
 			<Orientation y="2.4013"/>
 		</Entity>
 		<Entity uid="12441">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="960.597" z="1208.874"/>
 			<Orientation y="1.6989"/>
 		</Entity>
 		<Entity uid="12442">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="959.433" z="1202.744"/>
 			<Orientation y="2.6504"/>
 		</Entity>
 		<Entity uid="12443">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="673.720" z="1753.817"/>
 			<Orientation y="4.6438"/>
 		</Entity>
 		<Entity uid="12444">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="676.193" z="1752.340"/>
 			<Orientation y="2.2978"/>
 		</Entity>
 		<Entity uid="12445">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="677.335" z="1759.493"/>
 			<Orientation y="1.9818"/>
 		</Entity>
 		<Entity uid="12446">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="678.446" z="1762.433"/>
 			<Orientation y="1.2978"/>
 		</Entity>
 		<Entity uid="12447">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="681.217" z="1746.175"/>
 			<Orientation y="4.7456"/>
 		</Entity>
 		<Entity uid="12448">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="685.226" z="1748.219"/>
 			<Orientation y="2.4420"/>
 		</Entity>
 		<Entity uid="12449">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="685.215" z="1760.263"/>
 			<Orientation y="5.6198"/>
 		</Entity>
 		<Entity uid="12450">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="673.659" z="1757.536"/>
 			<Orientation y="0.7515"/>
 		</Entity>
 		<Entity uid="12451">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="567.688" z="1083.084"/>
 			<Orientation y="2.7521"/>
 		</Entity>
 		<Entity uid="12452">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="570.179" z="1069.156"/>
 			<Orientation y="6.0029"/>
 		</Entity>
 		<Entity uid="12453">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="569.899" z="1082.332"/>
 			<Orientation y="1.0522"/>
 		</Entity>
 		<Entity uid="12454">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="570.106" z="1069.665"/>
 			<Orientation y="0.5035"/>
@@ -74307,31 +74307,31 @@
 			<Orientation y="4.2724"/>
 		</Entity>
 		<Entity uid="12473">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="673.236" z="1464.810"/>
 			<Orientation y="5.5706"/>
 		</Entity>
 		<Entity uid="12474">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="667.726" z="1461.817"/>
 			<Orientation y="4.0719"/>
 		</Entity>
 		<Entity uid="12475">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="675.930" z="1466.989"/>
 			<Orientation y="0.8019"/>
 		</Entity>
 		<Entity uid="12476">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="666.901" z="1468.194"/>
 			<Orientation y="0.6181"/>
 		</Entity>
 		<Entity uid="12477">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="673.324" z="1459.156"/>
 			<Orientation y="5.0049"/>
@@ -74871,25 +74871,25 @@
 			<Orientation y="5.0669"/>
 		</Entity>
 		<Entity uid="12567">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="189.716" z="912.430"/>
 			<Orientation y="3.0185"/>
 		</Entity>
 		<Entity uid="12568">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="189.023" z="915.707"/>
 			<Orientation y="4.5268"/>
 		</Entity>
 		<Entity uid="12569">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="202.369" z="905.046"/>
 			<Orientation y="4.1869"/>
 		</Entity>
 		<Entity uid="12570">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="206.323" z="912.197"/>
 			<Orientation y="0.7721"/>
@@ -74973,31 +74973,31 @@
 			<Orientation y="2.3342"/>
 		</Entity>
 		<Entity uid="12584">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="1262.198" z="1934.646"/>
 			<Orientation y="6.2788"/>
 		</Entity>
 		<Entity uid="12585">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="1254.213" z="1947.371"/>
 			<Orientation y="2.0848"/>
 		</Entity>
 		<Entity uid="12586">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="1258.335" z="1936.558"/>
 			<Orientation y="3.3923"/>
 		</Entity>
 		<Entity uid="12587">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="1265.893" z="1944.541"/>
 			<Orientation y="4.0899"/>
 		</Entity>
 		<Entity uid="12588">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="1263.309" z="1950.125"/>
 			<Orientation y="4.0493"/>
@@ -75381,43 +75381,43 @@
 			<Orientation y="4.1360"/>
 		</Entity>
 		<Entity uid="12652">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="962.911" z="615.762"/>
 			<Orientation y="4.7514"/>
 		</Entity>
 		<Entity uid="12653">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="956.199" z="617.065"/>
 			<Orientation y="3.1436"/>
 		</Entity>
 		<Entity uid="12654">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="969.602" z="619.338"/>
 			<Orientation y="4.7838"/>
 		</Entity>
 		<Entity uid="12655">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="961.222" z="620.507"/>
 			<Orientation y="1.5763"/>
 		</Entity>
 		<Entity uid="12656">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="956.280" z="613.651"/>
 			<Orientation y="5.4735"/>
 		</Entity>
 		<Entity uid="12657">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="962.835" z="606.841"/>
 			<Orientation y="4.9630"/>
 		</Entity>
 		<Entity uid="12658">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="959.227" z="607.265"/>
 			<Orientation y="6.0784"/>
@@ -75597,25 +75597,25 @@
 			<Orientation y="0.1460"/>
 		</Entity>
 		<Entity uid="12688">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="840.989" z="1166.449"/>
 			<Orientation y="2.9795"/>
 		</Entity>
 		<Entity uid="12689">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="845.035" z="1159.406"/>
 			<Orientation y="1.8438"/>
 		</Entity>
 		<Entity uid="12690">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="842.444" z="1165.483"/>
 			<Orientation y="0.1986"/>
 		</Entity>
 		<Entity uid="12691">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="841.444" z="1173.856"/>
 			<Orientation y="2.4256"/>
@@ -75885,31 +75885,31 @@
 			<Orientation y="2.2987"/>
 		</Entity>
 		<Entity uid="12736">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="760.771" z="682.693"/>
 			<Orientation y="0.0357"/>
 		</Entity>
 		<Entity uid="12737">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="749.219" z="696.355"/>
 			<Orientation y="1.5009"/>
 		</Entity>
 		<Entity uid="12738">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="762.737" z="696.360"/>
 			<Orientation y="2.0617"/>
 		</Entity>
 		<Entity uid="12739">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="753.234" z="689.244"/>
 			<Orientation y="4.2965"/>
 		</Entity>
 		<Entity uid="12740">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="758.429" z="692.701"/>
 			<Orientation y="5.0714"/>
@@ -76041,25 +76041,25 @@
 			<Orientation y="0.5466"/>
 		</Entity>
 		<Entity uid="12762">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="507.408" z="944.406"/>
 			<Orientation y="0.0084"/>
 		</Entity>
 		<Entity uid="12763">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="505.712" z="951.227"/>
 			<Orientation y="5.4227"/>
 		</Entity>
 		<Entity uid="12764">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="518.982" z="954.549"/>
 			<Orientation y="4.0190"/>
 		</Entity>
 		<Entity uid="12765">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="516.548" z="953.567"/>
 			<Orientation y="4.1379"/>
@@ -76575,7 +76575,7 @@
 			<Orientation y="2.3464"/>
 		</Entity>
 		<Entity uid="12851">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="262.922" z="357.547"/>
 			<Orientation y="2.0997"/>
@@ -76635,67 +76635,67 @@
 			<Orientation y="4.4951"/>
 		</Entity>
 		<Entity uid="12861">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="112.843" z="1420.617"/>
 			<Orientation y="1.4851"/>
 		</Entity>
 		<Entity uid="12862">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="121.732" z="1421.254"/>
 			<Orientation y="5.1387"/>
 		</Entity>
 		<Entity uid="12863">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="109.067" z="1428.481"/>
 			<Orientation y="5.3215"/>
 		</Entity>
 		<Entity uid="12864">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="1380.314" z="211.998"/>
 			<Orientation y="0.6661"/>
 		</Entity>
 		<Entity uid="12865">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1389.239" z="214.739"/>
 			<Orientation y="5.3130"/>
 		</Entity>
 		<Entity uid="12866">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1387.823" z="211.616"/>
 			<Orientation y="4.1578"/>
 		</Entity>
 		<Entity uid="12867">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="1382.901" z="201.723"/>
 			<Orientation y="0.3983"/>
 		</Entity>
 		<Entity uid="12868">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1390.957" z="206.395"/>
 			<Orientation y="1.1482"/>
 		</Entity>
 		<Entity uid="12869">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1384.489" z="199.692"/>
 			<Orientation y="0.8967"/>
 		</Entity>
 		<Entity uid="12870">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="1375.192" z="202.205"/>
 			<Orientation y="5.1536"/>
 		</Entity>
 		<Entity uid="12871">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1377.051" z="204.059"/>
 			<Orientation y="5.1861"/>
@@ -76779,43 +76779,43 @@
 			<Orientation y="4.4212"/>
 		</Entity>
 		<Entity uid="12885">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1044.641" z="1833.030"/>
 			<Orientation y="0.6839"/>
 		</Entity>
 		<Entity uid="12886">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1042.966" z="1833.630"/>
 			<Orientation y="0.5441"/>
 		</Entity>
 		<Entity uid="12887">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1045.179" z="1846.385"/>
 			<Orientation y="0.1755"/>
 		</Entity>
 		<Entity uid="12888">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1043.148" z="1843.458"/>
 			<Orientation y="4.9545"/>
 		</Entity>
 		<Entity uid="12889">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1040.239" z="1850.124"/>
 			<Orientation y="3.7610"/>
 		</Entity>
 		<Entity uid="12890">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1045.030" z="1841.628"/>
 			<Orientation y="2.1328"/>
 		</Entity>
 		<Entity uid="12891">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1038.366" z="1842.507"/>
 			<Orientation y="3.8676"/>
@@ -77229,31 +77229,31 @@
 			<Orientation y="2.9567"/>
 		</Entity>
 		<Entity uid="12960">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="140.011" z="767.004"/>
 			<Orientation y="4.6825"/>
 		</Entity>
 		<Entity uid="12961">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="142.139" z="757.512"/>
 			<Orientation y="1.6843"/>
 		</Entity>
 		<Entity uid="12962">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="132.465" z="765.215"/>
 			<Orientation y="3.8029"/>
 		</Entity>
 		<Entity uid="12963">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="135.126" z="765.356"/>
 			<Orientation y="0.0242"/>
 		</Entity>
 		<Entity uid="12964">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="132.310" z="760.167"/>
 			<Orientation y="1.4888"/>
@@ -77547,25 +77547,25 @@
 			<Orientation y="4.7593"/>
 		</Entity>
 		<Entity uid="13013">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1659.413" z="1350.077"/>
 			<Orientation y="5.2472"/>
 		</Entity>
 		<Entity uid="13014">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1665.061" z="1341.629"/>
 			<Orientation y="6.1192"/>
 		</Entity>
 		<Entity uid="13015">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1655.460" z="1344.359"/>
 			<Orientation y="5.6821"/>
 		</Entity>
 		<Entity uid="13016">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1655.566" z="1347.510"/>
 			<Orientation y="1.0781"/>
@@ -77823,37 +77823,37 @@
 			<Orientation y="5.5591"/>
 		</Entity>
 		<Entity uid="13059">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="1122.298" z="954.437"/>
 			<Orientation y="4.3911"/>
 		</Entity>
 		<Entity uid="13060">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1128.071" z="955.283"/>
 			<Orientation y="1.3530"/>
 		</Entity>
 		<Entity uid="13061">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1133.154" z="952.420"/>
 			<Orientation y="1.9919"/>
 		</Entity>
 		<Entity uid="13062">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="1121.508" z="958.299"/>
 			<Orientation y="0.1423"/>
 		</Entity>
 		<Entity uid="13063">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1126.320" z="951.384"/>
 			<Orientation y="4.2335"/>
 		</Entity>
 		<Entity uid="13064">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1134.382" z="949.344"/>
 			<Orientation y="0.7224"/>
@@ -78171,31 +78171,31 @@
 			<Orientation y="1.4307"/>
 		</Entity>
 		<Entity uid="13117">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="1255.388" z="598.748"/>
 			<Orientation y="2.5175"/>
 		</Entity>
 		<Entity uid="13118">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1249.842" z="590.021"/>
 			<Orientation y="1.8846"/>
 		</Entity>
 		<Entity uid="13119">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1251.495" z="600.721"/>
 			<Orientation y="5.8388"/>
 		</Entity>
 		<Entity uid="13120">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="1241.905" z="596.625"/>
 			<Orientation y="4.3014"/>
 		</Entity>
 		<Entity uid="13121">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="1250.536" z="602.292"/>
 			<Orientation y="0.7344"/>
@@ -78285,19 +78285,19 @@
 			<Orientation y="1.3500"/>
 		</Entity>
 		<Entity uid="13136">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="563.229" z="1815.970"/>
 			<Orientation y="5.8913"/>
 		</Entity>
 		<Entity uid="13137">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="552.255" z="1811.832"/>
 			<Orientation y="5.9160"/>
 		</Entity>
 		<Entity uid="13138">
-			<Template>gaia/fauna_horse</Template>
+			<Template>gaia/fauna_horse_takhi</Template>
 			<Player>0</Player>
 			<Position x="556.873" z="1811.301"/>
 			<Orientation y="4.7571"/>
@@ -79497,31 +79497,31 @@
 			<Orientation y="0.5699"/>
 		</Entity>
 		<Entity uid="13338">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="977.354" z="278.648"/>
 			<Orientation y="4.3270"/>
 		</Entity>
 		<Entity uid="13339">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="973.102" z="283.837"/>
 			<Orientation y="3.4451"/>
 		</Entity>
 		<Entity uid="13340">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="975.471" z="288.010"/>
 			<Orientation y="2.8535"/>
 		</Entity>
 		<Entity uid="13341">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="975.917" z="287.222"/>
 			<Orientation y="6.2304"/>
 		</Entity>
 		<Entity uid="13342">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="962.690" z="283.954"/>
 			<Orientation y="1.6814"/>
@@ -79671,49 +79671,49 @@
 			<Orientation y="0.5559"/>
 		</Entity>
 		<Entity uid="13367">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="714.118" z="998.650"/>
 			<Orientation y="6.0935"/>
 		</Entity>
 		<Entity uid="13368">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="730.233" z="1011.203"/>
 			<Orientation y="0.6757"/>
 		</Entity>
 		<Entity uid="13369">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="726.681" z="1003.307"/>
 			<Orientation y="4.0794"/>
 		</Entity>
 		<Entity uid="13370">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="726.124" z="1010.494"/>
 			<Orientation y="4.7969"/>
 		</Entity>
 		<Entity uid="13371">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="724.978" z="998.519"/>
 			<Orientation y="5.5917"/>
 		</Entity>
 		<Entity uid="13372">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="724.145" z="1006.033"/>
 			<Orientation y="4.4814"/>
 		</Entity>
 		<Entity uid="13373">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="717.826" z="1006.663"/>
 			<Orientation y="4.5627"/>
 		</Entity>
 		<Entity uid="13374">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="723.274" z="1009.178"/>
 			<Orientation y="0.3535"/>
@@ -79755,37 +79755,37 @@
 			<Orientation y="0.9539"/>
 		</Entity>
 		<Entity uid="13381">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="455.863" z="206.939"/>
 			<Orientation y="0.5614"/>
 		</Entity>
 		<Entity uid="13382">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="456.404" z="219.890"/>
 			<Orientation y="6.0234"/>
 		</Entity>
 		<Entity uid="13383">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="444.523" z="222.029"/>
 			<Orientation y="4.7699"/>
 		</Entity>
 		<Entity uid="13384">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="448.078" z="212.494"/>
 			<Orientation y="2.1308"/>
 		</Entity>
 		<Entity uid="13385">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="445.104" z="217.387"/>
 			<Orientation y="4.8908"/>
 		</Entity>
 		<Entity uid="13386">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="442.426" z="216.672"/>
 			<Orientation y="5.0455"/>
@@ -79953,25 +79953,25 @@
 			<Orientation y="2.8267"/>
 		</Entity>
 		<Entity uid="13414">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="416.829" z="1435.542"/>
 			<Orientation y="1.9821"/>
 		</Entity>
 		<Entity uid="13415">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="419.314" z="1440.246"/>
 			<Orientation y="5.6950"/>
 		</Entity>
 		<Entity uid="13416">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian_female</Template>
 			<Player>0</Player>
 			<Position x="418.139" z="1434.371"/>
 			<Orientation y="5.1742"/>
 		</Entity>
 		<Entity uid="13417">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_gazelle_mongolian</Template>
 			<Player>0</Player>
 			<Position x="426.137" z="1431.053"/>
 			<Orientation y="3.7632"/>
@@ -80145,13 +80145,13 @@
 			<Orientation y="3.8119"/>
 		</Entity>
 		<Entity uid="13446">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="856.209" z="104.689"/>
 			<Orientation y="2.5938"/>
 		</Entity>
 		<Entity uid="13447">
-			<Template>gaia/fauna_deer_red</Template>
+			<Template>gaia/fauna_takin</Template>
 			<Player>0</Player>
 			<Position x="851.852" z="98.044"/>
 			<Orientation y="2.4875"/>
@@ -80409,37 +80409,37 @@
 			<Orientation y="5.6602"/>
 		</Entity>
 		<Entity uid="13490">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1103.729" z="1158.337"/>
 			<Orientation y="2.3744"/>
 		</Entity>
 		<Entity uid="13491">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1105.734" z="1154.192"/>
 			<Orientation y="4.3870"/>
 		</Entity>
 		<Entity uid="13492">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1100.198" z="1160.399"/>
 			<Orientation y="4.6453"/>
 		</Entity>
 		<Entity uid="13493">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1105.602" z="1147.072"/>
 			<Orientation y="3.9568"/>
 		</Entity>
 		<Entity uid="13494">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1109.767" z="1147.212"/>
 			<Orientation y="0.8531"/>
 		</Entity>
 		<Entity uid="13495">
-			<Template>gaia/fauna_goose_greylag</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1110.409" z="1156.069"/>
 			<Orientation y="5.9741"/>

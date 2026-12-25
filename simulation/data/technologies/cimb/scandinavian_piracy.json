@@ -1,0 +1,24 @@
+{
+	"genericName": "Scandinavian Piracy",
+	"specificName": "Wīkingō",
+	"description": "Raiders from the northern seas took farms and villages before a defence could be raised.",
+	"cost": {
+		"food": 300,
+		"metal": 150
+	},
+	"requirements": {
+		"tech": "phase_town"
+	},
+	"requirementsTooltip": "Unlocked in Town Phase.",
+	"icon": "ship_ram.png",
+	"researchTime": 45,
+	"tooltip": "Soldiers +10% capture attack.",
+	"modifications": [
+		{
+			"value": "Attack/Capture/Capture",
+			"multiply": 1.1,
+			"affects": "Soldier"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

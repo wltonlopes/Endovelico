@@ -2,9 +2,11 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
+    <variant frequency="1" name="wall_gate">
       <mesh>structural/epiro/wall_gate.dae</mesh>
-    
+      <props>
+        <prop actor="props/special/palisade_rocks_gate.xml" attachpoint="root"/>
+      </props>
       <textures>
         <texture file="structural/epir_struct.png" name="baseTex"/>
         <texture file="structural/epir_struct_spec.png" name="specTex"/>
@@ -17,7 +19,8 @@
     <variant frequency="1" name="ungarrisoned"/>
     <variant name="garrisoned">
       <props>
-        <prop actor="props/special/common/garrison_flag_epir.xml" attachpoint="garrisoned" selectable="false"/>
+        <prop actor="props/special/common/garrison_flag_epir.xml" attachpoint="root" selectable="false"/>
+
       </props>
     </variant>
   </group>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_defensive_wall_gate">
+  <Footprint replace="">
+    <Square width="27.5" depth="8.5" />
+    <Height>21.2</Height>
+  </Footprint>
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Gate</GenericName>
+    <SpecificName>Hurð</SpecificName>
+  </Identity>
+  <Obstruction>
+    <Obstructions>
+      <Right width="7.4" depth="7.5" x="10.05" z="0" />
+      <Left width="7.4" depth="7.5" x="-10.05" z="0" />
+      <Door width="12.7" depth="7.5" x="0" z="0" />
+    </Obstructions>
+  </Obstruction>
+  <StatusBars>
+    <HeightOffset>22.2</HeightOffset>
+  </StatusBars>
+  <TurretHolder>
+    <TurretPoints>
+      <One>
+        <X>3</X>
+        <Y>8.8</Y>
+        <Z>2</Z>
+      </One>
+      <Two>
+        <X>-3</X>
+        <Y>8.8</Y>
+        <Z>2</Z>
+      </Two>
+      <Three>
+        <X>8</X>
+        <Y>8.8</Y>
+        <Z>0</Z>
+      </Three>
+      <Four>
+        <X>-8</X>
+        <Y>8.8</Y>
+        <Z>0</Z>
+      </Four>
+    </TurretPoints>
+  </TurretHolder>
+  <VisualActor>
+    <Actor>structures/cimbri/wall_gate.xml</Actor>
+  </VisualActor>
+  <WallPiece>
+    <Length>27.1</Length>
+  </WallPiece>
+</Entity>

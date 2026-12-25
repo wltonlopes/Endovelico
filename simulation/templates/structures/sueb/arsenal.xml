@@ -2,9 +2,25 @@
 <Entity parent="template_structure_military_arsenal">
   <Identity>
     <Civ>sueb</Civ>
-    <SpecificName>!</SpecificName>
+    <SpecificName>Wēpnasfriþuz</SpecificName>
+    <GenericName>Siege Workshop</GenericName>
   </Identity>
   <VisualActor>
-    <Actor>structures/suebians/workshop.xml</Actor>
+    <Actor>structures/suebi/arsenal.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
   </VisualActor>
+  <Footprint replace="">
+    <Square width="27.5" depth="28.0" />
+    <Height>9.8</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="26.5" depth="27.0" />
+  </Obstruction>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/siege_ram
+      units/{civ}/siege_ram_covered
+      units/{civ}/siege_infantry_incendiary
+    </Entities>
+  </Trainer>
 </Entity>

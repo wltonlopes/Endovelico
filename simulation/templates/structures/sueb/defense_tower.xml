@@ -3,10 +3,20 @@
   <Identity>
     <Civ>sueb</Civ>
     <SpecificName>Warīnīz Staupilaz</SpecificName>
-    <SelectionGroupName>structures/sueb/defense_tower</SelectionGroupName>
+    <GenericName>Defense Tower</GenericName>
   </Identity>
-
+  <Obstruction>
+    <Static width="7.0" depth="8.0" />
+  </Obstruction>
+  <StatusBars>
+    <HeightOffset>22.6</HeightOffset>
+  </StatusBars>
   <VisualActor>
-    <Actor>structures/suebians/defense_tower.xml</Actor>
+    <Actor>structures/suebi/defense_tower.xml</Actor>
+    <FoundationActor>structures/fndn_2x2.xml</FoundationActor>
   </VisualActor>
+  <Footprint replace="">
+    <Square width="7.5" depth="8.5" />
+    <Height>20.6</Height>
+  </Footprint>
 </Entity>

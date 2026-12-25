@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_infantry_spearman">
+  <Identity>
+    <Civ>sueb</Civ>
+    <GenericName>Quadi Champion</GenericName>
+    <SpecificName>Hwatjanaz Aulingaz</SpecificName>
+    <Icon>units/sueb/infantry_spearman.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <VisualActor>
+    <Actor>units/suebians/infantry_spearman_c.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -2,9 +2,9 @@
 <Entity parent="template_structure_defensive_outpost">
   <Identity>
     <Civ>sueb</Civ>
-    <SpecificName>Staupilaz</SpecificName>
+    <SpecificName>Wardōz</SpecificName>
   </Identity>
   <VisualActor>
-    <Actor>structures/hellenes/outpost.xml</Actor>
+    <Actor>structures/celts/outpost.xml</Actor>
   </VisualActor>
 </Entity>

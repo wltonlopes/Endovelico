@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_long">
   <Footprint>
-    <Square width="34.0" depth="8.0"/>
+    <Square width="29.5" depth="8.0" />
     <Height>9.0</Height>
   </Footprint>
   <Identity>
     <Civ>guara</Civ>
   </Identity>
   <Obstruction>
-    <Static width="33.5" depth="7.5"/>
+    <Static width="28.5" depth="7.5" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>14.0</HeightOffset>
@@ -61,6 +61,6 @@
     <Actor>structures/guaranis/wall_long.xml</Actor>
   </VisualActor>
   <WallPiece>
-    <Length>31.0</Length>
+    <Length>29</Length>
   </WallPiece>
 </Entity>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_resource_corral">
+  <Footprint replace="">
+    <Square width="12.5" depth="19.5" />
+    <Height>6.7</Height>
+  </Footprint>
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Seljǭ</SpecificName>
+    <GenericName>Corral</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="12.0" depth="19.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cherusci/corral.xml</Actor>
+    <FoundationActor>structures/fndn_3x5.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      gaia/fauna_pig_trainable
+      gaia/fauna_sheep_trainable
+    </Entities>
+  </Trainer>
+</Entity>

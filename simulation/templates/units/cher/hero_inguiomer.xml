@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_hero_infantry_swordsman">
+  <Auras datatype="tokens">
+      units/heroes/germ_hero_teutobod_1
+    </Auras>
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Inguiomer</GenericName>
+    <SpecificName>Ingwjamēraz</SpecificName>
+    <Icon>units/germ/hero_teutobod.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>units/suebians/hero_infantry_swordsman_teutobod.xml</Actor>
+  </VisualActor>
+</Entity>

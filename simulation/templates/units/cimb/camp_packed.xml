@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_wagon">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <food>0</food>
+      <wood>300</wood>
+      <stone>100</stone>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>1000</Max>
+  </Health>
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Nordic Camp (packed)</GenericName>
+    <SpecificName>Wīk</SpecificName>
+    <Icon>units/germ/support_wagon_covered.png</Icon>
+    <Tooltip>Unload to raise the Nordic Camp here.</Tooltip>
+  </Identity>
+  <Population>
+    <Bonus>0</Bonus>
+  </Population>
+  <Upgrade>
+    <Unpack>
+      <Entity>structures/cimb/camp</Entity>
+      <Tooltip>Raise the Nordic Camp.</Tooltip>
+      <Time>20</Time>
+    </Unpack>
+  </Upgrade>
+  <VisualActor>
+    <Actor>structures/germans/wagon_house.xml</Actor>
+  </VisualActor>
+</Entity>

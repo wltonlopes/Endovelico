@@ -1,4 +1,4 @@
-﻿{
+{
     "Code": "dalm",
     "Culture":[ "Dalmatae"],
     "Region":["Europe", "Balcans"],
@@ -15,7 +15,8 @@
     "CivBonuses": [],
     "TeamBonuses": [],
     "WallSets": [
-        "structures/wallset_palisade"
+        "structures/wallset_palisade",
+        "structures/dalm/wallset_stone"
     ],
   "StartEntities": [
         {

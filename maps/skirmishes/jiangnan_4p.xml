@@ -47277,19 +47277,19 @@
 			<Orientation y="2.9369"/>
 		</Entity>
 		<Entity uid="7968">
-			<Template>gaia/fauna_egret_little</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="914.058" z="1141.178"/>
 			<Orientation y="4.8078"/>
 		</Entity>
 		<Entity uid="7969">
-			<Template>gaia/fauna_egret_little</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="923.962" z="1137.975"/>
 			<Orientation y="3.7392"/>
 		</Entity>
 		<Entity uid="7970">
-			<Template>gaia/fauna_egret_little</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="920.839" z="1139.411"/>
 			<Orientation y="6.1325"/>
@@ -47973,13 +47973,13 @@
 			<Orientation y="4.1671"/>
 		</Entity>
 		<Entity uid="8084">
-			<Template>gaia/fauna_egret_little</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="677.824" z="1889.071"/>
 			<Orientation y="4.9381"/>
 		</Entity>
 		<Entity uid="8085">
-			<Template>gaia/fauna_egret_little</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="676.363" z="1881.202"/>
 			<Orientation y="2.9188"/>
@@ -48051,13 +48051,13 @@
 			<Orientation y="1.9990"/>
 		</Entity>
 		<Entity uid="8097">
-			<Template>gaia/fauna_egret_little</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1205.605" z="628.110"/>
 			<Orientation y="5.6484"/>
 		</Entity>
 		<Entity uid="8098">
-			<Template>gaia/fauna_egret_little</Template>
+			<Template>gaia/fauna_crane_siberian</Template>
 			<Player>0</Player>
 			<Position x="1199.635" z="626.888"/>
 			<Orientation y="4.5302"/>

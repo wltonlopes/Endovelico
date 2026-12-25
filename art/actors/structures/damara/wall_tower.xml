@@ -4,10 +4,6 @@
   <group>
     <variant frequency="100" name="Damara Wall Tower" file="structures/defensive_building.xml">
       <mesh>structural/damara/wall_tower.dae</mesh>
-      <props>
-        <prop actor="props/flora/berry_bush.xml" attachpoint="bush_01"/>
-        <prop actor="props/flora/berry_bush.xml" attachpoint="bush_02"/>
-      </props>
       <textures>
         <texture file="structural/damar/struct.png" name="baseTex"/>
         <texture file="structural/damar/struct_spec.png" name="specTex"/>

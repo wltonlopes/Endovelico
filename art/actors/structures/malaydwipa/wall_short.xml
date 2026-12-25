@@ -2,8 +2,8 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/malaydwipa/wall_long.dae</mesh>
+    <variant frequency="1" name="wall_short">
+      <mesh>structural/malaydwipa/wall_short.dae</mesh>
       <textures>
         <texture file="structural/malay_struct.png" name="baseTex"/>
         <texture file="structural/malay_struct_spec.png" name="specTex"/>

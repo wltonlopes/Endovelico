@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_gate">
   <Footprint>
-    <Square width="31" depth="7"/>
+    <Square width="30.1" depth="7" />
     <Height>12.6</Height>
   </Footprint>
   <Identity>
@@ -10,9 +10,9 @@
   </Identity>
   <Obstruction>
     <Obstructions>
-      <Right width="10" depth="8" x="13" z="0"/>
-      <Left width="10" depth="8" x="-13" z="0"/>
-      <Door width="16" depth="8" x="0" z="0"/>
+      <Right width="8.2" depth="8" x="10.69" z="0" />
+      <Left width="8.2" depth="8" x="-10.69" z="0" />
+      <Door width="13.2" depth="8" x="0" z="0" />
     </Obstructions>
   </Obstruction>
   <StatusBars>
@@ -21,4 +21,7 @@
   <VisualActor>
     <Actor>structures/shonas/wall_gate.xml</Actor>
   </VisualActor>
+  <WallPiece>
+    <Length>29.6</Length>
+  </WallPiece>
 </Entity>

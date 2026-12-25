@@ -1,0 +1,18 @@
+{
+	"portraits": [
+		"session/portraits/units/sueb/hero_ariovistus.png",
+		"session/portraits/units/sueb/hero_maroboduus.png",
+		"session/portraits/units/sueb/hero_ballomar.png"
+	],
+	"traits": [],
+	"bonuses": {
+		"movement": 0,
+		"combat": 0,
+		"command": 0
+	},
+	"titles": [
+		"General",
+		"Warlord",
+		"King"
+	]
+}

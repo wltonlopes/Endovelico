@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_short">
   <Footprint>
-    <Square width="10.0" depth="7.0"/>
+    <Square width="9.5" depth="7.0" />
     <Height>12.6</Height>
   </Footprint>
   <Identity>
     <Civ>aden</Civ>
-    <SpecificName/>
+    <SpecificName />
   </Identity>
   <Obstruction>
-    <Static width="9.5" depth="6.5"/>
+    <Static width="8.5" depth="6.5" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>13.6</HeightOffset>
   </StatusBars>
   <WallPiece>
-    <Length>8.0</Length>
+    <Length>9</Length>
   </WallPiece>
   <VisualActor>
     <Actor>structures/adena/wall_short.xml</Actor>

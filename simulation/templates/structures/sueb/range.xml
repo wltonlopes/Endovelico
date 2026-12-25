@@ -1,17 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_military_range">
-  <Footprint>
-    <Square width="26.0" depth="26.0"/>
-    <Height>20.0</Height>
-  </Footprint>
   <Identity>
     <Civ>sueb</Civ>
-    <SpecificName>!</SpecificName>
+    <GenericName>Practice Range</GenericName>
+    <SpecificName>Arhwōgardô</SpecificName>
   </Identity>
-  <Obstruction>
-    <Static width="24.0" depth="24.0"/>
-  </Obstruction>
   <VisualActor>
-    <Actor>structures/suebians/range.xml</Actor>
+    <Actor>structures/suebi/range.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
   </VisualActor>
+  <Footprint replace="">
+    <Square width="28.0" depth="28.0" />
+    <Height>15.6</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="27.0" depth="27.0" />
+  </Obstruction>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/infantry_javelineer_b
+      units/{civ}/infantry_archer_b
+    </Entities>
+  </Trainer>
 </Entity>

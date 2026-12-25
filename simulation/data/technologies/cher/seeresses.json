@@ -1,0 +1,29 @@
+{
+	"genericName": "Seeresses",
+	"specificName": "Seþōz",
+	"description": "The Germans believed that there was something sacred and prophetic in women, and the wise women knew the healing herbs.",
+	"cost": {
+		"food": 200,
+		"metal": 100
+	},
+	"requirements": {
+		"tech": "phase_town"
+	},
+	"requirementsTooltip": "Unlocked in Town Phase.",
+	"icon": "feminine_mystique.png",
+	"researchTime": 45,
+	"tooltip": "Women heal themselves: +1 health per second, 50% faster (+1.5) when idle.",
+	"modifications": [
+		{
+			"value": "Health/RegenRate",
+			"add": 1,
+			"affects": "FemaleCitizen"
+		},
+		{
+			"value": "Health/IdleRegenRate",
+			"add": 0.5,
+			"affects": "FemaleCitizen"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

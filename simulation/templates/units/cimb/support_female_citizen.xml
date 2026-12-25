@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_support_female_citizen">
+  <Auras datatype="tokens">units/cimb/female_spirit</Auras>
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Cimbrian Woman</GenericName>
+    <SpecificName>Kimbrōz Kwenōn</SpecificName>
+    <Icon>units/celt/support_female_citizen.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>units/germans/citizen_female.xml</Actor>
+  </VisualActor>
+</Entity>

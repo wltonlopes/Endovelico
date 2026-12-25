@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_special">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <wood>250</wood>
+      <metal>50</metal>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>1500</Max>
+  </Health>
+  <Identity>
+    <Classes datatype="tokens">CivSpecific</Classes>
+    <VisibleClasses datatype="tokens">-City Town Encampment</VisibleClasses>
+    <Icon>structures/mercenary_camp.png</Icon>
+    <Tooltip>Research the technologies of the Suebi.</Tooltip>
+    <Requirements>
+      <Techs datatype="tokens">-phase_city phase_town</Techs>
+    </Requirements>
+    <Civ>sueb</Civ>
+    <GenericName>Wagon Fort</GenericName>
+    <SpecificName>Wagnaz</SpecificName>
+  </Identity>
+  <Researcher>
+    <Technologies datatype="tokens">
+      sueb/mane_support
+      sueb/uriga_infantry
+    </Technologies>
+  </Researcher>
+  <ProductionQueue />
+  <Vision>
+    <Range>40</Range>
+  </Vision>
+  <Footprint replace="">
+    <Square width="21.5" depth="22.0" />
+    <Height>11.7</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="20.5" depth="21.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/suebi/wagon.xml</Actor>
+    <FoundationActor>structures/fndn_5x6.xml</FoundationActor>
+  </VisualActor>
+</Entity>

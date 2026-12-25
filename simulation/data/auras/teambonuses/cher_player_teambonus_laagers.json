@@ -1,0 +1,25 @@
+{
+	"type": "global",
+	"affects": [
+		"Encampment"
+	],
+	"affectedPlayers": [
+		"MutualAlly"
+	],
+	"modifications": [
+		{
+			"value": "Resistance/Entity/Damage/Hack",
+			"add": 1.5
+		},
+		{
+			"value": "Resistance/Entity/Damage/Pierce",
+			"add": 1.5
+		},
+		{
+			"value": "Resistance/Entity/Damage/Crush",
+			"add": 1.5
+		}
+	],
+	"auraName": "Laagers",
+	"auraDescription": "Wagon forts and encampments +1.5 hack, pierce and crush resistance levels (15% less damage)."
+}

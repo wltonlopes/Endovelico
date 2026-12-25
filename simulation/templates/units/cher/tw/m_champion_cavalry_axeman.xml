@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gerado por tools/gen_battalions.py: soldado do batalhão de units/cher/champion_cavalry_axeman. -->
+<Entity parent="tw_tough_cavalry|tw_battalion_member|units/cher/champion_cavalry_axeman">
+  <Identity>
+    <SelectionGroupName>units/cher/tw/champion_cavalry_axeman</SelectionGroupName>
+  </Identity>
+</Entity>

@@ -2,11 +2,8 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/soninke/wall_long.dae</mesh>
-      <props>
-        <prop actor="props/structures/decals/spart_barracks.xml" attachpoint="root"/>
-      </props>
+    <variant frequency="1" name="wall_medium">
+      <mesh>structural/soninke/wall_medium.dae</mesh>
       <textures>
         <texture file="structural/sonin/struct.png" name="baseTex"/>
         <texture file="structural/sonin/struct_spec.png" name="specTex"/>
@@ -19,7 +16,7 @@
     <variant frequency="1" name="ungarrisoned"/>
     <variant name="garrisoned">
       <props>
-        <prop actor="props/special/common/garrison_flag_urew.xml" attachpoint="garrisoned"/>
+        <prop actor="props/special/common/garrison_flag_sonin.xml" attachpoint="garrisoned"/>
       </props>
     </variant>
   </group>

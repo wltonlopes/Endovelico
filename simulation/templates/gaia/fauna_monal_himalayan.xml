@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="1.2" depth="1.6"/>
+    <Height>2.0</Height>
+  </Footprint>
+  <Health>
+    <Max>4</Max>
+  </Health>
+  <Identity>
+    <GenericName>Himalayan Monal</GenericName>
+    <SpecificName>Lophophorus impejanus</SpecificName>
+    <Icon>gaia/fauna_monal_himalayan.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>40</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>3.0</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/monal_himalayan.xml</Actor>
+  </VisualActor>
+</Entity>

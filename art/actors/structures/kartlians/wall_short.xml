@@ -2,8 +2,8 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/kartlians/wall_long.dae</mesh>
+    <variant frequency="1" name="wall_short">
+      <mesh>structural/kartlians/wall_short.dae</mesh>
       <textures>
         <texture file="structural/kartl/struct.png" name="baseTex"/>
         <texture file="structural/kartl/struct_spec.png" name="specTex"/>

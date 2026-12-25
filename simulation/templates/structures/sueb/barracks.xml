@@ -1,28 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_military_barracks">
   <Cost>
-    <BuildTime>120</BuildTime>
     <Resources>
       <wood>200</wood>
-      <stone>200</stone>
+      <stone>100</stone>
     </Resources>
   </Cost>
-  <Footprint>
-    <Square width="26.0" depth="24.0"/>
-    <Height>5.0</Height>
+  <Footprint replace="">
+    <Square width="21.5" depth="22.0" />
+    <Height>15.1</Height>
   </Footprint>
   <Health>
-    <SpawnEntityOnDeath>decay|rubble/rubble_stone_6x6</SpawnEntityOnDeath>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
   </Health>
   <Identity>
     <Civ>sueb</Civ>
-    <SpecificName>Druthislegra</SpecificName>
+    <SpecificName>Harjalagrą</SpecificName>
+    <GenericName>Barracks</GenericName>
   </Identity>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -pair_unlock_champions_sele
+    </Technologies>
+  </Researcher>
   <Obstruction>
-    <Static width="24.0" depth="22.0"/>
+    <Static width="20.5" depth="21.0" />
   </Obstruction>
   <VisualActor>
-    <Actor>structures/suebians/barracks.xml</Actor>
-    <FoundationActor>structures/fndn_6x6.xml</FoundationActor>
+    <Actor>structures/suebi/barracks.xml</Actor>
+    <FoundationActor>structures/fndn_5x6.xml</FoundationActor>
   </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/infantry_spearman_b
+      units/{civ}/infantry_javelineer_b
+      units/{civ}/infantry_swordsman_b
+      units/{civ}/infantry_archer_b
+      units/{civ}/infantry_axeman_b
+      units/{civ}/champion_infantry_swordsman
+    </Entities>
+  </Trainer>
 </Entity>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_infantry_javelineer">
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Chatti Envoy</GenericName>
+    <SpecificName>Xattīz Ragin</SpecificName>
+    <Icon>units/sueb/infantry_javelineer.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <VisualActor>
+    <Actor>units/suebians/infantry_javelinist_e.xml</Actor>
+  </VisualActor>
+</Entity>

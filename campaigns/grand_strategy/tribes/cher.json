@@ -1,0 +1,9 @@
+{
+	"code": "cher",
+	"name": "Cherusci",
+	"civ": "cher",
+	"color": "70 120 60",
+	"startProvinces": [
+		"hercynia"
+	]
+}

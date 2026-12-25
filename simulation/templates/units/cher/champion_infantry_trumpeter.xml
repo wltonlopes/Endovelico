@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_infantry_trumpeter">
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Sicambrian Lur Bearer</GenericName>
+    <SpecificName>Sukambōz Haurnjô</SpecificName>
+    <Icon>units/gaul/champion_swordsman_carnyx.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <VisualActor>
+    <Actor>units/cherusci/infantry_lur_c.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_special">
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <wood>200</wood>
+      <stone>200</stone>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>2000</Max>
+  </Health>
+  <Identity>
+    <Classes datatype="tokens">CivSpecific</Classes>
+    <VisibleClasses datatype="tokens">-City Town Assembly</VisibleClasses>
+    <Icon>structures/monument.png</Icon>
+    <Tooltip>Research the technologies of the Cimbri.</Tooltip>
+    <Requirements>
+      <Techs datatype="tokens">-phase_city phase_town</Techs>
+    </Requirements>
+    <Civ>cimb</Civ>
+    <GenericName>Assembly</GenericName>
+    <SpecificName>Þing</SpecificName>
+  </Identity>
+  <Researcher>
+    <Technologies datatype="tokens">
+      cimb/amber_monopoly
+      cimb/axe_tradition
+      cimb/scandinavian_piracy
+    </Technologies>
+  </Researcher>
+  <ProductionQueue />
+  <Vision>
+    <Range>40</Range>
+  </Vision>
+  <Footprint replace="">
+    <Square width="28.0" depth="28.5" />
+    <Height>11.6</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="27.0" depth="27.5" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cimbri/assembly.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+</Entity>

@@ -1,22 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_civic_civil_centre">
-  <Footprint>
-    <Square width="34.0" depth="30.0"/>
-    <Height>8.0</Height>
+  <Footprint replace="">
+    <Square width="23.0" depth="28.0" />
+    <Height>16.3</Height>
   </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_brit_cc</SpawnEntityOnDeath>
+  </Health>
   <Identity>
     <Civ>sueb</Civ>
     <SpecificName>Fulkasrēdaz</SpecificName>
+    <GenericName>Civic Center</GenericName>
   </Identity>
   <Obstruction>
-    <Static width="32.0" depth="28.0"/>
+    <Static width="22.0" depth="27.0" />
   </Obstruction>
+  <VisualActor>
+    <Actor>structures/suebi/civil_centre.xml</Actor>
+    <FoundationActor>structures/fndn_6x7.xml</FoundationActor>
+    <SelectionShape>
+      <Footprint />
+    </SelectionShape>
+  </VisualActor>
   <Trainer>
-    <Entities datatype="tokens">
+    <Entities datatype="tokens" replace="">
+      units/{civ}/support_female_citizen
+      units/{civ}/support_civilian
+      units/{civ}/infantry_spearman_b
+      units/{civ}/infantry_javelineer_b
+      units/{civ}/cavalry_javelineer_b
+      units/{civ}/cavalry_scout
     </Entities>
   </Trainer>
-  <VisualActor>
-    <Actor>structures/suebians/civic_center.xml</Actor>
-    <FoundationActor>structures/fndn_8x7.xml</FoundationActor>
-  </VisualActor>
+  <StatusBars>
+    <HeightOffset>18.3</HeightOffset>
+  </StatusBars>
 </Entity>

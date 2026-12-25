@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_gate">
   <Footprint>
-    <Square width="37" depth="9" />
+    <Square width="25.2" depth="9" />
     <Height>12.6</Height>
   </Footprint>
   <Identity>
     <Civ>mand</Civ>
-    <SpecificName></SpecificName>
+    <SpecificName />
   </Identity>
   <Obstruction>
     <Obstructions>
-      <Right width="10" depth="8" x="13" z="0" />
-      <Left width="10" depth="8" x="-13" z="0" />
-      <Door width="16" depth="8" x="0" z="0" />
+      <Right width="6.9" depth="8" x="8.92" z="0" />
+      <Left width="6.9" depth="8" x="-8.92" z="0" />
+      <Door width="11.0" depth="8" x="0" z="0" />
     </Obstructions>
   </Obstruction>
   <StatusBars>
@@ -21,32 +21,32 @@
   <TurretHolder>
     <TurretPoints>
       <One>
-        <X>10</X>
+        <X>6.9</X>
         <Y>11.6</Y>
         <Z>3</Z>
       </One>
       <Two>
-        <X>-10</X>
+        <X>-6.9</X>
         <Y>11.6</Y>
         <Z>3</Z>
       </Two>
       <Three>
-        <X>10</X>
+        <X>6.9</X>
         <Y>11.6</Y>
         <Z>-3</Z>
       </Three>
       <Four>
-        <X>-10</X>
+        <X>-6.9</X>
         <Y>11.6</Y>
         <Z>-3</Z>
       </Four>
       <Five>
-        <X>10</X>
+        <X>6.9</X>
         <Y>11.6</Y>
         <Z>0</Z>
       </Five>
       <Six>
-        <X>-10</X>
+        <X>-6.9</X>
         <Y>11.6</Y>
         <Z>0</Z>
       </Six>
@@ -55,4 +55,7 @@
   <VisualActor>
     <Actor>structures/mande/wall_gate.xml</Actor>
   </VisualActor>
+  <WallPiece>
+    <Length>24.7</Length>
+  </WallPiece>
 </Entity>

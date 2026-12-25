@@ -2,8 +2,8 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/armenia/wall_long.dae</mesh>
+    <variant frequency="1" name="wall_medium">
+      <mesh>structural/armenia/wall_medium.dae</mesh>
       <textures>
         <texture file="structural/arme_struct.png" name="baseTex"/>
         <texture file="structural/arme_struct_spec.png" name="specTex"/>
@@ -16,7 +16,7 @@
     <variant frequency="1" name="ungarrisoned"/>
     <variant name="garrisoned">
       <props>
-        <prop actor="props/special/common/garrison_flag_yayo.xml" attachpoint="garrisoned" selectable="false"/>
+        <prop actor="props/special/common/garrison_flag_arme.xml" attachpoint="garrisoned" selectable="false"/>
 
       </props>
     </variant>

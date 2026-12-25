@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_fortress">
+  <Footprint replace="">
+    <Square width="28.0" depth="28.0" />
+    <Height>19.2</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Burgz</SpecificName>
+    <GenericName>Fortress</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="27.0" depth="27.0" />
+  </Obstruction>
+  <Sound>
+    <SoundGroups>
+      <select>interface/select/building/sel_broch.xml</select>
+      <constructed>interface/complete/building/complete_broch.xml</constructed>
+    </SoundGroups>
+  </Sound>
+  <VisualActor>
+    <Actor>structures/cherusci/fortress.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+  <WallPiece>
+    <Length>28</Length>
+  </WallPiece>
+  <Trainer disable="" />
+  <StatusBars>
+    <HeightOffset>21.2</HeightOffset>
+  </StatusBars>
+</Entity>

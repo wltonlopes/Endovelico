@@ -2,8 +2,8 @@
 <actor version="1">
   <castshadow />
   <group>
-    <variant frequency="1" name="Pyu Wall Short">
-      <mesh>structural/pyu/wall_long.dae</mesh>
+    <variant frequency="1" name="wall_short">
+      <mesh>structural/pyu/wall_short.dae</mesh>
       <textures>
         <texture file="structural/pyu_struct.png" name="baseTex" />
         <texture file="structural/pyu_struct_spec.png" name="specTex" />

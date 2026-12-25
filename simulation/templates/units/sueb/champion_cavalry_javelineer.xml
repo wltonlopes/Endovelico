@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_cavalry_javelineer">
+  <Identity>
+    <Civ>sueb</Civ>
+    <GenericName>Semnones Champion</GenericName>
+    <SpecificName>Semnaniz Haliþaridaʀ</SpecificName>
+    <Icon>units/sueb/cavalry_javelineer.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <VisualActor>
+    <Actor>units/suebians/cavalry_javelinist_e_m.xml</Actor>
+  </VisualActor>
+</Entity>

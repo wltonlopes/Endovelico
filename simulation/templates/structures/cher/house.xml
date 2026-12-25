@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_civic_house_big">
+  <Footprint replace="">
+    <Square width="14.0" depth="14.0" />
+    <Height>9.5</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_wood_3x3</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Hūsą</SpecificName>
+    <GenericName>House</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="13.5" depth="13.5" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cherusci/house.xml</Actor>
+    <FoundationActor>structures/fndn_4x4.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/support_female_citizen_house
+    </Entities>
+  </Trainer>
+</Entity>

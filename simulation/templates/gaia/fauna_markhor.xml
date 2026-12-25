@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_deer">
+  <Footprint>
+    <Square width="1.7" depth="3.3"/>
+    <Height>3.8</Height>
+  </Footprint>
+  <Health>
+    <Max>35</Max>
+  </Health>
+  <Identity>
+    <GenericName>Markhor</GenericName>
+    <SpecificName>Capra falconeri</SpecificName>
+    <Icon>gaia/fauna_markhor.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>140</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>4.8</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/markhor.xml</Actor>
+  </VisualActor>
+</Entity>

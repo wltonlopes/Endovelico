@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_hero_cavalry_swordsman">
+  <Auras datatype="tokens">
+      units/heroes/germ_hero_boiorix_1
+    </Auras>
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Segimer</GenericName>
+    <SpecificName>Sigimariz</SpecificName>
+    <Icon>units/germ/hero_boiorix.png</Icon>
+  </Identity>
+  <VisualActor>
+    <Actor>units/suebians/hero_cavalry_swordsman_boiorix_m.xml</Actor>
+  </VisualActor>
+</Entity>

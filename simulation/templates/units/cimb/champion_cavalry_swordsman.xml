@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_cavalry_swordsman">
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Cimbrian Noble Horseman</GenericName>
+    <SpecificName>Ridjô Aþulijaz</SpecificName>
+    <Icon>units/germ/champion_cavalry.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <VisualActor>
+    <Actor>units/germans/cavalry_swordsman_c_m.xml</Actor>
+  </VisualActor>
+</Entity>

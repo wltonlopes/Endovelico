@@ -1101,6 +1101,42 @@
 			{ "Template": "units/spart/hero_brasidas", "Category": "hero", "Cost": 55, "Max": 1 },
 			{ "Template": "units/spart/hero_leonidas", "Category": "hero", "Cost": 55, "Max": 1 }
 		],
+		"cher": [
+			{ "Template": "units/cher/infantry_spearman_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cher/infantry_axeman_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cher/infantry_marsi_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cher/infantry_chauci_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cher/infantry_javelineer_b", "Category": "ranged", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cher/infantry_archer_b", "Category": "ranged", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cher/infantry_angrivarii_b", "Category": "ranged", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cher/cavalry_javelineer_b", "Category": "cavalry", "Cost": 15, "Max": 20 },
+			{ "Template": "units/cher/cavalry_spearman_b", "Category": "cavalry", "Cost": 15, "Max": 20 },
+			{ "Template": "units/cher/champion_infantry_swordsman", "Category": "champion", "Cost": 22, "Max": 10 },
+			{ "Template": "units/cher/champion_infantry_javelineer", "Category": "champion", "Cost": 22, "Max": 10 },
+			{ "Template": "units/cher/champion_cavalry_axeman", "Category": "champion", "Cost": 33, "Max": 8 },
+			{ "Template": "units/cher/siege_ram", "Category": "siege", "Cost": 30, "Max": 4 },
+			{ "Template": "units/cher/hero_inguiomer", "Category": "hero", "Cost": 75, "Max": 1 },
+			{ "Template": "units/cher/hero_segimer", "Category": "hero", "Cost": 75, "Max": 1 },
+			{ "Template": "units/cher/hero_arminius", "Category": "hero", "Cost": 75, "Max": 1 }
+		],
+		"cimb": [
+			{ "Template": "units/cimb/infantry_spearman_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cimb/infantry_swordsman_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cimb/infantry_ambrones_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cimb/infantry_teutones_b", "Category": "infantry", "Cost": 12, "Max": 20 },
+			{ "Template": "units/cimb/infantry_javelineer_b", "Category": "ranged", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cimb/infantry_slinger_b", "Category": "ranged", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cimb/infantry_volcae_b", "Category": "ranged", "Cost": 10, "Max": 30 },
+			{ "Template": "units/cimb/cavalry_javelineer_b", "Category": "cavalry", "Cost": 15, "Max": 20 },
+			{ "Template": "units/cimb/cavalry_spearman_b", "Category": "cavalry", "Cost": 15, "Max": 20 },
+			{ "Template": "units/cimb/champion_infantry_axeman", "Category": "champion", "Cost": 22, "Max": 10 },
+			{ "Template": "units/cimb/champion_infantry_javelineer", "Category": "champion", "Cost": 22, "Max": 10 },
+			{ "Template": "units/cimb/champion_cavalry_swordsman", "Category": "champion", "Cost": 33, "Max": 8 },
+			{ "Template": "units/cimb/siege_ram", "Category": "siege", "Cost": 30, "Max": 4 },
+			{ "Template": "units/cimb/hero_lugius", "Category": "hero", "Cost": 75, "Max": 1 },
+			{ "Template": "units/cimb/hero_teutobod", "Category": "hero", "Cost": 75, "Max": 1 },
+			{ "Template": "units/cimb/hero_boiorix", "Category": "hero", "Cost": 75, "Max": 1 }
+		],
 		"sueb": [
 			{ "Template": "units/sueb/infantry_axeman_b", "Category": "infantry", "Cost": 10, "Max": 30 },
 			{ "Template": "units/sueb/infantry_spearman_b", "Category": "infantry", "Cost": 10, "Max": 30 },
@@ -1111,7 +1147,14 @@
 			{ "Template": "units/sueb/champion_infantry", "Category": "champion", "Cost": 22, "Max": 10 },
 			{ "Template": "units/sueb/champion_infantry_axeman", "Category": "champion", "Cost": 23, "Max": 10 },
 			{ "Template": "units/sueb/champion_cavalry", "Category": "champion", "Cost": 33, "Max": 10 },
-			{ "Template": "units/sueb/siege_ram", "Category": "siege", "Cost": 30, "Max": 4 }
+			{ "Template": "units/sueb/siege_ram", "Category": "siege", "Cost": 30, "Max": 4 },
+			{ "Template": "units/sueb/infantry_swordsman_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/sueb/infantry_harii_b", "Category": "infantry", "Cost": 10, "Max": 30 },
+			{ "Template": "units/sueb/infantry_archer_b", "Category": "ranged", "Cost": 10, "Max": 30 },
+			{ "Template": "units/sueb/champion_cavalry_javelineer", "Category": "champion", "Cost": 33, "Max": 8 },
+			{ "Template": "units/sueb/hero_cimberius_mounted", "Category": "hero", "Cost": 75, "Max": 1 },
+			{ "Template": "units/sueb/hero_ariovistus_mounted", "Category": "hero", "Cost": 75, "Max": 1 },
+			{ "Template": "units/sueb/hero_maroboduus_mounted", "Category": "hero", "Cost": 75, "Max": 1 }
 		],
 		"suva": [
 			{ "Template": "units/suva/infantry_spearman_b", "Category": "infantry", "Cost": 10, "Max": 30 },

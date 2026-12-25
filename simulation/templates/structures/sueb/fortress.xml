@@ -1,28 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_military_fortress">
-  <Footprint>
-    <Square width="30.0" depth="30.0"/>
-    <Height>20.0</Height>
+  <Footprint replace="">
+    <Square width="28.5" depth="28.0" />
+    <Height>23.9</Height>
   </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
   <Identity>
     <Civ>sueb</Civ>
     <SpecificName>Burgz</SpecificName>
+    <GenericName>Fortress</GenericName>
   </Identity>
   <Obstruction>
-    <Static width="28.0" depth="28.0"/>
+    <Static width="27.5" depth="27.0" />
   </Obstruction>
+  <Sound>
+    <SoundGroups>
+      <select>interface/select/building/sel_broch.xml</select>
+      <constructed>interface/complete/building/complete_broch.xml</constructed>
+    </SoundGroups>
+  </Sound>
+  <VisualActor>
+    <Actor>structures/suebi/fortress.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+  <WallPiece>
+    <Length>28</Length>
+  </WallPiece>
   <Trainer>
-    <Entities datatype="tokens">
+    <Entities datatype="tokens" replace="">
       units/{civ}/champion_infantry_axeman
       units/{civ}/champion_infantry
       units/{civ}/champion_cavalry
     </Entities>
   </Trainer>
-  <VisualActor>
-    <Actor>structures/suebians/fortress.xml</Actor>
-  </VisualActor>
-  <WallPiece>
-    <Length>16.8</Length>
-    <Indent>5.8</Indent>
-  </WallPiece>
+  <StatusBars>
+    <HeightOffset>25.9</HeightOffset>
+  </StatusBars>
 </Entity>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_special">
+  <BuildRestrictions>
+    <Territory>own neutral</Territory>
+  </BuildRestrictions>
+  <Cost>
+    <BuildTime>150</BuildTime>
+    <Resources>
+      <wood>300</wood>
+      <stone>100</stone>
+    </Resources>
+  </Cost>
+  <Health>
+    <Max>1750</Max>
+  </Health>
+  <Identity>
+    <Classes datatype="tokens">CivSpecific</Classes>
+    <VisibleClasses datatype="tokens">-City Town Encampment</VisibleClasses>
+    <Icon>structures/military_settlement.png</Icon>
+    <Tooltip>Train the allied warriors of the migration and wagons. Buildable in own or neutral territory. Can be packed onto wagons and moved.</Tooltip>
+    <Requirements>
+      <Techs datatype="tokens">-phase_city phase_town</Techs>
+    </Requirements>
+    <Civ>cimb</Civ>
+    <GenericName>Nordic Camp</GenericName>
+    <SpecificName>Wīk</SpecificName>
+  </Identity>
+  <TerritoryDecay disable="" />
+  <Upgrade>
+    <Pack>
+      <Entity>units/cimb/camp_packed</Entity>
+      <Icon>units/germ/support_wagon.png</Icon>
+      <Tooltip>Load the camp onto wagons to move it.</Tooltip>
+      <Time>20</Time>
+    </Pack>
+  </Upgrade>
+  <Trainer>
+    <BatchTimeModifier>0.8</BatchTimeModifier>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/infantry_helvetii_b
+      units/{civ}/infantry_volcae_b
+      units/{civ}/infantry_ambrones_b
+      units/{civ}/infantry_teutones_b
+      units/{civ}/support_wagon
+    </Entities>
+  </Trainer>
+  <ProductionQueue />
+  <Vision>
+    <Range>40</Range>
+  </Vision>
+  <Footprint replace="">
+    <Square width="28.5" depth="28.0" />
+    <Height>9.3</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="27.5" depth="27.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cimbri/camp.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+</Entity>

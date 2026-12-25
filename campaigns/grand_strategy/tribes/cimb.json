@@ -1,0 +1,9 @@
+{
+	"code": "cimb",
+	"name": "Cimbri",
+	"civ": "cimb",
+	"color": "150 60 60",
+	"startProvinces": [
+		"denmark"
+	]
+}

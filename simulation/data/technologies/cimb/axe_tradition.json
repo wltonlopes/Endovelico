@@ -1,0 +1,34 @@
+{
+	"genericName": "Axe Tradition",
+	"specificName": "Akwisī",
+	"description": "The axe was the tool and the weapon of the North since the Battle Axe cultures.",
+	"cost": {
+		"wood": 200,
+		"metal": 300
+	},
+	"requirements": {
+		"tech": "phase_town"
+	},
+	"requirementsTooltip": "Unlocked in Town Phase.",
+	"icon": "battle_axe.png",
+	"researchTime": 45,
+	"tooltip": "Axemen +10% attack damage.",
+	"modifications": [
+		{
+			"value": "Attack/Melee/Damage/Hack",
+			"multiply": 1.1,
+			"affects": "Axeman"
+		},
+		{
+			"value": "Attack/Melee/Damage/Pierce",
+			"multiply": 1.1,
+			"affects": "Axeman"
+		},
+		{
+			"value": "Attack/Melee/Damage/Crush",
+			"multiply": 1.1,
+			"affects": "Axeman"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

@@ -218,6 +218,27 @@ ANIMALS = {
 	"prairie_dog": ("gaia/fauna_rabbit", "Black-Tailed Prairie Dog", "Cynomys ludovicianus", 2, 15, None),
 	"quail_gambel": ("gaia/fauna_rabbit", "Gambel's Quail", "Callipepla gambelii", 2, 15, None),
 	"quail_gambel_female": ("gaia/fauna_rabbit", "Gambel's Quail Hen", "Callipepla gambelii", 2, 15, None),
+	# Asian catalog ("A-Catálogo animales Asi.blend"). Central Asia:
+	"bustard_great": ("gaia/fauna_rabbit", "Great Bustard", "Otis tarda", 8, 70, None),
+	"gazelle_mongolian": ("gaia/fauna_gazelle", "Mongolian Gazelle Buck", "Procapra gutturosa", 18, 90, None),
+	"gazelle_mongolian_female": ("gaia/fauna_gazelle", "Mongolian Gazelle Doe", "Procapra gutturosa", 15, 80, None),
+	"crane_demoiselle": ("gaia/fauna_rabbit", "Demoiselle Crane", "Grus virgo", 5, 45, None),
+	"crane_siberian": ("gaia/fauna_rabbit", "Siberian Crane", "Leucogeranus leucogeranus", 6, 50, None),
+	"onager": ("gaia/fauna_zebra", "Onager", "Equus hemionus", 60, 180, None),
+	"horse_takhi": ("gaia/fauna_zebra", "Takhi", "Equus ferus przewalskii", 70, 200, None),
+	"marmot_tarbagan": ("gaia/fauna_rabbit", "Tarbagan Marmot", "Marmota sibirica", 8, 50, None),
+	"argali": ("gaia/fauna_deer", "Argali Ram", "Ovis ammon", 40, 160, None),
+	"argali_female": ("gaia/fauna_deer", "Argali Ewe", "Ovis ammon", 30, 120, None),
+	# Himalaya:
+	"bear_tibetan": ("gaia/fauna_bear_brown", "Tibetan Blue Bear", "Ursus arctos pruinosus", None, None, None),
+	"yak_wild": ("gaia/fauna_boar", "Wild Yak", "Bos mutus", 170, 400, 20),
+	"chiru": ("gaia/fauna_gazelle", "Chiru Buck", "Pantholops hodgsonii", 20, 100, None),
+	"chiru_female": ("gaia/fauna_gazelle", "Chiru Doe", "Pantholops hodgsonii", 18, 90, None),
+	"markhor": ("gaia/fauna_deer", "Markhor", "Capra falconeri", 35, 140, None),
+	"monal_himalayan": ("gaia/fauna_rabbit", "Himalayan Monal", "Lophophorus impejanus", 4, 40, None),
+	"tahr_himalayan": ("gaia/fauna_deer", "Himalayan Tahr", "Hemitragus jemlahicus", 30, 120, None),
+	"takin": ("gaia/fauna_deer", "Takin", "Budorcas taxicolor", 70, 250, None),
+	"snowcock_tibetan": ("gaia/fauna_rabbit", "Tibetan Snowcock", "Tetraogallus tibetanus", 3, 30, None),
 }
 
 

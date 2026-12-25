@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_short">
   <Footprint>
-    <Square width="18.0" depth="8.0"/>
+    <Square width="17.0" depth="8.0" />
     <Height>12.6</Height>
   </Footprint>
   <Identity>
@@ -9,13 +9,13 @@
     <SpecificName>!</SpecificName>
   </Identity>
   <Obstruction>
-    <Static width="17.5" depth="7.5"/>
+    <Static width="16.0" depth="7.5" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>13.6</HeightOffset>
   </StatusBars>
   <WallPiece>
-    <Length>8.0</Length>
+    <Length>16.5</Length>
   </WallPiece>
   <VisualActor>
     <Actor>structures/paiute/wall_short.xml</Actor>

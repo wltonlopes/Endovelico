@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/germ/support_healer_b">
+  <Identity>
+    <Civ>cimb</Civ>
+    <SelectionGroupName>units/cimb/support_healer_b</SelectionGroupName>
+    <GenericName>Cimbrian Priest</GenericName>
+    <SpecificName>Gudijô</SpecificName>
+  </Identity>
+  <Promotion>
+    <Entity>units/cimb/support_healer_a</Entity>
+  </Promotion>
+</Entity>

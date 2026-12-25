@@ -2,8 +2,8 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/tocharians/wall_long.dae</mesh>
+    <variant frequency="1" name="wall_short">
+      <mesh>structural/tocharians/wall_short.dae</mesh>
       <textures>
         <texture file="structural/tocha_struct.png" name="baseTex"/>
         <texture file="structural/tocha_struct_spec.png" name="specTex"/>

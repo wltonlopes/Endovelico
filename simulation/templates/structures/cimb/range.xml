@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_range">
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Practice Range</GenericName>
+    <SpecificName>Skutą Gardaz</SpecificName>
+  </Identity>
+  <VisualActor>
+    <Actor>structures/cimbri/range.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+  </VisualActor>
+  <Footprint replace="">
+    <Square width="27.5" depth="27.5" />
+    <Height>15.6</Height>
+  </Footprint>
+  <Obstruction>
+    <Static width="26.5" depth="26.5" />
+  </Obstruction>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/infantry_javelineer_b
+      units/{civ}/infantry_slinger_b
+    </Entities>
+  </Trainer>
+</Entity>

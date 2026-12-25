@@ -6,7 +6,7 @@
       <mesh>structural/libyans/wall_gate.dae</mesh>
       <props>
         <prop actor="props/structures/libyans/wall_gate_struct.xml" attachpoint="root" />
-        <prop actor="structures/libyan/wall_gate_door.xml" attachpoint="root" />
+        <prop actor="structures/libyans/wall_gate_door.xml" attachpoint="root" />
       </props>
       <textures>
         <texture file="structural/liby_struct.png" name="baseTex" />

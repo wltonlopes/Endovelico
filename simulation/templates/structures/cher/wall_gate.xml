@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_defensive_wall_gate">
+  <Footprint replace="">
+    <Square width="27.5" depth="7.0" />
+    <Height>22.7</Height>
+  </Footprint>
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Gate</GenericName>
+    <SpecificName>Walląz Durą</SpecificName>
+  </Identity>
+  <Obstruction>
+    <Obstructions>
+      <Right width="7.4" depth="6.0" x="10.05" z="0" />
+      <Left width="7.4" depth="6.0" x="-10.05" z="0" />
+      <Door width="12.7" depth="6.0" x="0" z="0" />
+    </Obstructions>
+  </Obstruction>
+  <StatusBars>
+    <HeightOffset>23.7</HeightOffset>
+  </StatusBars>
+  <TurretHolder>
+    <TurretPoints>
+      <One>
+        <X>3</X>
+        <Y>8.8</Y>
+        <Z>2</Z>
+      </One>
+      <Two>
+        <X>-3</X>
+        <Y>8.8</Y>
+        <Z>2</Z>
+      </Two>
+      <Three>
+        <X>8</X>
+        <Y>8.8</Y>
+        <Z>0</Z>
+      </Three>
+      <Four>
+        <X>-8</X>
+        <Y>8.8</Y>
+        <Z>0</Z>
+      </Four>
+    </TurretPoints>
+  </TurretHolder>
+  <VisualActor>
+    <Actor>structures/cherusci/wall_gate.xml</Actor>
+  </VisualActor>
+  <WallPiece>
+    <Length>27.1</Length>
+  </WallPiece>
+</Entity>

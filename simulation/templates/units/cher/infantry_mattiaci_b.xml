@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_melee_maceman">
+  <Identity>
+    <Civ>cher</Civ>
+    <SelectionGroupName>units/cher/infantry_mattiaci_b</SelectionGroupName>
+    <GenericName>Mattiaci Clubman</GenericName>
+    <SpecificName>Matjakōz Klumbōnharjaz</SpecificName>
+    <Icon>units/sueb/infantry_clubman.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_town</Techs>
+    </Requirements>
+  </Identity>
+  <Promotion>
+    <Entity>units/cher/infantry_mattiaci_a</Entity>
+  </Promotion>
+  <VisualActor>
+    <Actor>units/suebians/infantry_clubman.xml</Actor>
+  </VisualActor>
+</Entity>

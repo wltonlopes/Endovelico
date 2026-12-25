@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_barracks">
+  <Cost>
+    <Resources>
+      <wood>200</wood>
+      <stone>100</stone>
+    </Resources>
+  </Cost>
+  <Footprint replace="">
+    <Square width="21.5" depth="22.0" />
+    <Height>13.5</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cimb</Civ>
+    <SpecificName>Harjabergaz</SpecificName>
+    <GenericName>Barracks</GenericName>
+  </Identity>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -pair_unlock_champions_sele
+    </Technologies>
+  </Researcher>
+  <Obstruction>
+    <Static width="20.5" depth="21.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cimbri/barracks.xml</Actor>
+    <FoundationActor>structures/fndn_5x6.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/infantry_spearman_b
+      units/{civ}/infantry_javelineer_b
+      units/{civ}/infantry_slinger_b
+      units/{civ}/infantry_swordsman_b
+      units/{civ}/champion_infantry_axeman
+    </Entities>
+  </Trainer>
+</Entity>

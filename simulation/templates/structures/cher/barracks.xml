@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_barracks">
+  <Cost>
+    <Resources>
+      <wood>200</wood>
+      <stone>100</stone>
+    </Resources>
+  </Cost>
+  <Footprint replace="">
+    <Square width="22.0" depth="21.5" />
+    <Height>10.3</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Harjalagrą</SpecificName>
+    <GenericName>Barracks</GenericName>
+  </Identity>
+  <Researcher>
+    <Technologies datatype="tokens">
+      -pair_unlock_champions_sele
+    </Technologies>
+  </Researcher>
+  <Obstruction>
+    <Static width="21.0" depth="20.5" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cherusci/barracks.xml</Actor>
+    <FoundationActor>structures/fndn_6x5.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/infantry_javelineer_b
+      units/{civ}/infantry_spearman_b
+      units/{civ}/infantry_archer_b
+      units/{civ}/infantry_axeman_b
+      units/{civ}/champion_infantry_swordsman
+    </Entities>
+  </Trainer>
+</Entity>

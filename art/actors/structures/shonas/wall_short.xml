@@ -3,7 +3,7 @@
   <castshadow/>
   <group>
     <variant frequency="1" name="Shona Wall Short">
-      <mesh>structural/shonas/wall_short.dae</mesh>opllllllllllllll
+      <mesh>structural/shonas/wall_short.dae</mesh>
       <textures>
         <texture file="structural/shona_struct.png" name="baseTex"/>
         <texture file="structural/shona_struct_spec.png" name="specTex"/>

@@ -36,7 +36,9 @@ ACTORS = ["ostrich", "ostrich_female", "rhea",
 	"crane_crowned", "marabou", "hornbill_ground",
 	# Avestruz.blend (southern ostriches) and the American catalog.
 	"ostrich_south", "ostrich_south_female", "rhea_puna", "jabiru", "goose_andean", "goose_upland",
-	"penguin_magellanic", "auk_great"]
+	"penguin_magellanic", "auk_great",
+	# Asian catalog.
+	"bustard_great", "crane_demoiselle", "crane_siberian", "monal_himalayan"]
 BONES = ["Body", "Neck_Low", "Neck_High", "Head", "Leg_L", "Shin_L", "Foot_L", "Leg_R", "Shin_R", "Foot_R",
 	"Rear", "Tail", "Wing_R", "WingTip_R", "Wing_L", "WingTip_L"]
 B = {name: i for i, name in enumerate(BONES)}

@@ -1,0 +1,19 @@
+{
+	"type": "range",
+	"radius": 90,
+	"affects": [
+		"Unit"
+	],
+	"affectedPlayers": [
+		"Enemy"
+	],
+	"modifications": [
+		{
+			"value": "Vision/Range",
+			"multiply": 0.5
+		}
+	],
+	"auraName": "Nigra Scuta, Tincta Corpora",
+	"auraDescription": "The Harii fight at night with black shields and painted bodies. Enemy units −50% vision range.",
+	"overlayIcon": "art/textures/ui/session/auras/fear.png"
+}

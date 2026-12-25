@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_boar">
+  <Attack>
+    <Melee>
+      <Damage>
+        <Hack>20</Hack>
+      </Damage>
+    </Melee>
+  </Attack>
+  <Footprint>
+    <Square width="2.6" depth="5.8"/>
+    <Height>4.5</Height>
+  </Footprint>
+  <Health>
+    <Max>170</Max>
+  </Health>
+  <Identity>
+    <GenericName>Wild Yak</GenericName>
+    <SpecificName>Bos mutus</SpecificName>
+    <Icon>gaia/fauna_yak_wild.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>400</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>5.5</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/yak_wild.xml</Actor>
+  </VisualActor>
+</Entity>

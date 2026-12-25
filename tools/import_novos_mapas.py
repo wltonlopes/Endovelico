@@ -300,7 +300,7 @@ B["arabia"] = dict(B["desert"],
 B["central_asian_desert"] = dict(B["desert"],
 	base=mix(("desert_dirt_persia_1", 2), ("desert_sand_scrub", 3), ("desert_lakebed_dry", 1), ("desert_grass_a_sand", 2)),
 	cliff="desert_cliff_persia_1", trees=[T("bush_steppe_03", 3), T("tamarix", 2), T("bush_badlands", 2)],
-	fauna=[F("saiga", 4, 3), F("gazelle", 3, 3), F("wild_ass_european", 2, 3), F("camel_bactrianus", 2, 2), F("wolf", 1, 2),
+	fauna=[F("saiga", 4, 3), F("gazelle", 3, 3), F("onager", 2, 3), F("camel_bactrianus", 2, 2), F("wolf", 1, 2),
 		F("hyena", 1, 1), F("cheetah", 1, 1)], colour=(196, 176, 126))
 B["tugai"] = dict(B["nile"],
 	base=mix(("steppe_grass_mud_01", 2), ("persia_grass_01", 2), ("steppe_grass_green_a", 2), ("persia_grass_dirt_01", 1)),
@@ -308,18 +308,19 @@ B["tugai"] = dict(B["nile"],
 	trees=[T("poplar", 3), T("tamarix", 4), T("elm", 1), T("bush_steppe_02", 2)], fruit="gaia/fruit/berry_02",
 	reeds="actor|props/flora/reeds_pond_lush_b.xml",
 	decor=[A("props/flora/reeds_a", 3), A("props/flora/grass_field_lush_tall", 2), A("props/flora/cattails", 2)],
-	fauna=[F("deer_red", 3, 3), F("boar", 3, 3), F("goose_greylag", 2, 3), F("mallard", 2, 3), F("heron_gray", 1, 1),
+	fauna=[F("deer_red", 3, 3), F("boar", 3, 3), F("goose_greylag", 2, 3), F("crane_demoiselle", 1, 3), F("mallard", 2, 3), F("heron_gray", 1, 1),
 		F("wolf", 1, 2), F("tiger", 1, 1)], colour=(112, 136, 76))
 B["kazakh_steppe"] = dict(B["pontic_steppe"],
-	fauna=[F("saiga", 6, 3), F("horse", 3, 3), F("wild_ass_european", 2, 3), F("gazelle", 2, 3), F("camel_bactrianus", 1, 2),
-		F("marmot_alpine", 1, 2), F("fox_red", 1, 1), F("wolf", 2, 2)], colour=(166, 160, 100))
+	fauna=[F("saiga", 6, 3), F("horse_takhi", 3, 3), F("onager", 2, 3), F("gazelle", 2, 3), F("camel_bactrianus", 1, 2),
+		F("marmot_tarbagan", 1, 2), F("bustard_great", 1, 2), F("crane_demoiselle", 1, 3), F("fox_red", 1, 1), F("wolf", 2, 2)], colour=(166, 160, 100))
 B["tian_shan"] = dict(B["boreal"],
 	base=mix(("alpine_grass_d", 2), ("alpine_grass_b", 2), ("steppe_grass_c", 2), ("alpine_grass_rocky", 1)),
 	trees=[T("fir", 5), T("euro_birch", 1), T("poplar", 1), T("bush_temperate", 1)], forest_density=0.4,
-	fauna=[F("deer_red", 4, 3), F("goat", 3, 3), F("boar", 2, 3), F("marmot_alpine", 1, 2), F("wolf", 1, 2),
+	fauna=[F("deer_red", 4, 3), F("argali", 2, 3), F("argali_female", 1, 3), F("goat", 1, 3), F("boar", 2, 3), F("marmot_tarbagan", 1, 2), F("wolf", 1, 2),
 		F("bear_brown", 1, 1), F("leopard_snow", 1, 1)], colour=(84, 112, 72))
 B["siberian_steppe"] = dict(B["pontic_steppe"],
-	fauna=[F("deer_roe", 3, 3), F("horse", 3, 3), F("deer_red", 2, 3), F("marmot_alpine", 2, 2), F("camel_bactrianus", 1, 2),
+	fauna=[F("deer_roe", 3, 3), F("horse_takhi", 3, 3), F("deer_red", 2, 3), F("marmot_tarbagan", 2, 2), F("camel_bactrianus", 1, 2),
+		F("gazelle_mongolian", 2, 3), F("gazelle_mongolian_female", 2, 3), F("bustard_great", 1, 2), F("crane_demoiselle", 1, 3),
 		F("wolf", 2, 2)], colour=(150, 150, 96))
 B["taiga"] = dict(B["boreal"],
 	fauna=[F("deer_red", 4, 3), F("deer_roe", 3, 3), F("moose", 2, 2), F("moose_female", 1, 2), F("caribou", 2, 3),
@@ -465,14 +466,14 @@ B["lanka_dry"] = dict(B["indochina_dry"],
 		F("leopard", 1, 1)])
 # Saurashtra and the lands around it (Gujarat, Kutch, Sindh): dry thorn scrub and grasslands, the teak
 # forest of Gir (last home of the Asiatic lion), the Thar desert, the Indus delta and the mangroves of
-# the gulfs. Stand-ins: deer = chital, gazelle = chinkara and blackbuck, wild ass = the khur of the Rann,
+# the gulfs. Stand-ins: deer = chital, gazelle = chinkara and blackbuck, onager = the khur of the Rann,
 # crocodile = mugger, goat = Sindh ibex.
 B["kathiawar"] = dict(B["indochina_dry"],
 	base=mix(("india_grass_dirt_01", 3), ("savanna_grass_b", 2), ("india_dirt_01", 2), ("savanna_shrubs_b", 1)),
 	trees=[T("acacia", 4), T("palm_palmyra", 2), T("banyan", 1), T("teak", 1), T("bush_badlands", 2)],
 	forest_density=0.15, scatter=0.01,
 	decor=[A("props/flora/grass_savanna", 3), A("props/flora/bush_dry_a", 2), A("props/flora/grass_tropical", 2)],
-	fauna=[F("gazelle", 5, 3), F("deer", 3, 3), F("boar", 2, 3), F("peacock", 2, 2), F("wild_ass_european", 1, 3),
+	fauna=[F("gazelle", 5, 3), F("deer", 3, 3), F("boar", 2, 3), F("peacock", 2, 2), F("onager", 1, 3),
 		F("hyena", 1, 1), F("wolf", 1, 2), F("leopard", 1, 1), F("lion", 1, 2)], colour=(170, 156, 96))
 B["gir_forest"] = dict(B["indochina_dry"],
 	trees=[T("teak", 5), T("banyan", 2), T("acacia", 2), T("bamboo", 1), T("palm_palmyra", 1)], forest_density=0.5,
@@ -485,17 +486,17 @@ B["gujarat_plain"] = dict(B["indochina_dry"],
 B["thar"] = dict(B["desert"],
 	base=mix(("desert_sand_dunes_50", 2), ("desert_grass_a_sand", 2), ("desert_sand_scrub", 3), ("desert_dirt_rocks_2", 1)),
 	trees=[T("acacia", 3), T("bush_badlands", 3), T("date_palm", 1)], forest_density=0.05, scatter=0.004,
-	fauna=[F("gazelle", 5, 3), F("wild_ass_european", 3, 3), F("camel", 1, 2), F("peacock", 1, 2), F("fox_red", 1, 1),
+	fauna=[F("gazelle", 5, 3), F("onager", 3, 3), F("camel", 1, 2), F("peacock", 1, 2), F("fox_red", 1, 1),
 		F("wolf", 1, 2), F("hyena", 1, 1)], colour=(204, 178, 124))
 B["kirthar"] = dict(B["thar"],
 	base=mix(("desert_dirt_rocks_2", 3), ("desert_grass_a_stones", 2), ("desert_rough", 2), ("desert_dirt_rough", 1)),
 	cliff="desert_cliff_4", trees=[T("acacia", 2), T("bush_badlands", 3), T("juniper_prickly", 1)], forest_density=0.06,
-	fauna=[F("goat", 4, 3), F("gazelle", 3, 3), F("wild_ass_european", 1, 3), F("wolf", 1, 2), F("hyena", 1, 1),
+	fauna=[F("goat", 3, 3), F("markhor", 2, 3), F("gazelle", 3, 3), F("onager", 1, 3), F("wolf", 1, 2), F("hyena", 1, 1),
 		F("leopard", 1, 1)], colour=(176, 150, 112))
 B["indus_delta"] = dict(B["asian_wetland"],
 	base=mix(("india_grass_mud_01", 3), ("tropic_grass_c", 2), ("india_grass_01", 2), ("tropic_mud_a", 1)),
 	trees=[T("tamarix", 3), T("palm_palmyra", 2), T("acacia", 1), T("bush_tropic", 2)], forest_density=0.2,
-	fauna=[F("deer", 3, 3), F("boar", 3, 3), F("flamingo_greater", 3, 3), F("mallard", 2, 3), F("egret_little", 2, 2),
+	fauna=[F("deer", 3, 3), F("boar", 3, 3), F("flamingo_greater", 3, 3), F("crane_demoiselle", 1, 3), F("mallard", 2, 3), F("egret_little", 2, 2),
 		F("heron_gray", 1, 1), F("crocodile_nile", 2, 2), F("otter", 1, 1)], colour=(110, 132, 76))
 B["kutch_mangrove"] = dict(B["asian_mangrove"],
 	fauna=[F("flamingo_greater", 4, 3), F("egret_little", 2, 2), F("heron_gray", 1, 1), F("deer", 1, 3),

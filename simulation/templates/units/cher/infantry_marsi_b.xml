@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_melee_swordsman">
+  <Identity>
+    <Civ>cher</Civ>
+    <SelectionGroupName>units/cher/infantry_marsi_b</SelectionGroupName>
+    <GenericName>Marsi Swordsman</GenericName>
+    <SpecificName>Marsiz Swerdaharjaz</SpecificName>
+    <Icon>units/germ/infantry_swordsman.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_town</Techs>
+    </Requirements>
+  </Identity>
+  <Promotion>
+    <Entity>units/cher/infantry_marsi_a</Entity>
+  </Promotion>
+  <VisualActor>
+    <Actor>units/suebians/infantry_swordsman_b.xml</Actor>
+  </VisualActor>
+</Entity>

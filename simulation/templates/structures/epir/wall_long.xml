@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_long">
   <Footprint>
-    <Square width="38.5" depth="8.5"/>
+    <Square width="33.6" depth="8.5" />
     <Height>9.0</Height>
   </Footprint>
   <Identity>
@@ -9,12 +9,12 @@
     <SelectionGroupName>structures/epiro/wallset_stone</SelectionGroupName>
   </Identity>
   <Obstruction>
-    <Static width="37.0" depth="7.0"/>
+    <Static width="32.6" depth="7.0" />
   </Obstruction>
   <VisualActor>
     <Actor>structures/epiro/wall_long.xml</Actor>
   </VisualActor>
   <WallPiece>
-    <Length>37.0</Length>
+    <Length>33.1</Length>
   </WallPiece>
 </Entity>

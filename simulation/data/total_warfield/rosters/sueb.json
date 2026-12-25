@@ -17,7 +17,7 @@
 			"formations": [],
 			"cost": 150,
 			"upkeep": 12,
-			"building": "stable",
+			"building": "none",
 			"level": "village",
 			"stats": {
 				"hp": 100.0,
@@ -87,6 +87,35 @@
 			}
 		},
 		{
+			"key": "cavalry_swordsman",
+			"template": "units/sueb/tw/cavalry_swordsman",
+			"memberTemplate": "units/sueb/tw/m_cavalry_swordsman",
+			"baseTemplate": "units/sueb/cavalry_swordsman_b",
+			"name": "Suebian Mounted Swordsman",
+			"specificName": "Swēbōz Swerdaridjô",
+			"icon": "units/sueb/cavalry_spearman.png",
+			"category": "cavalry_melee",
+			"size": 12,
+			"charge": true,
+			"brace": false,
+			"stealth": false,
+			"formations": [
+				"wedge"
+			],
+			"cost": 150,
+			"upkeep": 12,
+			"building": "stable",
+			"level": "town",
+			"stats": {
+				"hp": 160.0,
+				"armor": 2.5,
+				"melee": 12.0,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 18.0
+			}
+		},
+		{
 			"key": "champion_cavalry",
 			"template": "units/sueb/tw/champion_cavalry",
 			"memberTemplate": "units/sueb/tw/m_champion_cavalry",
@@ -104,7 +133,65 @@
 			],
 			"cost": 280,
 			"upkeep": 22,
+			"building": "fortress",
+			"level": "city",
+			"stats": {
+				"hp": 260.0,
+				"armor": 5.5,
+				"melee": 17.6,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 18.0
+			}
+		},
+		{
+			"key": "champion_cavalry_javelineer",
+			"template": "units/sueb/tw/champion_cavalry_javelineer",
+			"memberTemplate": "units/sueb/tw/m_champion_cavalry_javelineer",
+			"baseTemplate": "units/sueb/champion_cavalry_javelineer",
+			"name": "Semnones Champion",
+			"specificName": "Semnaniz Haliþaridaʀ",
+			"icon": "units/sueb/cavalry_javelineer.png",
+			"category": "champion_cavalry",
+			"size": 10,
+			"charge": false,
+			"brace": false,
+			"stealth": false,
+			"formations": [
+				"wedge"
+			],
+			"cost": 280,
+			"upkeep": 22,
 			"building": "stable",
+			"level": "city",
+			"stats": {
+				"hp": 240.0,
+				"armor": 3.0,
+				"melee": 0.0,
+				"ranged": 24.0,
+				"range": 30.0,
+				"speed": 16.2
+			}
+		},
+		{
+			"key": "champion_cavalry_spearman",
+			"template": "units/sueb/tw/champion_cavalry_spearman",
+			"memberTemplate": "units/sueb/tw/m_champion_cavalry_spearman",
+			"baseTemplate": "units/sueb/champion_cavalry_spearman",
+			"name": "Marcomanni Champion",
+			"specificName": "Markamannōz Haliþaridaʀ",
+			"icon": "units/sueb/champion_cavalry.png",
+			"category": "champion_cavalry",
+			"size": 10,
+			"charge": true,
+			"brace": false,
+			"stealth": false,
+			"formations": [
+				"wedge"
+			],
+			"cost": 280,
+			"upkeep": 22,
+			"building": "fortress",
 			"level": "city",
 			"stats": {
 				"hp": 260.0,
@@ -145,6 +232,33 @@
 			}
 		},
 		{
+			"key": "champion_infantry_archer",
+			"template": "units/sueb/tw/champion_infantry_archer",
+			"memberTemplate": "units/sueb/tw/m_champion_infantry_archer",
+			"baseTemplate": "units/sueb/champion_infantry_archer",
+			"name": "Vandal Champion",
+			"specificName": "Wandilaz Aulingaz",
+			"icon": "units/sueb/merc_infantry_2.png",
+			"category": "champion_infantry",
+			"size": 16,
+			"charge": false,
+			"brace": false,
+			"stealth": false,
+			"formations": [],
+			"cost": 290,
+			"upkeep": 23,
+			"building": "fortress",
+			"level": "city",
+			"stats": {
+				"hp": 120.0,
+				"armor": 3.0,
+				"melee": 0.0,
+				"ranged": 11.52,
+				"range": 60.0,
+				"speed": 10.3
+			}
+		},
+		{
 			"key": "champion_infantry_axeman",
 			"template": "units/sueb/tw/champion_infantry_axeman",
 			"memberTemplate": "units/sueb/tw/m_champion_infantry_axeman",
@@ -162,7 +276,7 @@
 			],
 			"cost": 310,
 			"upkeep": 25,
-			"building": "barracks",
+			"building": "fortress",
 			"level": "city",
 			"stats": {
 				"hp": 200.0,
@@ -171,6 +285,91 @@
 				"ranged": 0.0,
 				"range": 0.0,
 				"speed": 11.4
+			}
+		},
+		{
+			"key": "champion_infantry_spearman",
+			"template": "units/sueb/tw/champion_infantry_spearman",
+			"memberTemplate": "units/sueb/tw/m_champion_infantry_spearman",
+			"baseTemplate": "units/sueb/champion_infantry_spearman",
+			"name": "Quadi Champion",
+			"specificName": "Hwatjanaz Aulingaz",
+			"icon": "units/sueb/infantry_spearman.png",
+			"category": "champion_infantry",
+			"size": 16,
+			"charge": false,
+			"brace": true,
+			"stealth": false,
+			"formations": [
+				"shield_wall"
+			],
+			"cost": 290,
+			"upkeep": 23,
+			"building": "fortress",
+			"level": "city",
+			"stats": {
+				"hp": 200.0,
+				"armor": 6.0,
+				"melee": 18.5,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 9.5
+			}
+		},
+		{
+			"key": "champion_infantry_swordsman",
+			"template": "units/sueb/tw/champion_infantry_swordsman",
+			"memberTemplate": "units/sueb/tw/m_champion_infantry_swordsman",
+			"baseTemplate": "units/sueb/champion_infantry_swordsman",
+			"name": "Gothic Champion",
+			"specificName": "Gutōz Aulingaz",
+			"icon": "units/sueb/champion_infantry_swordsman.png",
+			"category": "champion_infantry",
+			"size": 16,
+			"charge": true,
+			"brace": false,
+			"stealth": false,
+			"formations": [
+				"shield_wall"
+			],
+			"cost": 290,
+			"upkeep": 23,
+			"building": "barracks",
+			"level": "city",
+			"stats": {
+				"hp": 200.0,
+				"armor": 6.0,
+				"melee": 21.33,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 9.5
+			}
+		},
+		{
+			"key": "infantry_archer",
+			"template": "units/sueb/tw/infantry_archer",
+			"memberTemplate": "units/sueb/tw/m_infantry_archer",
+			"baseTemplate": "units/sueb/infantry_archer_b",
+			"name": "Suebian Archer",
+			"specificName": "Swēbōz Skutjanzharjaz",
+			"icon": "units/sueb/infantry_javelineer.png",
+			"category": "infantry_ranged",
+			"size": 20,
+			"charge": false,
+			"brace": false,
+			"stealth": true,
+			"formations": [],
+			"cost": 170,
+			"upkeep": 14,
+			"building": "barracks",
+			"level": "town",
+			"stats": {
+				"hp": 50.0,
+				"armor": 1.0,
+				"melee": 0.0,
+				"ranged": 5.76,
+				"range": 60.0,
+				"speed": 10.3
 			}
 		},
 		{
@@ -203,6 +402,35 @@
 			}
 		},
 		{
+			"key": "infantry_harii",
+			"template": "units/sueb/tw/infantry_harii",
+			"memberTemplate": "units/sueb/tw/m_infantry_harii",
+			"baseTemplate": "units/sueb/infantry_harii_b",
+			"name": "Harii Ambusher",
+			"specificName": "Mukārijaz",
+			"icon": "units/sueb/merc_infantry_1.png",
+			"category": "infantry_melee",
+			"size": 24,
+			"charge": true,
+			"brace": false,
+			"stealth": false,
+			"formations": [
+				"shield_wall"
+			],
+			"cost": 200,
+			"upkeep": 16,
+			"building": "fortress",
+			"level": "town",
+			"stats": {
+				"hp": 100.0,
+				"armor": 2.5,
+				"melee": 12.0,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 9.5
+			}
+		},
+		{
 			"key": "infantry_javelineer",
 			"template": "units/sueb/tw/infantry_javelineer",
 			"memberTemplate": "units/sueb/tw/m_infantry_javelineer",
@@ -218,7 +446,7 @@
 			"formations": [],
 			"cost": 170,
 			"upkeep": 14,
-			"building": "range",
+			"building": "none",
 			"level": "village",
 			"stats": {
 				"hp": 50.0,
@@ -227,6 +455,64 @@
 				"ranged": 10.67,
 				"range": 30.0,
 				"speed": 12.54
+			}
+		},
+		{
+			"key": "infantry_maceman",
+			"template": "units/sueb/tw/infantry_maceman",
+			"memberTemplate": "units/sueb/tw/m_infantry_maceman",
+			"baseTemplate": "units/sueb/infantry_maceman_b",
+			"name": "Germanic Raider",
+			"specificName": "Raubārijaz",
+			"icon": "units/sueb/infantry_clubman.png",
+			"category": "infantry_melee",
+			"size": 24,
+			"charge": true,
+			"brace": false,
+			"stealth": false,
+			"formations": [
+				"shield_wall"
+			],
+			"cost": 200,
+			"upkeep": 16,
+			"building": "fortress",
+			"level": "town",
+			"stats": {
+				"hp": 100.0,
+				"armor": 2.5,
+				"melee": 12.0,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 9.5
+			}
+		},
+		{
+			"key": "infantry_pikeman",
+			"template": "units/sueb/tw/infantry_pikeman",
+			"memberTemplate": "units/sueb/tw/m_infantry_pikeman",
+			"baseTemplate": "units/sueb/infantry_pikeman_b",
+			"name": "Germanic Invader",
+			"specificName": "Harjagastiz",
+			"icon": "units/sueb/infantry_spearman.png",
+			"category": "infantry_melee",
+			"size": 24,
+			"charge": false,
+			"brace": true,
+			"stealth": false,
+			"formations": [
+				"shield_wall"
+			],
+			"cost": 200,
+			"upkeep": 16,
+			"building": "fortress",
+			"level": "town",
+			"stats": {
+				"hp": 100.0,
+				"armor": 5.0,
+				"melee": 5.75,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 8.55
 			}
 		},
 		{
@@ -245,7 +531,7 @@
 			"formations": [],
 			"cost": 170,
 			"upkeep": 14,
-			"building": "range",
+			"building": "fortress",
 			"level": "village",
 			"stats": {
 				"hp": 50.0,
@@ -274,7 +560,7 @@
 			],
 			"cost": 200,
 			"upkeep": 16,
-			"building": "barracks",
+			"building": "none",
 			"level": "village",
 			"stats": {
 				"hp": 100.0,
@@ -283,6 +569,59 @@
 				"ranged": 0.0,
 				"range": 0.0,
 				"speed": 11.4
+			}
+		},
+		{
+			"key": "infantry_swordsman",
+			"template": "units/sueb/tw/infantry_swordsman",
+			"memberTemplate": "units/sueb/tw/m_infantry_swordsman",
+			"baseTemplate": "units/sueb/infantry_swordsman_b",
+			"name": "Suebian Swordsman",
+			"specificName": "Swēbōz Swerdaharjaz",
+			"icon": "units/germ/infantry_swordsman.png",
+			"category": "infantry_melee",
+			"size": 24,
+			"charge": true,
+			"brace": false,
+			"stealth": false,
+			"formations": [
+				"shield_wall"
+			],
+			"cost": 200,
+			"upkeep": 16,
+			"building": "barracks",
+			"level": "town",
+			"stats": {
+				"hp": 100.0,
+				"armor": 3.0,
+				"melee": 10.67,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 9.5
+			}
+		},
+		{
+			"key": "siege_infantry_incendiary",
+			"template": "units/sueb/siege_infantry_incendiary",
+			"siege": true,
+			"ram": false,
+			"baseTemplate": "units/sueb/siege_infantry_incendiary",
+			"name": "Torch Bearer",
+			"specificName": "Harjazbrandaz",
+			"icon": "units/sueb/infantry_clubman.png",
+			"category": "siege",
+			"size": 2,
+			"cost": 120,
+			"upkeep": 10,
+			"building": "siege_workshop",
+			"level": "town",
+			"stats": {
+				"hp": 110.0,
+				"armor": 15.5,
+				"melee": 0.0,
+				"ranged": 4.17,
+				"range": 15.0,
+				"speed": 12.0
 			}
 		},
 		{
@@ -304,6 +643,30 @@
 				"hp": 400.0,
 				"armor": 7.0,
 				"melee": 37.5,
+				"ranged": 0.0,
+				"range": 0.0,
+				"speed": 7.2
+			}
+		},
+		{
+			"key": "siege_ram_covered",
+			"template": "units/sueb/siege_ram_covered",
+			"siege": true,
+			"ram": true,
+			"baseTemplate": "units/sueb/siege_ram_covered",
+			"name": "Covered Battering Ram",
+			"specificName": "",
+			"icon": "units/sueb/siege_ram.png",
+			"category": "siege",
+			"size": 2,
+			"cost": 120,
+			"upkeep": 10,
+			"building": "siege_workshop",
+			"level": "town",
+			"stats": {
+				"hp": 400.0,
+				"armor": 21.0,
+				"melee": 100.0,
 				"ranged": 0.0,
 				"range": 0.0,
 				"speed": 7.2
@@ -388,7 +751,32 @@
 			}
 		}
 	],
-	"heroes": [],
+	"heroes": [
+		{
+			"template": "units/sueb/hero_ariovistus_infantry",
+			"name": "Ariovistus",
+			"icon": "units/sueb/hero_ariovistus.png",
+			"cavalry": false
+		},
+		{
+			"template": "units/sueb/hero_ballomar_infantry",
+			"name": "Ballomar",
+			"icon": "units/sueb/hero_ballomar.png",
+			"cavalry": false
+		},
+		{
+			"template": "units/sueb/hero_cimberius_infantry",
+			"name": "Kimbraharjaz",
+			"icon": "units/germ/hero_lugius.png",
+			"cavalry": false
+		},
+		{
+			"template": "units/sueb/hero_maroboduus_infantry",
+			"name": "Marbod",
+			"icon": "units/sueb/hero_maroboduus.png",
+			"cavalry": false
+		}
+	],
 	"attachments": {
 		"priest": {
 			"name": "Priest",

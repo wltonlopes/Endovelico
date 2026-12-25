@@ -1,31 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_tower">
-  <Cost>
-    <BuildTime>20</BuildTime>
-    <Resources>
-      <wood>60</wood>
-      <stone>20</stone>
-    </Resources>
-  </Cost>
-  <Attack disable=""/>
-  <Footprint>
-    <Square width="12.0" depth="12.0"/>
-    <Height>20.0</Height>
+  <Footprint replace="">
+    <Square width="8.5" depth="7.0" />
+    <Height>19.3</Height>
   </Footprint>
-  <GarrisonHolder disable=""/>
   <Identity>
     <Civ>sueb</Civ>
-    <SpecificName>Wallaz Staupilaz</SpecificName>
-    <Tooltip>Does not shoot or garrison.</Tooltip>
+    <SpecificName>Walląz Staupilaz</SpecificName>
+    <GenericName>Wall Tower</GenericName>
   </Identity>
   <Obstruction>
-    <Static width="8.0" depth="8.0"/>
+    <Static width="8.0" depth="6.5" />
   </Obstruction>
-  <RallyPoint disable=""/>
+  <StatusBars>
+    <HeightOffset>20.3</HeightOffset>
+  </StatusBars>
   <VisualActor>
-    <Actor>structures/suebians/wall_tower.xml</Actor>
+    <Actor>structures/suebi/wall_tower.xml</Actor>
+    <FoundationActor>structures/fndn_2x2.xml</FoundationActor>
   </VisualActor>
   <WallPiece>
-    <Length>9.0</Length>
+    <Length>7.6</Length>
   </WallPiece>
 </Entity>

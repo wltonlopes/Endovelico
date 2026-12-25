@@ -1,0 +1,98 @@
+{
+	"Code": "cher",
+	"Culture": [
+		"germ"
+	],
+	"Region": [
+		"Europe"
+	],
+	"Music": [
+		{
+			"File": "Tale_of_Warriors.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Northern_Frontier.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Bandit_Country.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "From_Every_Corner.ogg",
+			"Type": "peace"
+		},
+		{
+			"File": "Whistler.ogg",
+			"Type": "peace"
+		}
+	],
+	"CivBonuses": [
+		{
+			"Name": "Comitatus",
+			"History": "A Germanic leader was followed by a retinue sworn to fight and die at his side.",
+			"Description": "Each Hero you train brings a retinue of 10 light infantry."
+		},
+		{
+			"Name": "Seers",
+			"History": "Priests and prophetesses read the will of the gods in the runes and the flight of the birds.",
+			"Description": "While you have a priest, you see the enemy temples, priests and heroes."
+		}
+	],
+	"WallSets": [
+		"structures/wallset_palisade",
+		"structures/cher/wallset_stone"
+	],
+	"StartEntities": [
+		{
+			"Template": "structures/cher/civil_centre"
+		},
+		{
+			"Template": "units/cher/support_female_citizen",
+			"Count": 4
+		},
+		{
+			"Template": "units/cher/infantry_spearman_b",
+			"Count": 2
+		},
+		{
+			"Template": "units/cher/infantry_javelineer_b",
+			"Count": 2
+		},
+		{
+			"Template": "units/cher/cavalry_javelineer_b"
+		}
+	],
+	"AINames": [
+		"Arminius",
+		"Segimer",
+		"Inguiomer",
+		"Thusnelda",
+		"Chariomerus",
+		"Catumerus",
+		"Sesithacus",
+		"Segimerus",
+		"Albruna",
+		"Ramis",
+		"Segestes",
+		"Flavus",
+		"Segimundus",
+		"Italicus",
+		"Irmina"
+	],
+	"SkirmishReplacements": {
+		"skirmish/units/default_infantry_melee_b": "units/cher/infantry_spearman_b",
+		"skirmish/units/default_infantry_ranged_b": "units/cher/infantry_javelineer_b",
+		"skirmish/units/default_cavalry": "units/cher/cavalry_javelineer_b",
+		"skirmish/structures/default_house_10": "structures/cher/house",
+		"skirmish/structures/default_house_5": "structures/cher/house",
+		"skirmish/structures/default_defense_tower": "structures/{civ}/defense_tower",
+		"skirmish/structures/default_wall_long": "structures/cher/wall_long",
+		"skirmish/structures/default_wall_medium": "structures/cher/wall_medium",
+		"skirmish/structures/default_wall_short": "structures/cher/wall_short",
+		"skirmish/structures/default_wall_tower": "structures/cher/wall_tower",
+		"skirmish/structures/default_wall_gate": "structures/cher/wall_gate"
+	},
+	"SelectableInGameSetup": true
+}

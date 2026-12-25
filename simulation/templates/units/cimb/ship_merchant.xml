@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/germ/ship_merchant">
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Cimbrian Merchantman</GenericName>
+    <SpecificName>Nōtz</SpecificName>
+  </Identity>
+</Entity>

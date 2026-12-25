@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_defensive_tower_stone">
+  <Identity>
+    <Civ>cimb</Civ>
+    <SpecificName>Wardō</SpecificName>
+    <GenericName>Defense Tower</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="6.0" depth="7.0" />
+  </Obstruction>
+  <StatusBars>
+    <HeightOffset>20.7</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>structures/cimbri/defense_tower.xml</Actor>
+    <FoundationActor>structures/fndn_2x2.xml</FoundationActor>
+  </VisualActor>
+  <Footprint replace="">
+    <Square width="6.5" depth="7.5" />
+    <Height>18.7</Height>
+  </Footprint>
+</Entity>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_gazelle">
+  <Footprint>
+    <Square width="0.9" depth="2.0"/>
+    <Height>2.2</Height>
+  </Footprint>
+  <Health>
+    <Max>15</Max>
+  </Health>
+  <Identity>
+    <GenericName>Mongolian Gazelle Doe</GenericName>
+    <SpecificName>Procapra gutturosa</SpecificName>
+    <Icon>gaia/fauna_gazelle_mongolian_female.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>80</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>3.2</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/gazelle_mongolian_female.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_player">
+  <Auras datatype="tokens">
+      teambonuses/cher_player_teambonus_laagers
+      teambonuses/cher_player_teambonus_herzog
+    </Auras>
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Cherusci</GenericName>
+    <SpecificName>Heruskōz</SpecificName>
+    <History>The Cherusci lived between the Weser and the Elbe, in the north of modern Germany. Under Arminius, son of Segimer, they led the coalition of tribes that destroyed three Roman legions in the Teutoburg Forest in AD 9 and ended the Roman plans of conquest beyond the Rhine. Feuds between his kinsmen, some of them friends of Rome, later weakened the tribe.</History>
+    <Icon>emblems/emblem_cher.png</Icon>
+  </Identity>
+  <Player>
+    <Formations datatype="tokens">
+      special/formations/shield_wall
+      special/formations/anti_cavalry
+    </Formations>
+  </Player>
+</Entity>

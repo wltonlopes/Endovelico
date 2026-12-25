@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_long">
   <Footprint>
-    <Square width="26" depth="6"/>
+    <Square width="25.2" depth="6" />
     <Height>12.6</Height>
   </Footprint>
   <Identity>
@@ -9,7 +9,7 @@
     <SpecificName>Tata</SpecificName>
   </Identity>
   <Obstruction>
-    <Static width="25.5" depth="5"/>
+    <Static width="24.2" depth="5" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>13.6</HeightOffset>
@@ -62,6 +62,6 @@
     <Actor>structures/mande/wall_long.xml</Actor>
   </VisualActor>
   <WallPiece>
-    <Length>26</Length>
+    <Length>24.7</Length>
   </WallPiece>
 </Entity>

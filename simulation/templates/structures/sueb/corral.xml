@@ -1,29 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_resource_corral">
-  <Footprint>
-    <Square width="16.0" depth="18.0"/>
-    <Height>8.0</Height>
+  <Footprint replace="">
+    <Square width="12.5" depth="18.5" />
+    <Height>12.2</Height>
   </Footprint>
-  <Health>
-    <SpawnEntityOnDeath>decay|rubble/rubble_3x3</SpawnEntityOnDeath>
-  </Health>
   <Identity>
     <Civ>sueb</Civ>
-    <SpecificName>Gardaz</SpecificName>
+    <SpecificName>Seljǭ</SpecificName>
+    <GenericName>Corral</GenericName>
   </Identity>
   <Obstruction>
-    <Static width="14.0" depth="16.0"/>
+    <Static width="12.0" depth="18.0" />
   </Obstruction>
-   <Trainer>
-    <Entities datatype="tokens">
-      -gaia/fauna_goat_trainable
-      -gaia/fauna_sheep_trainable
+  <VisualActor>
+    <Actor>structures/suebi/corral.xml</Actor>
+    <FoundationActor>structures/fndn_3x5.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
       gaia/fauna_pig_trainable
+      gaia/fauna_sheep_trainable
       gaia/fauna_cattle_cow_trainable
     </Entities>
   </Trainer>
-  <VisualActor>
-    <Actor>structures/suebians/corral.xml</Actor>
-    <FoundationActor>structures/fndn_4x4.xml</FoundationActor>
-  </VisualActor>
 </Entity>

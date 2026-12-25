@@ -1,0 +1,12 @@
+{
+	"type": "global",
+	"affects": [
+		"Unit"
+	],
+	"affectedPlayers": [
+		"MutualAlly"
+	],
+	"modifications": [],
+	"auraName": "Germanic Ambush",
+	"auraDescription": "Units +10% damage against units that are fleeing, gathering or building."
+}

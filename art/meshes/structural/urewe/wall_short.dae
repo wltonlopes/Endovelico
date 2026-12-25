@@ -55,10 +55,6 @@
         <vertices id="Urew_Wall_Short-mesh-vertices">
           <input semantic="POSITION" source="#Urew_Wall_Short-mesh-positions"/>
         </vertices>
-        <lines count="2">
-          <input semantic="VERTEX" source="#Urew_Wall_Short-mesh-vertices" offset="0"/>
-          <p>146 144 154 145</p>
-        </lines>
         <triangles count="224">
           <input semantic="VERTEX" source="#Urew_Wall_Short-mesh-vertices" offset="0"/>
           <input semantic="NORMAL" source="#Urew_Wall_Short-mesh-normals" offset="1"/>

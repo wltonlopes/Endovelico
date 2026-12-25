@@ -2,8 +2,8 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/cyrene/wall_long.dae</mesh>
+    <variant frequency="1" name="wall_short">
+      <mesh>structural/cyrene/wall_short.dae</mesh>
       <textures>
         <texture file="structural/cyre/struct.png" name="baseTex"/>
         <texture file="structural/cyre/struct_spec.png" name="specTex"/>
@@ -16,7 +16,7 @@
     <variant frequency="1" name="ungarrisoned"/>
     <variant name="garrisoned">
       <props>
-        <prop actor="props/special/common/garrison_flag_yayo.xml" attachpoint="garrisoned" selectable="false"/>
+        <prop actor="props/special/common/garrison_flag_cyre.xml" attachpoint="root" selectable="false"/>
 
       </props>
     </variant>

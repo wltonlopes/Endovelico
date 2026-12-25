@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_infantry_javelineer">
+  <Identity>
+    <Civ>cimb</Civ>
+    <GenericName>Cimbrian Aristocrat</GenericName>
+    <SpecificName>Kimbrōz Aþulijaz</SpecificName>
+    <Icon>units/germ/infantry_javelineer.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <VisualActor>
+    <Actor>units/germans/infantry_javelinist_e.xml</Actor>
+  </VisualActor>
+</Entity>

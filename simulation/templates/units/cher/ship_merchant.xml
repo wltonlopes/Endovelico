@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/germ/ship_merchant">
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Chamavi Merchantman</GenericName>
+    <SpecificName>Hamawiz Skipą</SpecificName>
+  </Identity>
+</Entity>

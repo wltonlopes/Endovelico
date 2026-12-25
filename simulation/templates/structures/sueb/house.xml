@@ -1,18 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_civic_house_big">
   <Footprint replace="">
-    <Square width="20" depth="20"/>
-    <Height>5.0</Height>
+    <Square width="14.0" depth="14.0" />
+    <Height>9.0</Height>
   </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_wood_3x3</SpawnEntityOnDeath>
+  </Health>
   <Identity>
     <Civ>sueb</Civ>
     <SpecificName>Hūsą</SpecificName>
+    <GenericName>House</GenericName>
   </Identity>
   <Obstruction>
-    <Static width="18" depth="18"/>
+    <Static width="13.5" depth="13.5" />
   </Obstruction>
   <VisualActor>
-    <Actor>structures/suebians/house.xml</Actor>
+    <Actor>structures/suebi/house.xml</Actor>
     <FoundationActor>structures/fndn_4x4.xml</FoundationActor>
   </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/support_female_citizen_house
+    </Entities>
+  </Trainer>
 </Entity>

@@ -117,6 +117,12 @@
             </technique_common>
           </bind_material>
         </instance_geometry>
+        <node id="prop_garrisoned" name="prop_garrisoned" type="NODE">
+          <matrix sid="transform">0.3437934 0 0 0 0 0.3437934 0 0 0 0 0.3437934 4.400555 0 0 0 1</matrix>
+        </node>
+        <node id="prop_projectile" name="prop_projectile" type="NODE">
+          <matrix sid="transform">0.3437934 0 0 0 0 0.3437934 0 0 0 0 0.3437934 3.506692 0 0 0 1</matrix>
+        </node>
       </node>
     </visual_scene>
   </library_visual_scenes>

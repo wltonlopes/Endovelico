@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_defensive_tower_stone">
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Warīnīz Staupilaz</SpecificName>
+    <GenericName>Defense Tower</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="6.5" depth="8.5" />
+  </Obstruction>
+  <StatusBars>
+    <HeightOffset>23.1</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>structures/cherusci/defense_tower.xml</Actor>
+    <FoundationActor>structures/fndn_2x2.xml</FoundationActor>
+  </VisualActor>
+  <Footprint replace="">
+    <Square width="7.0" depth="9.0" />
+    <Height>21.1</Height>
+  </Footprint>
+</Entity>

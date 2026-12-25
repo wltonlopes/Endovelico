@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_gate">
   <Footprint>
-    <Square width="32.0" depth="8.0"/>
+    <Square width="33.5" depth="8.0" />
     <Height>9.0</Height>
   </Footprint>
   <Identity>
@@ -9,9 +9,9 @@
   </Identity>
   <Obstruction>
     <Obstructions>
-      <Right width="10" depth="6.5" x="10.5" z="0"/>
-      <Left width="10" depth="6.5" x="-10.5" z="0"/>
-      <Door width="13" depth="6.5" x="0" z="0"/>
+      <Right width="10.0" depth="6.5" x="10.50" z="0" />
+      <Left width="10.0" depth="6.5" x="-10.50" z="0" />
+      <Door width="13.0" depth="6.5" x="0" z="0" />
     </Obstructions>
   </Obstruction>
   <TurretHolder>
@@ -27,32 +27,32 @@
         <Z>0</Z>
       </Two>
       <Three>
-        <X>4.5</X>
+        <X>5</X>
         <Y>12</Y>
         <Z>0</Z>
       </Three>
       <Four>
-        <X>-4.5</X>
+        <X>-5</X>
         <Y>12</Y>
         <Z>0</Z>
       </Four>
       <Five>
-        <X>7.5</X>
+        <X>8.2</X>
         <Y>12</Y>
         <Z>0</Z>
       </Five>
       <Six>
-        <X>-7.5</X>
+        <X>-8.2</X>
         <Y>12</Y>
         <Z>0</Z>
       </Six>
       <Seven>
-        <X>10.5</X>
+        <X>11.6</X>
         <Y>12</Y>
         <Z>0</Z>
       </Seven>
       <Eight>
-        <X>-10.5</X>
+        <X>-11.6</X>
         <Y>12</Y>
         <Z>0</Z>
       </Eight>
@@ -62,6 +62,6 @@
     <Actor>structures/macrobia/wall_gate.xml</Actor>
   </VisualActor>
   <WallPiece>
-    <Length>30</Length>
+    <Length>33</Length>
   </WallPiece>
 </Entity>

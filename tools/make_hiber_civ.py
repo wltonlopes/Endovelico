@@ -108,8 +108,9 @@ STRUCTURES = {
     "wall_gate": ("brit/wall_gate", ["wall_gate"], ("Gate", "Dwer Dūn"), None),
     # Hibernian buildings
     "promontory": ("special", ["promontory"], ("Coastal Promontory Fort", "Trebā Enisīs"),
-                   [U + "infantry_maceman_b", U + "cavalry_swordsman_b", U + "ship_fishing", U + "ship_merchant",
-                    U + "ship_arrow"]),
+                   [U + "support_female_citizen", U + "infantry_maceman_b", U + "cavalry_swordsman_b",
+                    "gaia/fauna_cattle_cow_trainable", "gaia/fauna_sheep_trainable", "gaia/fauna_pig_trainable",
+                    U + "ship_fishing", U + "ship_merchant", U + "ship_arrow"]),
     "ring_fort": ("special", ["ring_fort"], ("Ring Fort", "Rātis"),
                   [U + "infantry_axeman_b", U + "infantry_swordsman_b", U + "infantry_pikeman_b"]),
     "ritual_assembly": ("special", ["ritual_assembly"], ("Ritual Assembly", "Datlā"),
@@ -124,7 +125,7 @@ PLAIN_COPIES = {"brit/field": "ǵhórtos", "brit/outpost": None}
 
 SPECIAL = {   # cost, health, phase, territory root, tooltip, class
     "promontory": (dict(wood=250, stone=200), 2000, "phase_town", False,
-                   "Train the warband (Wēnyos) and ships. Coastal stronghold of a chieftain.", "Promontory"),
+                   "Build on a shoreline. Train the warband (Wēnyos), women, livestock and ships. Coastal stronghold of a chieftain.", "Promontory"),
     "ring_fort": (dict(wood=300, stone=100), 2000, "phase_town", False,
                   "Train the auxiliary warriors of the Ulaid, the Laigin and the Nagnatae.", "RingFort"),
     "ritual_assembly": (dict(wood=200, stone=300, metal=100), 2500, "phase_city", False,
@@ -160,7 +161,7 @@ def r05(x):
 def make_structure_actor(name, meshes, info):
     root = ET.Element("actor", version="1")
     ET.SubElement(root, "castshadow")
-    if name == "dock":
+    if name in ("dock", "promontory"):
         ET.SubElement(root, "float")
     base = ET.SubElement(ET.SubElement(root, "group"), "variant", frequency="1", name="Base")
     w = max(info[m]["width"] for m in meshes)
@@ -218,8 +219,12 @@ def special_template(name, trainer):
     sub(sub(root, "Vision"), "Range", "40")
     if name == "promontory":
         br = ET.SubElement(root, "BuildRestrictions")
+        ET.SubElement(br, "Territory").text = "own ally neutral"   # like the dock: civic centers are seldom at the shore
         ET.SubElement(br, "PlacementType").text = "shore"
         ET.SubElement(br, "Category").text = "Dock"
+        # at the water level, like a dock; ships also gather at a rally point on the water
+        root.append(ET.fromstring("<Position><Floating>true</Floating><FloatDepth>0.0</FloatDepth></Position>"))
+        ET.SubElement(root, "TerritoryDecay", disable="")
     return root
 
 
@@ -277,6 +282,8 @@ def make_structure(pub, name, base, meshes, names, trainer, info):
         tp = root.find("TurretHolder/TurretPoints")
         if tp is not None:
             top = info[meshes[0]]["props"].get("prop_garrisoned", [0, 0, h - 2])[2]
+            if name == "wall_gate":       # the flag is on the roof of the gate, the guards on the wall walk
+                top = min(top, info["wall_long"]["props"]["prop_garrisoned"][2])
             for p in list(tp):
                 if abs(float(p.find("X").text)) > (w / 2) - 2:
                     tp.remove(p)

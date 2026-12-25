@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_military_dock">
+  <Footprint replace="">
+    <Square width="21.5" depth="22.0" />
+    <Height>11.8</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_celt_dock</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Habanō</SpecificName>
+    <GenericName>Dock</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="20.5" depth="21.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cherusci/dock.xml</Actor>
+    <FoundationActor>structures/fndn_5x6.xml</FoundationActor>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/ship_fishing
+      units/{civ}/ship_merchant
+      units/{civ}/ship_scout
+      units/{civ}/ship_arrow
+    </Entities>
+  </Trainer>
+</Entity>

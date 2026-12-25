@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_gazelle">
+  <Footprint>
+    <Square width="0.9" depth="2.3"/>
+    <Height>2.5</Height>
+  </Footprint>
+  <Health>
+    <Max>18</Max>
+  </Health>
+  <Identity>
+    <GenericName>Mongolian Gazelle Buck</GenericName>
+    <SpecificName>Procapra gutturosa</SpecificName>
+    <Icon>gaia/fauna_gazelle_mongolian.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>90</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>3.5</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/gazelle_mongolian.xml</Actor>
+  </VisualActor>
+</Entity>

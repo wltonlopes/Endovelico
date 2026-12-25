@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_economic_farmstead">
+  <Footprint replace="">
+    <Square width="12.5" depth="12.0" />
+    <Height>11.7</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_3x3</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Kurnahūsą</SpecificName>
+    <GenericName>Farmstead</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="12.0" depth="11.5" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cherusci/farmstead.xml</Actor>
+    <FoundationActor>structures/fndn_3x3.xml</FoundationActor>
+  </VisualActor>
+</Entity>

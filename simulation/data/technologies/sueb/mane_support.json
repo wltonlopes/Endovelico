@@ -1,0 +1,18 @@
+{
+	"genericName": "Holding the Manes",
+	"specificName": "Manō",
+	"description": "Young warriors on foot ran among the horsemen, holding on to the manes of the horses.",
+	"cost": {
+		"food": 300,
+		"metal": 200
+	},
+	"requirements": {
+		"tech": "phase_town"
+	},
+	"requirementsTooltip": "Unlocked in Town Phase.",
+	"icon": "horse_rider.png",
+	"researchTime": 45,
+	"tooltip": "Infantry +10% movement speed while in a formation with cavalry.",
+	"modifications": [],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

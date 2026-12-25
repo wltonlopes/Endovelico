@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure_civic_civil_centre">
+  <Footprint replace="">
+    <Square width="28.0" depth="28.0" />
+    <Height>14.5</Height>
+  </Footprint>
+  <Health>
+    <SpawnEntityOnDeath>decay|rubble/rubble_brit_cc</SpawnEntityOnDeath>
+  </Health>
+  <Identity>
+    <Civ>cimb</Civ>
+    <SpecificName>Mōtahūsą</SpecificName>
+    <GenericName>Civic Center</GenericName>
+  </Identity>
+  <Obstruction>
+    <Static width="27.0" depth="27.0" />
+  </Obstruction>
+  <VisualActor>
+    <Actor>structures/cimbri/civil_centre.xml</Actor>
+    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+    <SelectionShape>
+      <Footprint />
+    </SelectionShape>
+  </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/support_female_citizen
+      units/{civ}/support_amazon
+      units/{civ}/infantry_spearman_b
+      units/{civ}/infantry_javelineer_b
+      units/{civ}/cavalry_javelineer_b
+      units/{civ}/support_wagon
+    </Entities>
+  </Trainer>
+  <StatusBars>
+    <HeightOffset>16.5</HeightOffset>
+  </StatusBars>
+</Entity>

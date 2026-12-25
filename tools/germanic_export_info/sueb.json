@@ -1,0 +1,409 @@
+{
+ "civil_centre": {
+  "width": 22.57,
+  "depth": 27.68,
+  "height": 16.26,
+  "props": {
+   "prop_garrisoned": [
+    0.02,
+    0.12,
+    16.36
+   ],
+   "prop_projectile": [
+    0.02,
+    0.12,
+    17.26
+   ]
+  },
+  "plants": []
+ },
+ "house_a": {
+  "width": 13.88,
+  "depth": 13.81,
+  "height": 8.97,
+  "props": {
+   "prop_garrisoned": [
+    -0.01,
+    0.0,
+    6.36
+   ]
+  },
+  "plants": []
+ },
+ "house_b": {
+  "width": 13.84,
+  "depth": 13.71,
+  "height": 8.97,
+  "props": {
+   "prop_garrisoned": [
+    0.02,
+    -0.05,
+    6.73
+   ]
+  },
+  "plants": []
+ },
+ "house_c": {
+  "width": 13.84,
+  "depth": 13.98,
+  "height": 8.97,
+  "props": {
+   "prop_garrisoned": [
+    -0.03,
+    -0.04,
+    6.16
+   ]
+  },
+  "plants": []
+ },
+ "house_d": {
+  "width": 13.85,
+  "depth": 13.86,
+  "height": 8.97,
+  "props": {
+   "prop_garrisoned": [
+    0.04,
+    0.05,
+    7.88
+   ]
+  },
+  "plants": []
+ },
+ "storehouse": {
+  "width": 13.89,
+  "depth": 13.91,
+  "height": 8.97,
+  "props": {
+   "prop_garrisoned": [
+    -0.02,
+    -0.01,
+    6.06
+   ]
+  },
+  "plants": []
+ },
+ "farmstead": {
+  "width": 13.65,
+  "depth": 13.58,
+  "height": 11.33,
+  "props": {
+   "prop_garrisoned": [
+    0.03,
+    0.15,
+    8.23
+   ]
+  },
+  "plants": []
+ },
+ "corral": {
+  "width": 12.17,
+  "depth": 18.2,
+  "height": 12.16,
+  "props": {
+   "prop_garrisoned": [
+    0.68,
+    0.13,
+    0.15
+   ]
+  },
+  "plants": []
+ },
+ "range": {
+  "width": 27.84,
+  "depth": 27.82,
+  "height": 15.57,
+  "props": {
+   "prop_garrisoned": [
+    0.0,
+    0.21,
+    12.55
+   ]
+  },
+  "plants": []
+ },
+ "barracks": {
+  "width": 21.48,
+  "depth": 21.64,
+  "height": 15.08,
+  "props": {
+   "prop_garrisoned": [
+    0.01,
+    -0.01,
+    9.6
+   ]
+  },
+  "plants": []
+ },
+ "stable": {
+  "width": 21.38,
+  "depth": 21.53,
+  "height": 9.82,
+  "props": {
+   "prop_garrisoned": [
+    0.03,
+    -0.12,
+    3.68
+   ]
+  },
+  "plants": []
+ },
+ "forge": {
+  "width": 21.2,
+  "depth": 21.41,
+  "height": 10.33,
+  "props": {
+   "prop_garrisoned": [
+    -0.01,
+    -0.07,
+    3.93
+   ]
+  },
+  "plants": []
+ },
+ "arsenal": {
+  "width": 27.34,
+  "depth": 27.97,
+  "height": 9.82,
+  "props": {
+   "prop_garrisoned": [
+    -0.07,
+    -0.06,
+    1.45
+   ]
+  },
+  "plants": []
+ },
+ "sentry_tower": {
+  "width": 8.12,
+  "depth": 7.23,
+  "height": 15.57,
+  "props": {
+   "prop_garrisoned": [
+    0.07,
+    0.04,
+    14.8
+   ],
+   "prop_projectile": [
+    0.07,
+    0.04,
+    16.57
+   ]
+  },
+  "plants": []
+ },
+ "defense_tower": {
+  "width": 7.14,
+  "depth": 8.4,
+  "height": 20.65,
+  "props": {
+   "prop_garrisoned": [
+    0.16,
+    0.12,
+    20.65
+   ],
+   "prop_projectile": [
+    0.16,
+    0.12,
+    21.65
+   ]
+  },
+  "plants": []
+ },
+ "fortress": {
+  "width": 28.09,
+  "depth": 27.61,
+  "height": 23.93,
+  "props": {
+   "prop_garrisoned": [
+    -0.03,
+    -0.08,
+    23.77
+   ],
+   "prop_projectile": [
+    -0.03,
+    -0.08,
+    24.93
+   ]
+  },
+  "plants": []
+ },
+ "wall_long": {
+  "width": 27.14,
+  "depth": 6.29,
+  "height": 13.16,
+  "props": {
+   "prop_garrisoned": [
+    0,
+    0,
+    8.83
+   ]
+  },
+  "plants": []
+ },
+ "wall_medium": {
+  "width": 16.76,
+  "depth": 6.29,
+  "height": 13.16,
+  "props": {
+   "prop_garrisoned": [
+    0,
+    0,
+    8.83
+   ]
+  },
+  "plants": []
+ },
+ "wall_short": {
+  "width": 11.56,
+  "depth": 6.29,
+  "height": 13.16,
+  "props": {
+   "prop_garrisoned": [
+    0,
+    0,
+    8.83
+   ]
+  },
+  "plants": []
+ },
+ "wall_tower": {
+  "width": 8.12,
+  "depth": 6.62,
+  "height": 19.29,
+  "props": {
+   "prop_garrisoned": [
+    0.24,
+    0.19,
+    19.39
+   ],
+   "prop_projectile": [
+    0.24,
+    0.19,
+    20.29
+   ]
+  },
+  "plants": []
+ },
+ "wall_gate": {
+  "width": 27.14,
+  "depth": 6.94,
+  "height": 22.99,
+  "props": {
+   "prop_garrisoned": [
+    0,
+    0,
+    22.79
+   ]
+  },
+  "plants": []
+ },
+ "wonder": {
+  "width": 48.6,
+  "depth": 46.01,
+  "height": 16.26,
+  "props": {
+   "prop_garrisoned": [
+    0.0,
+    -0.0,
+    0.12
+   ]
+  },
+  "plants": []
+ },
+ "dock": {
+  "width": 21.31,
+  "depth": 21.49,
+  "height": 11.31,
+  "props": {
+   "prop_garrisoned": [
+    -0.01,
+    0.14,
+    6.73
+   ]
+  },
+  "plants": []
+ },
+ "market": {
+  "width": 27.97,
+  "depth": 24.83,
+  "height": 9.82,
+  "props": {
+   "prop_garrisoned": [
+    0.0,
+    0.0,
+    7.13
+   ]
+  },
+  "plants": []
+ },
+ "temple": {
+  "width": 23.95,
+  "depth": 24.71,
+  "height": 19.02,
+  "props": {
+   "prop_garrisoned": [
+    -0.07,
+    -0.28,
+    2.01
+   ]
+  },
+  "plants": [
+   "grass",
+   "tree"
+  ]
+ },
+ "great_hall": {
+  "width": 16.21,
+  "depth": 27.98,
+  "height": 11.59,
+  "props": {
+   "prop_garrisoned": [
+    0.55,
+    0.02,
+    11.47
+   ]
+  },
+  "plants": []
+ },
+ "wagon": {
+  "width": 21.23,
+  "depth": 21.58,
+  "height": 11.68,
+  "props": {
+   "prop_garrisoned": [
+    0.23,
+    0.07,
+    10.82
+   ]
+  },
+  "plants": []
+ },
+ "village": {
+  "width": 21.33,
+  "depth": 21.58,
+  "height": 8.97,
+  "props": {
+   "prop_garrisoned": [
+    -0.02,
+    0.06,
+    4.23
+   ]
+  },
+  "plants": []
+ },
+ "assembly": {
+  "width": 27.86,
+  "depth": 28.11,
+  "height": 11.58,
+  "props": {
+   "prop_garrisoned": [
+    0.06,
+    0.12,
+    3.54
+   ]
+  },
+  "plants": [
+   "grass"
+  ]
+ }
+}

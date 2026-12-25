@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_short">
   <Footprint>
-    <Square width="13" depth="8"/>
+    <Square width="16.9" depth="8" />
     <Height>10</Height>
   </Footprint>
   <Identity>
@@ -9,7 +9,7 @@
     <SpecificName>Zabal Horma</SpecificName>
   </Identity>
   <Obstruction>
-    <Static width="12" depth="6"/>
+    <Static width="15.9" depth="6" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>11</HeightOffset>
@@ -17,7 +17,7 @@
   <VisualActor>
     <Actor>structures/lusitanians/wall_short.xml</Actor>
   </VisualActor>
-    <WallPiece>
-    <Length>12.35</Length>
+  <WallPiece>
+    <Length>16.4</Length>
   </WallPiece>
 </Entity>

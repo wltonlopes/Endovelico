@@ -7,7 +7,7 @@
     </Resources>
   </Cost>
   <Footprint>
-    <Square width="47" depth="14"/>
+    <Square width="44.4" depth="14" />
     <Height>14</Height>
   </Footprint>
   <Identity>
@@ -20,9 +20,9 @@
   </Loot>
   <Obstruction>
     <Obstructions>
-      <Right width="14" depth="12" x="6" z="0"/>
-      <Left width="14" depth="12" x="-6" z="0"/>
-      <Door width="12" depth="7" x="0" z="0"/>
+      <Right width="15.4" depth="12" x="6.58" z="0" />
+      <Left width="15.4" depth="12" x="-6.58" z="0" />
+      <Door width="13.2" depth="7" x="0" z="0" />
     </Obstructions>
   </Obstruction>
   <StatusBars>
@@ -31,22 +31,22 @@
   <TurretHolder>
     <TurretPoints>
       <One>
-        <X>1.5</X>
+        <X>1.8</X>
         <Y>7.8</Y>
         <Z>0</Z>
       </One>
       <Two>
-        <X>-1.5</X>
+        <X>-1.8</X>
         <Y>7.8</Y>
         <Z>0</Z>
       </Two>
       <Three>
-        <X>4.5</X>
+        <X>5.5</X>
         <Y>7.8</Y>
         <Z>0</Z>
       </Three>
       <Four>
-        <X>-4.5</X>
+        <X>-5.5</X>
         <Y>7.8</Y>
         <Z>0</Z>
       </Four>
@@ -55,4 +55,7 @@
   <VisualActor>
     <Actor>structures/mayas/wall_gate.xml</Actor>
   </VisualActor>
+  <WallPiece>
+    <Length>43.9</Length>
+  </WallPiece>
 </Entity>

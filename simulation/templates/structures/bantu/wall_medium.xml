@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_medium">
   <Footprint>
-    <Square width="21" depth="8"/>
+    <Square width="16.6" depth="8" />
     <Height>12.6</Height>
   </Footprint>
   <Identity>
@@ -9,7 +9,7 @@
     <SpecificName>!</SpecificName>
   </Identity>
   <Obstruction>
-    <Static width="20.5" depth="6.93"/>
+    <Static width="15.6" depth="6.93" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>13.6</HeightOffset>
@@ -42,6 +42,6 @@
     <Actor>structures/southern_bantu/wall_medium.xml</Actor>
   </VisualActor>
   <WallPiece>
-    <Length>20.5</Length>
+    <Length>16.1</Length>
   </WallPiece>
 </Entity>

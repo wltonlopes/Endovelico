@@ -1,21 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_economic_market">
-  <Footprint>
-    <Square width="30.0" depth="30.0"/>
-    <Height>8.0</Height>
+  <Footprint replace="">
+    <Square width="28.0" depth="25.0" />
+    <Height>9.8</Height>
   </Footprint>
   <Health>
-    <SpawnEntityOnDeath>decay|rubble/rubble_stone_6x6</SpawnEntityOnDeath>
+    <SpawnEntityOnDeath>decay|rubble/rubble_stone_5x5</SpawnEntityOnDeath>
   </Health>
   <Identity>
     <Civ>sueb</Civ>
     <SpecificName>Kaupôsbōþlą</SpecificName>
+    <GenericName>Market</GenericName>
   </Identity>
   <Obstruction>
-    <Static width="28.0" depth="28.0"/>
+    <Static width="27.0" depth="24.0" />
   </Obstruction>
   <VisualActor>
-    <Actor>structures/suebians/market.xml</Actor>
-    <FoundationActor>structures/fndn_7x7.xml</FoundationActor>
+    <Actor>structures/suebi/market.xml</Actor>
+    <FoundationActor>structures/fndn_7x6.xml</FoundationActor>
   </VisualActor>
+  <Trainer>
+    <Entities datatype="tokens" replace="">
+      units/{civ}/support_trader
+    </Entities>
+  </Trainer>
 </Entity>

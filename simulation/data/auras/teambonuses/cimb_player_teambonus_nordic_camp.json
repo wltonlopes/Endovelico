@@ -1,0 +1,39 @@
+{
+	"type": "global",
+	"affects": [
+		"Structure",
+		"Wagon",
+		"Siege"
+	],
+	"affectedPlayers": [
+		"MutualAlly"
+	],
+	"modifications": [
+		{
+			"value": "Pack/Time",
+			"multiply": 0.85
+		},
+		{
+			"value": "Upgrade/Time",
+			"multiply": 0.85,
+			"affects": "Encampment"
+		},
+		{
+			"value": "Upgrade/Time",
+			"multiply": 0.85,
+			"affects": "Wagon"
+		},
+		{
+			"value": "Upgrade/Time",
+			"multiply": 0.85,
+			"affects": "Storehouse"
+		},
+		{
+			"value": "Upgrade/Time",
+			"multiply": 0.85,
+			"affects": "Farmstead"
+		}
+	],
+	"auraName": "Nordic Camp",
+	"auraDescription": "Nomadic buildings and siege engines pack and unpack 15% faster."
+}

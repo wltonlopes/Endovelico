@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/germ/support_trader">
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Cheruscan Trader</GenericName>
+    <SpecificName>Kaupô</SpecificName>
+  </Identity>
+  <VisualActor>
+    <Actor>units/suebians/trader.xml</Actor>
+  </VisualActor>
+</Entity>

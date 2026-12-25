@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<actor version="1">
+  <castshadow/>
+  <group>
+    <variant file="fauna/monal_himalayan.xml" name="Base">
+      <mesh>skeletal/fauna/monal_himalayan.pmd</mesh>
+    </variant>
+  </group>
+  <group>
+    <variant name="monal_himalayan" frequency="1">
+      <textures>
+        <texture file="skeletal/fauna/monal_himalayan.png" name="baseTex"/>
+      </textures>
+    </variant>
+  </group>
+  <material>basic_trans.xml</material>
+</actor>

@@ -1,0 +1,19 @@
+{
+	"genericName": "Uriga Infantry",
+	"specificName": "Uriga",
+	"description": "Each horseman chose a fast and brave foot soldier who fought at his side.",
+	"cost": {
+		"food": 300,
+		"wood": 200,
+		"metal": 200
+	},
+	"requirements": {
+		"tech": "phase_town"
+	},
+	"requirementsTooltip": "Unlocked in Town Phase.",
+	"icon": "horse_trainer.png",
+	"researchTime": 45,
+	"tooltip": "When you train a cavalry unit, a random light infantry unit comes with it at half its cost.",
+	"modifications": [],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

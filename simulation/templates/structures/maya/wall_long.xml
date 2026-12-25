@@ -7,7 +7,7 @@
     </Resources>
   </Cost>
   <Footprint>
-    <Square width="44.0" depth="15.0"/>
+    <Square width="40.4" depth="15.0" />
     <Height>14</Height>
   </Footprint>
   <Identity>
@@ -19,7 +19,7 @@
     <stone>0</stone>
   </Loot>
   <Obstruction>
-    <Static width="43.5" depth="14.5"/>
+    <Static width="39.4" depth="14.5" />
   </Obstruction>
   <StatusBars>
     <HeightOffset>18.0</HeightOffset>
@@ -71,4 +71,7 @@
   <VisualActor>
     <Actor>structures/mayas/wall_long.xml</Actor>
   </VisualActor>
+  <WallPiece>
+    <Length>39.9</Length>
+  </WallPiece>
 </Entity>

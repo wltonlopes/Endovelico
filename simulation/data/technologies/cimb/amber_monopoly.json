@@ -1,0 +1,24 @@
+{
+	"genericName": "Amber Monopoly",
+	"specificName": "Glēsą",
+	"description": "The amber of the Jutland shores travelled as far as the Mediterranean, and the peoples of the coast held its trade.",
+	"cost": {
+		"food": 200,
+		"metal": 200
+	},
+	"requirements": {
+		"tech": "phase_town"
+	},
+	"requirementsTooltip": "Unlocked in Town Phase.",
+	"icon": "trade_routes.png",
+	"researchTime": 45,
+	"tooltip": "Traders +10% trade gain.",
+	"modifications": [
+		{
+			"value": "Trader/GainMultiplier",
+			"multiply": 1.1,
+			"affects": "Trader"
+		}
+	],
+	"soundComplete": "interface/alarm/alarm_upgradearmory.xml"
+}

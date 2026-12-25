@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_wallset">
+  <Identity>
+    <Civ>cher</Civ>
+    <SpecificName>Walląz</SpecificName>
+  </Identity>
+  <WallSet>
+    <Templates>
+      <Tower>structures/cher/wall_tower</Tower>
+      <Gate>structures/cher/wall_gate</Gate>
+      <WallLong>structures/cher/wall_long</WallLong>
+      <WallMedium>structures/cher/wall_medium</WallMedium>
+      <WallShort>structures/cher/wall_short</WallShort>
+    </Templates>
+    <MaxTowerOverlap>0.90</MaxTowerOverlap>
+    <MinTowerOverlap>0.05</MinTowerOverlap>
+  </WallSet>
+</Entity>

@@ -2,10 +2,10 @@
 <actor version="1">
   <castshadow/>
   <group>
-    <variant frequency="1" name="base">
-      <mesh>structural/bosf/barracks.dae</mesh>
+    <variant frequency="1" name="wall_gate">
+      <mesh>structural/bosf/wall_gate.dae</mesh>
       <props>
-        <prop actor="props/structures/decals/spart_barracks.xml" attachpoint="root"/>
+        <prop actor="props/special/palisade_rocks_gate.xml" attachpoint="root"/>
       </props>
       <textures>
         <texture file="structural/bosf_struct.png" name="baseTex"/>
@@ -19,7 +19,7 @@
     <variant frequency="1" name="ungarrisoned"/>
     <variant name="garrisoned">
       <props>
-        <prop actor="props/special/common/garrison_flag_bosp.xml" attachpoint="garrisoned"/>
+        <prop actor="props/special/common/garrison_flag_bosp.xml" attachpoint="root" selectable="false"/>
       </props>
     </variant>
   </group>

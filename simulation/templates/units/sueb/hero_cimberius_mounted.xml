@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_hero_cavalry_swordsman">
+  <Auras datatype="tokens">units/heroes/germ_hero_lugius_1</Auras>
+  <Identity>
+    <Civ>sueb</Civ>
+    <GenericName>Cimberius</GenericName>
+    <SpecificName>Kimbraharjaz</SpecificName>
+    <Icon>units/germ/hero_lugius.png</Icon>
+    <VisibleClasses datatype="tokens">Guerilla</VisibleClasses>
+  </Identity>
+  <VisualActor>
+    <Actor>units/suebians/hero_cavalry_swordsman_lugius_m.xml</Actor>
+  </VisualActor>
+</Entity>

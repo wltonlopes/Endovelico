@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_infantry_melee_axeman">
+  <Auras datatype="tokens">units/sueb/harii_night</Auras>
+  <Identity>
+    <Civ>sueb</Civ>
+    <SelectionGroupName>units/sueb/infantry_harii_b</SelectionGroupName>
+    <GenericName>Harii Ambusher</GenericName>
+    <SpecificName>Mukārijaz</SpecificName>
+    <Icon>units/sueb/merc_infantry_1.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_town</Techs>
+    </Requirements>
+  </Identity>
+  <Promotion>
+    <Entity>units/sueb/infantry_harii_a</Entity>
+  </Promotion>
+  <VisualActor>
+    <Actor>units/suebians/infantry_axeman_b.xml</Actor>
+  </VisualActor>
+</Entity>

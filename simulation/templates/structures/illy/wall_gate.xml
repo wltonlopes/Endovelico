@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_defensive_wall_gate">
   <Footprint>
-    <Square width="38.5" depth="9.0"/>
+    <Square width="31.9" depth="9.0" />
     <Height>9.0</Height>
   </Footprint>
   <Identity>
@@ -9,15 +9,15 @@
   </Identity>
   <Obstruction>
     <Obstructions>
-      <Right width="11" depth="8" x="13" z="0"/>
-      <Left width="11" depth="8" x="-13" z="0"/>
-      <Door width="15" depth="8" x="0" z="0"/>
+      <Right width="9.3" depth="8" x="11.03" z="0" />
+      <Left width="9.3" depth="8" x="-11.03" z="0" />
+      <Door width="12.7" depth="8" x="0" z="0" />
     </Obstructions>
   </Obstruction>
   <VisualActor>
     <Actor>structures/illyrians/wall_gate.xml</Actor>
   </VisualActor>
   <WallPiece>
-    <Length>25.0</Length>
+    <Length>31.4</Length>
   </WallPiece>
 </Entity>

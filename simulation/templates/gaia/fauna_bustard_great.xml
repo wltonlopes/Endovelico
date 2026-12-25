@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="gaia/fauna_rabbit">
+  <Footprint>
+    <Square width="1.1" depth="1.4"/>
+    <Height>1.6</Height>
+  </Footprint>
+  <Health>
+    <Max>8</Max>
+  </Health>
+  <Identity>
+    <GenericName>Great Bustard</GenericName>
+    <SpecificName>Otis tarda</SpecificName>
+    <Icon>gaia/fauna_bustard_great.png</Icon>
+  </Identity>
+  <ResourceSupply>
+    <Max>70</Max>
+  </ResourceSupply>
+  <StatusBars>
+    <HeightOffset>2.6</HeightOffset>
+  </StatusBars>
+  <VisualActor>
+    <Actor>fauna/bustard_great.xml</Actor>
+  </VisualActor>
+</Entity>

@@ -189,6 +189,28 @@ ANIMALS = {
 	"prairie_dog": ("perrito de la pradera", [], "deer_mesh", "own", ["perrito de la pradera"]),
 	"quail_gambel": ("codorniz de Gambel", [], "chicken", "transfer", ["codorniz de Gambel"]),
 	"quail_gambel_female": ("codorniz de Gambel HEMBRA", [], "chicken", "transfer", ["codorniz de Gambel HEMBRA"]),
+	# Asian catalog ("A-Catálogo animales Asi.blend"; its camels, saiga, snow leopard, oryx and tapir were
+	# already in the mod). Central Asia:
+	"bustard_great": ("abutarda.001", ["abutarda"], "chicken", "turkey_to_chicken", ["abutarda.001"]),
+	"gazelle_mongolian": ("Zeren MACHO", ["Zeren cuernos"], "deer_mesh", "own", ["Zeren MACHO"]),
+	"gazelle_mongolian_female": ("Zeren HEMBRA", [], "deer_mesh", "own", ["Zeren HEMBRA"]),
+	"crane_demoiselle": ("grulla damisela", [], "chicken", "turkey_to_chicken", ["grulla damisela"]),
+	"crane_siberian": ("grulla siberiana", [], "chicken", "turkey_to_chicken", ["grulla siberiana"]),
+	"onager": ("Onagro ", [], "donkey", "transfer", ["Onagro "]),
+	"horse_takhi": ("takhi", [], "donkey", "transfer", ["takhi"]),
+	"marmot_tarbagan": ("tarbagan", [], "bear", "own", ["tarbagan"]),
+	"argali": ("argalí MACHO", [], "goat", "own", ["argalí MACHO"]),
+	"argali_female": ("argalí HEMBRA", [], "goat", "own", ["argalí HEMBRA"]),
+	# Himalaya:
+	"bear_tibetan": ("oso tibetano", [], "bear", "own", ["oso tibetano"]),
+	"yak_wild": ("Yak", [], "bull_a", "transfer", ["Yak"]),
+	"chiru": ("Chiru MACHO", ["chiru MACHO"], "deer_mesh", "own", ["Chiru MACHO"]),
+	"chiru_female": ("Chiru HEMBRA", [], "deer_mesh", "own", ["Chiru HEMBRA"]),
+	"markhor": ("markhor", ["markhor.002"], "goat", "own", ["markhor"]),
+	"monal_himalayan": ("Momal del himalaya", [], "chicken", "turkey_to_chicken", ["Momal del himalaya"]),
+	"tahr_himalayan": ("Tahr.002", [], "goat", "own", ["Tahr.002"]),
+	"takin": ("takin", [], "bull_a", "transfer", ["takin"]),
+	"snowcock_tibetan": ("Perdigallo tibetano", [], "chicken", "transfer", ["Perdigallo tibetano"]),
 }
 
 # Parts whose texture is not the body's (the ostrich plumes): the body texture and the part texture
@@ -240,7 +262,13 @@ ANATOMY_WARP = {"cheetah": "belly", "leopard": "belly", "leopard_snow": "belly",
 BIRD_LEGS = {"ostrich", "ostrich_female", "rhea", "stork_white", "flamingo_greater", "egret_little", "heron_gray",
 	"goose_greylag", "mallard_02", "crane_crowned", "marabou", "hornbill_ground",
 	"ostrich_south", "ostrich_south_female", "rhea_puna", "jabiru", "goose_andean", "goose_upland",
-	"penguin_magellanic", "auk_great"}
+	"penguin_magellanic", "auk_great", "bustard_great", "crane_demoiselle", "crane_siberian", "monal_himalayan"}
+
+# Hanging tails welded to the rump, which the weight transfer would give to the hind legs: the vertices
+# behind a fraction of the length, below a fraction of the height and near the midline (fraction of the
+# half width) ride on the given bone. Not on the donkey's tail bones: that tail rests level and hangs
+# down only in the animations, which would swing a tail modelled hanging under the belly.
+TAIL_REGION = {"wild_ass_european": (0.915, 0.64, 0.27, "pelvis"), "onager": (0.915, 0.64, 0.27, "pelvis"), "horse_takhi": (0.915, 0.64, 0.27, "pelvis")}
 
 # Animations kept on the ground frame by frame (actor: regex on the animation file name): the
 # crocodile's death rolls onto its side and jumps, which on the tall, heavy walrus would put half the
@@ -251,6 +279,7 @@ GROUNDED = {"seal_harbor": r"death", "walrus": r"death", "elephant_seal": r"deat
 	"coendou": r"idle|walk|run|attack", "badger_american": r"idle|walk|run|attack", "wolverine": r"idle|walk|run|attack",
 	"monkey_antillothrix": r"idle|walk|run|attack", "guinea_pig": r"idle|walk|run|attack",
 	"viscacha": r"idle|walk|run|attack", "chinchilla": r"idle|walk|run|attack",
+	"marmot_tarbagan": r"idle|walk|run|attack",
 	"solenodon": r"idle|walk|run|attack", "hutia": r"idle|walk|run|attack", "armadillo": r"walk|run|attack",
 	"elephant_seal_female": r"death", "sea_lion": r"death", "sea_lion_female": r"death",
 	"ostrich": r"idle_02", "ostrich_female": r"idle_02", "rhea": r"idle_02"}
@@ -686,6 +715,15 @@ def transfer_weights(placed, base, scale, names, ignore=None, warp=None, anatomy
 	return rows
 
 
+def hang_tail(rows, placed, length, height, width, bone):
+	"""Weights of a hanging tail (TAIL_REGION); the body stands on y = 0 with its rump towards +z."""
+	low, size = placed.min(0), np.ptp(placed, axis=0)
+	z, y = (placed[:, 2] - low[2]) / size[2], (placed[:, 1] - low[1]) / size[1]
+	near = np.abs(placed[:, 0] - (low[0] + size[0] / 2)) < width * size[0] / 2
+	for i in np.flatnonzero((z > length) & (y < height) & near):
+		rows[i] = [(bone, 1.0)]
+
+
 def main():
 	parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 	parser.add_argument("--blend", required=True)
@@ -740,6 +778,8 @@ def main():
 			offset = rotation @ shift
 			body["weights"] = transfer_weights(points @ rotation - shift, base, scale, std,
 				TRANSFER_IGNORE.get(actor), TRANSFER_WARP.get(actor), ANATOMY_WARP.get(actor))
+			if actor in TAIL_REGION:
+				hang_tail(body["weights"], points @ rotation - shift, *TAIL_REGION[actor])
 		else:
 			if actor in WEIGHT_RENAME:
 				for obj in [body] + parts:

@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Check every file the Hibernian civ refers to: actors, meshes, textures, variants, templates, icons."""
+"""Check every file a civ refers to: actors, meshes, textures, variants, templates, icons, auras, technologies.
+
+  python3 tools/check_hiber_refs.py                  Hibernians
+  python3 tools/check_hiber_refs.py cimb cimbri      another civ: code and folder of its actors
+"""
 import glob, os, re, sys, zipfile
 import xml.etree.ElementTree as ET
 MOD = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 Z = zipfile.ZipFile("/snap/0ad/current/binaries/data/mods/public/public.zip")
 PUB = set(Z.namelist())
-CIV, ART = "hiber", "hibernians"
+CIV, ART = sys.argv[1:3] if len(sys.argv) > 2 else ("hiber", "hibernians")
 
 
 def exists(path):
@@ -20,11 +24,18 @@ def read(path):
     return ET.fromstring(Z.read(path)) if path in PUB else None
 
 
+# "cher_" must not match "archer_"
+OWN = re.compile(rf"(?<![a-z]){CIV}_")
+
 errors = []
 seen = set()
 
 
 def check_actor(path, origin):
+    if "{phenotype}" in path:
+        for phenotype in ("male", "female"):
+            check_actor(path.replace("{phenotype}", phenotype), origin)
+        return
     if path in seen:
         return
     seen.add(path)
@@ -52,17 +63,17 @@ def check_actor(path, origin):
 
 for f in glob.glob(f"{MOD}/art/actors/**/*.xml", recursive=True):
     rel = os.path.relpath(f, f"{MOD}/art/actors")
-    if ART in rel or f"/{CIV}" in rel or f"{CIV}_" in rel:
+    if ART in rel or f"/{CIV}" in rel or OWN.search(rel):
         check_actor(rel, "scan")
 
 
 def template_exists(name):
-    return exists(f"simulation/templates/{name}.xml")
+    return exists(f"simulation/templates/{name}.xml") or exists(f"simulation/templates/mixins/{name}.xml")
 
 
 for f in glob.glob(f"{MOD}/simulation/templates/**/*.xml", recursive=True):
     rel = os.path.relpath(f, f"{MOD}/simulation/templates")
-    if f"/{CIV}/" not in "/" + rel and f"{CIV}_" not in rel and not rel.endswith(f"/{CIV}.xml"):
+    if f"/{CIV}/" not in "/" + rel and not OWN.search(rel) and not rel.endswith(f"/{CIV}.xml"):
         continue
     if "/tw/" in rel:
         continue
@@ -74,7 +85,9 @@ for f in glob.glob(f"{MOD}/simulation/templates/**/*.xml", recursive=True):
                 errors.append(f"parent {part} of {rel}")
     for e in root.iter("Entities"):
         for tok in (e.text or "").split():
-            tok = tok.lstrip("-").replace("{civ}", CIV)
+            if tok[0] == "-":
+                continue
+            tok = tok.replace("{civ}", CIV)
             if "{" not in tok and not template_exists(tok):
                 errors.append(f"trains {tok} in {rel}")
     for e in root.iter("Entity"):
@@ -87,6 +100,10 @@ for f in glob.glob(f"{MOD}/simulation/templates/**/*.xml", recursive=True):
     for i in root.iter("Icon"):
         if not exists("art/textures/ui/session/portraits/" + i.text.strip()):
             errors.append(f"icon {i.text} in {rel}")
+    for e in root.iter("Technologies"):
+        for tok in (e.text or "").split():
+            if tok[0] != "-" and "{" not in tok and not exists(f"simulation/data/technologies/{tok}.json"):
+                errors.append(f"technology {tok} in {rel}")
     for a in root.iter("Auras"):
         for tok in (a.text or "").split():
             if not exists(f"simulation/data/auras/{tok}.json"):

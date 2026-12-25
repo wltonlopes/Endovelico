@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_siege_incendiary">
+  <Identity>
+    <Civ>sueb</Civ>
+    <Classes datatype="tokens">Siege</Classes>
+    <GenericName>Torch Bearer</GenericName>
+    <SpecificName>Harjazbrandaz</SpecificName>
+    <Icon>units/sueb/infantry_clubman.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_town</Techs>
+    </Requirements>
+  </Identity>
+  <Promotion disable="" />
+  <VisualActor>
+    <Actor>units/suebi/infantry_incendiary.xml</Actor>
+  </VisualActor>
+</Entity>

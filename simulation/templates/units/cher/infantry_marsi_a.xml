@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="units/cher/infantry_marsi_b">
+  <Identity>
+    <Rank>Advanced</Rank>
+  </Identity>
+  <Promotion>
+    <Entity>units/cher/infantry_marsi_e</Entity>
+  </Promotion>
+  <VisualActor>
+    <Actor>units/suebians/infantry_swordsman_a.xml</Actor>
+  </VisualActor>
+</Entity>

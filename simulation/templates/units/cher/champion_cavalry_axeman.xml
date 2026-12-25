@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_unit_champion_cavalry_axeman">
+  <Identity>
+    <Civ>cher</Civ>
+    <GenericName>Cheruscan Champion Horseman</GenericName>
+    <SpecificName>Heruskōz Haliþaridjô</SpecificName>
+    <Icon>units/germ/champion_cavalry.png</Icon>
+    <Requirements>
+      <Techs datatype="tokens">phase_city</Techs>
+    </Requirements>
+  </Identity>
+  <VisualActor>
+    <Actor>units/cherusci/cavalry_axeman_c_m.xml</Actor>
+  </VisualActor>
+</Entity>

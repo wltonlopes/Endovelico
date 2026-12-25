@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<variant name="Base">
+  <animations>
+    <animation file="fauna/onager/donkey_idle_01.psa" name="idle" speed="10"/>
+    <animation file="fauna/onager/donkey_death_01.psa" name="death" speed="40"/>
+    <animation file="fauna/onager/donkey_walk_01.psa" name="walk" speed="25"/>
+  </animations>
+</variant>
